@@ -14,7 +14,7 @@ permalink: /api/class/formmanager.html
 
 The `Dynamsoft.DDV.formManager` instance manages PDF forms. It is mainly used for filling forms currently.
 
-Please note that it is `undefined` if the form [plugin](/features/plugins-and-on-demand-loading.md) is not installed.
+It is `undefined` if the form [plugin](/features/plugins-and-on-demand-loading.md) is not installed. The form plugin depends on the annotation plugin, so `AnnotationPlugin` must be installed before `FormPlugin`. Install the plugins before creating any viewer or document.
 
 ## API Index
 
@@ -25,6 +25,7 @@ Please note that it is `undefined` if the form [plugin](/features/plugins-and-on
 | [`getFields()`](#getfields) | Return an array of all field objects in the specified document. |
 | [`getFieldByUid()`](#getfieldbyuid) | Get a form field by the field uid. |
 | [`setFieldProps()`](#setfieldprops) | Update the properties of a form field. |
+| [`dispose()`](#dispose) | Destroy the `FormManager` instance and release its event listeners. |
 
 **Events**
 
@@ -68,7 +69,9 @@ fields.forEach(field => console.log(field.uid, field.type, field.value));
 
 **Remark**
 
-- The returned array is a serializable snapshot and does not expose mutable references that can directly modify the internal form model.
+- Only the fields of the specified document are returned.
+- Each field is returned as a snapshot. Modifying the returned object is not a supported way to update the field.
+- The document does not need to be opened in a viewer. As long as the document exists and its form is parsed, the query still returns its fields.
 
 **Warning**
 
@@ -76,6 +79,7 @@ fields.forEach(field => console.log(field.uid, field.type, field.value));
 ----------- | ------------ | ----------------
  -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid. | `[]`
  -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `[]`
+ -80104 | *XXX(API)*: The specified document(s) do not exist. | `[]`
 
 ### getFieldByUid()
 
@@ -84,7 +88,7 @@ Get a form field by the field uid.
 **Syntax**
 
 ```typescript
-getFieldByUid(fieldUid: string): FormField;
+getFieldByUid(fieldUid: string): FormField | null;
 ```
 
 **Parameters**
@@ -93,7 +97,7 @@ getFieldByUid(fieldUid: string): FormField;
 
 **Return value**
 
-A [`FormField`]({{ site.api }}interface/formfield.html) object.
+A [`FormField`]({{ site.api }}interface/formfield.html) object, or `null` if the field does not exist.
 
 **Code Snippet**
 
@@ -106,15 +110,16 @@ if (field) {
 
 **Remark**
 
-- The returned object is a serializable snapshot and does not expose a mutable reference to the internal field entity.
-- If the field does not exist, `undefined` is returned and a warning is reported.
+- The returned object is a snapshot. Modifying it is not a supported way to update the field.
+- If the field does not exist, `null` is returned and a warning is reported.
 
 **Warning**
 
  Error Code | Error Message | API return value
 ----------- | ------------ | ----------------
- -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid. | `undefined`
- -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `undefined`
+ -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid. | `null`
+ -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `null`
+ -80107 | *XXX(API)*: The specified form field does not exist. | `null`
 
 ### setFieldProps()
 
@@ -153,8 +158,12 @@ console.log(updatedField?.value, updatedField?.readonly);
 **Remark**
 
 - The operation updates the runtime state of the field and notifies the associated rendered controls in the document to refresh.
-- If `removeUponSaving` is set to `true`, the field is removed when the PDF is saved. For example, a signature can be applied over the field, and the field can then be removed from the PDF.
-- If the document or the field is not found, no other fields or documents are modified.
+- Passing an empty object `{}` to an existing field returns `true` without modifying the field, synchronizing the controls, or triggering the `formFieldModified` event.
+- A property whose value does not change does not trigger the `formFieldModified` event.
+- The accepted `value` depends on the field type. A field whose type is `unknown` cannot be updated.
+- If the properties fail validation, nothing is modified and no event is triggered. A value that can be normalized to a valid value is committed, and ignored values are reported through warnings.
+- Updating `value` synchronizes the rendered controls, but it does not dispatch the native DOM `change` event. Modifying the DOM elements directly does not necessarily update the field data.
+- If the field is not found, no other fields or documents are modified.
 
 **Warning**
 
@@ -162,8 +171,23 @@ console.log(updatedField?.value, updatedField?.readonly);
 ----------- | ------------ | ----------------
  -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid. | `false`
  -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `false`
- -80104 | *XXX(API)*: The specified document(s) do not exist. | `false`
  -80107 | *XXX(API)*: The specified form field does not exist. | `false`
+ -80331 | Form fields with an unknown type cannot be updated. | `false`
+
+### dispose()
+
+Destroy the `FormManager` instance and release its event listeners.
+
+**Syntax**
+
+```typescript
+dispose(): void;
+```
+
+**Remark**
+
+- The form plugin calls this method when it is uninstalled. After the instance is disposed, its event listeners are no longer triggered.
+- Do not call any other method of a disposed `FormManager` instance.
 
 ## Events
 
@@ -179,7 +203,7 @@ on<K extends keyof FormManagerEventMap>(eventName: K, listener:(event:FormManage
 
 **Parameters**
 
-`eventName`: Specify the event name. It should be an integrated event name.
+`eventName`: Specify the event name. The supported event is `formFieldModified`.
 
 `listener`: Specify the listener.
 
@@ -187,12 +211,17 @@ on<K extends keyof FormManagerEventMap>(eventName: K, listener:(event:FormManage
 
 ```typescript
 const eventFunc = (e) => {
-  console.log(e.formUid);
+  console.log(e.fieldUid);
   console.log(e.newFieldProps);
 };
 
 Dynamsoft.DDV.formManager.on("formFieldModified", eventFunc);
 ```
+
+**Remark**
+
+- Calling `on()` with an unsupported event name does not register the listener and reports a warning.
+- Only the current `FormManager` instance is affected. Removing one listener does not affect other listeners.
 
 **Warning**
 
@@ -214,7 +243,7 @@ off<K extends keyof FormManagerEventMap>(eventName: K, listener?:(event:FormMana
 
 **Parameters**
 
-`eventName`: Specify the event name. It should be an integrated event name.
+`eventName`: Specify the event name. The supported event is `formFieldModified`.
 
 `listener`: Specify the listener. If no listener is specified, unbind all event listeners from the specified event.
 
@@ -222,7 +251,7 @@ off<K extends keyof FormManagerEventMap>(eventName: K, listener?:(event:FormMana
 
 ```typescript
 const eventFunc = (e) => {
-  console.log(e.formUid);
+  console.log(e.fieldUid);
   console.log(e.newFieldProps);
 };
 
@@ -231,6 +260,11 @@ Dynamsoft.DDV.formManager.on("formFieldModified", eventFunc);
 // Unbind the specified event listener.
 Dynamsoft.DDV.formManager.off("formFieldModified", eventFunc);
 ```
+
+**Remark**
+
+- Removing a listener that is not registered does not throw an error and does not affect other listeners.
+- If `listener` is not a function, no listener is removed and a warning is reported.
 
 **Warning**
 
@@ -244,7 +278,7 @@ Dynamsoft.DDV.formManager.off("formFieldModified", eventFunc);
 
 #### formFieldModified
 
-Triggered when the properties of a form field are modified.
+Triggered when the properties of a form field are actually modified.
 
 **Callback**
 
@@ -252,5 +286,18 @@ Triggered when the properties of a form field are modified.
 
 **Attributes**
 
-- `formUid`: The uid of the form where the field is modified.
-- `newFieldProps`: The new [`FormField`]({{ site.api }}interface/formfield.html) snapshot of the modified field.
+- `fieldUid`: The uid of the modified field.
+- `newFieldProps`: The field properties after the modification. The type is [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html).
+- `oldFieldProps`: The field properties before the modification. The type is [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html).
+
+**Remark**
+
+- The event is triggered when the user commits a value through a form control or when `setFieldProps()` actually changes the field.
+- An empty update, an update with the same value, or a failed update does not trigger the event.
+
+## Related
+
+- [`FormField`]({{ site.api }}interface/formfield.html)
+- [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html)
+- [`FormFieldModifiedEvent`]({{ site.api }}interface/formfieldmodifiedevent.html)
+- [`Dynamsoft.DDV.formManager`]({{ site.api }}namespace/ddv.html#static-formmanager)

@@ -12,7 +12,7 @@ permalink: /api/interface/widgetstyle.html
 
 # WidgetStyle
 
-The layout information of a form widget in the PDF page. It is returned by the `style` attribute of [`IWidgetClickedEvent`]({{ site.api }}interface/iwidgetclickedevent.html).
+The layout information of a form widget in the PDF page. It is returned by the `style` attribute of [`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html).
 
 ## Syntax
 
@@ -45,9 +45,11 @@ The height of the widget.
 
 ## Remark
 
-- `WidgetStyle` only describes the layout data of the widget and is not equivalent to the DOM `CSSStyleDeclaration`. To modify the style of a widget, use the [`FieldElement`]({{ site.api }}interface/fieldelement.html) DOM elements or the application-side style management.
+- `WidgetStyle` only describes the layout data of the widget and is not equivalent to the DOM `CSSStyleDeclaration`.
+- To modify the style of a widget, use the DOM elements returned by [`EditViewer.getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) or the application-side style management.
 
 ## Related
 
-- [`IWidgetClickedEvent`]({{ site.api }}interface/iwidgetclickedevent.html)
-- [`EditViewer.widgetClicked`]({{ site.api }}class/editviewer.html#widgetclicked)
+- [`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html)
+- [`EditViewer.formWidgetClicked`]({{ site.api }}class/editviewer.html#formwidgetclicked)
+- [`FieldElement`]({{ site.api }}interface/fieldelement.html)

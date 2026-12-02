@@ -150,7 +150,7 @@ Edit Viewer is used to edit the pages in document, such as, rotating, cropping, 
 | [`pageover`](#pageover)                   |
 | [`pageout`](#pageout)                   |
 | [`scroll`](#scroll) |
-| [`widgetClicked`](#widgetclicked) |
+| [`formWidgetClicked`](#formwidgetclicked) |
 
 ## Create and Destroy Instances
 
@@ -1626,20 +1626,24 @@ getFieldElements(fieldUid: string): FieldElement[];
 
 **Return value**
 
-An array of [`FieldElement`]({{ site.api }}interface/fieldelement.html) objects. It returns `[]` if there is no document opened, the form plugin is not installed, the field does not belong to the current document, or the field has no rendered control at the moment.
+An array of [`FieldElement`]({{ site.api }}interface/fieldelement.html) objects. It returns `[]` if there is no document opened, the field does not belong to the current document, or the field has no rendered control at the moment.
 
 **Code Snippet**
 
 ```typescript
 const elements = editViewer.getFieldElements(fieldUid);
-elements.forEach(el => el.content.classList.add("is-active"));
+const content = elements[0]?.content;
+if (content instanceof HTMLInputElement) {
+  content.focus();
+}
 ```
 
 **Remark**
 
-- A [`FieldElement`]({{ site.api }}interface/fieldelement.html) contains the `container` and the `content` DOM elements of a widget. The `content` element is usually the one to style or to attach event listeners to.
+- A [`FieldElement`]({{ site.api }}interface/fieldelement.html) contains the `container` and the `content` DOM elements of a widget. The `container` is the outer `<section>` element of the widget, and the `content` is the actual form element, such as `<input>`, `<select>` or `<textarea>`.
 - Only the controls already rendered in the current viewer are returned. The controls in virtual-rendered, invisible, or destroyed pages are not included in the result.
 - The returned elements belong to the current document opened in this viewer only. The elements of the same group in the thumbnail, other viewers, or other documents are not mixed in.
+- The elements are managed by the viewer. You can read or focus the `content` element, but do not replace or remove the `container` or `content` element.
 
 **Warning**
 
@@ -1647,6 +1651,8 @@ elements.forEach(el => el.content.classList.add("is-active"));
  ---------- | ------------ | ----------------
  -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid. | `[]`
  -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `[]`
+ -80107 | *XXX(API)*: The specified form field does not exist. | `[]`
+ -80329 | The specified form field does not exist in the current document. | `[]`
 
 **Exception**
  
@@ -1656,23 +1662,25 @@ elements.forEach(el => el.content.classList.add("is-active"));
 
 ### goToField()
 
-Navigate to the page containing the form field and try to scroll the first rendered control of the field to the center of the viewport.
+Navigate to the page containing the form field and try to scroll a rendered control of the field to the center of the viewport, then focus it.
 
 **Syntax**
 
 ```typescript
-goToField(fieldUid: string): boolean;
+goToField(fieldUid: string, options?: GoToFieldOptions): boolean;
 ```
 
 **Parameters**
 
 `fieldUid`: The uid of the form field.
 
+`options`: Optional. Please refer to [`GoToFieldOptions`]({{ site.api }}interface/gotofieldoptions.html). Use `options.widgetUid` to navigate to a specific widget. If it is not provided or does not match any widget of the field, the first widget is used.
+
 **Return value**
 
-`true`: The field is located and the control is scrolled to the center successfully.
+`true`: The field is located, and the control is scrolled and focused successfully.
 
-`false`: The form plugin is not installed, no document is opened, the field does not exist, the field does not belong to the current document, or the target control is not rendered yet.
+`false`: No document is opened, the field does not exist, the field does not belong to the current document, or the target control is not rendered yet.
 
 **Code Snippet**
 
@@ -1685,7 +1693,8 @@ if (!located) {
 
 **Remark**
 
-- If the field does not exist or no document is opened, the page and the scroll position do not change and `false` is returned.
+- If the operation fails, the page and the scroll position do not change, and no control is focused.
+- To navigate to a specific widget of a field, pass its uid through `options.widgetUid`. The uid can be obtained from the `widgets` attribute of [`FormField`]({{ site.api }}interface/formfield.html).
 
 **Warning**
 
@@ -1693,6 +1702,9 @@ if (!located) {
  ---------- | ------------ | ----------------
  -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid. | `false`
  -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `false`
+ -80107 | *XXX(API)*: The specified form field does not exist. | `false`
+ -80329 | The specified form field does not exist in the current document. | `false`
+ -80332 | The field cannot be located because its type is unknown or no associated field element exists. | `false`
 
 **Exception**
  
@@ -2002,25 +2014,27 @@ Triggered when a pointer is moved out of the hit test boundaries of a page. It w
 
 Triggered when the viewer is scrolled. It will return the native event object.
 
-#### widgetClicked
+#### formWidgetClicked
 
-Triggered when a rendered form widget in the current viewer is clicked. It will return an [`IWidgetClickedEvent`]({{ site.api }}interface/iwidgetclickedevent.html) object.
+Triggered when a rendered form widget in the current viewer is actually clicked. It will return an [`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html) object. This event is available when the form [plugin](/features/plugins-and-on-demand-loading.md) is installed.
 
 **Callback**
 
-[`IWidgetClickedEvent`]({{ site.api }}interface/iwidgetclickedevent.html): An EventObject.
+[`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html): An EventObject.
 
 **Attributes**
 
 - `fieldUid`: The uid of the field the clicked widget belongs to.
 - `widgetUid`: The uid of the clicked widget.
-- `el`: The [`FieldElement`]({{ site.api }}interface/fieldelement.html) of the widget that is actually rendered and clicked in the current viewer.
+- `el`: The DOM element that is actually clicked in the current viewer, such as `<input>`, `<select>` or `<textarea>`.
 - `style`: The layout information of the widget in the PDF page. The type is [`WidgetStyle`]({{ site.api }}interface/widgetstyle.html).
 
 **Remark**
 
-- Only the form widget events actually clicked inside the current `EditViewer` are passed to the listener.
+- Only the form widgets actually clicked inside the current `EditViewer` are passed to the listener.
+- Only clickable widgets trigger the event. For example, a read-only widget cannot be clicked, so no event is triggered.
 - The `fieldUid` and `widgetUid` in the event always correspond to the field and the widget entity the clicked control belongs to.
+- The event only notifies the click. It does not change the field value and does not trigger the `formFieldModified` event.
 - Exceptions thrown by a listener do not break the document opening, rendering, or destroying flow of the viewer.
 
 #### Mouse Events

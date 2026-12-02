@@ -18,27 +18,33 @@ The event object of the `formFieldModified` event of [`FormManager`]({{ site.api
 
 ```typescript
 interface FormFieldModifiedEvent {
-  formUid: string;
-  oldFieldProps: FormField;
-  newFieldProps: FormField;
+  fieldUid: string;
+  newFieldProps: EditableFieldProps;
+  oldFieldProps: EditableFieldProps;
 }
 ```
 
 ## Attributes
 
-### formUid
+### fieldUid
 
-The uid of the form where the field is modified.
-
-### oldFieldProps
-
-The old [`FormField`]({{ site.api }}interface/formfield.html) snapshot of the modified field.
+The uid of the modified field.
 
 ### newFieldProps
 
-The new [`FormField`]({{ site.api }}interface/formfield.html) snapshot of the modified field.
+The field properties after the modification. The type is [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html).
+
+### oldFieldProps
+
+The field properties before the modification. The type is [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html).
+
+## Remark
+
+- The event is triggered when the user commits a value through a form control or when [`FormManager.setFieldProps()`]({{ site.api }}class/formmanager.html#setfieldprops) actually changes the field. An update that does not change the field does not trigger the event.
+- `oldFieldProps` and `newFieldProps` only contain the editable properties. To get the complete field snapshot, call [`FormManager.getFieldByUid()`]({{ site.api }}class/formmanager.html#getfieldbyuid) with `fieldUid`.
 
 ## Related
 
 - [`FormManager.formFieldModified`]({{ site.api }}class/formmanager.html#formfieldmodified)
+- [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html)
 - [`FormField`]({{ site.api }}interface/formfield.html)

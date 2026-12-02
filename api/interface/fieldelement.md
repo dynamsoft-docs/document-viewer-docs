@@ -12,7 +12,7 @@ permalink: /api/interface/fieldelement.html
 
 # FieldElement
 
-The rendered DOM elements of a form widget.
+The rendered DOM elements of a form widget. It is returned by [`EditViewer.getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements).
 
 ## Syntax
 
@@ -27,17 +27,19 @@ interface FieldElement {
 
 ### container
 
-The container element of the widget.
+The outer `<section>` element of a single widget. It wraps the control and carries the layout and style of the widget on the page.
 
 ### content
 
-The content element of the widget, where the field value or the visual content is displayed.
+The actual interactive form element, such as `<input>`, `<select>` or `<textarea>`, depending on the widget type. For example, you can read the value of a text field from it or call its `focus()` method.
 
 ## Remark
 
-- The `content` element is usually the one to style or to attach event listeners to, while the `container` element wraps the whole widget area.
+- Both elements are managed by the viewer. You can read or focus the `content` element, but do not replace or remove the `container` or `content` element.
+- A field can have multiple widgets; for example, radio buttons are separate widgets. Use [`EditViewer.getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) to get all the elements of a field that are rendered in the current viewer.
 
 ## Related
 
 - [`EditViewer.getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements)
-- [`IWidgetClickedEvent`]({{ site.api }}interface/iwidgetclickedevent.html)
+- [`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html)
+- [`FormWidget`]({{ site.api }}interface/formwidget.html)

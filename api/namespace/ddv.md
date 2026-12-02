@@ -163,6 +163,11 @@ const annotManager = Dynamsoft.DDV.annotationManager;
 formManager: FormManager | undefined;
 ```
 
+**Remark**
+
+- The form plugin depends on the annotation plugin. Install `AnnotationPlugin` before `FormPlugin`.
+- Install the plugins before creating any viewer or document.
+
 **Code Snippet**
 
 ```typescript
@@ -292,7 +297,14 @@ static use(plugin: DDVPlugin): boolean;
 Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.CameraPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
+Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
 ```
+
+**Remark**
+
+- Install the plugins before creating any viewer or document. Once a viewer or document exists, installing a new plugin fails.
+- Calling `use()` with an already installed plugin is safe. It does not install the plugin again and is not restricted by the timing rule above.
+- Some plugins depend on other plugins. For example, `FormPlugin` requires `AnnotationPlugin`, so `AnnotationPlugin` must be installed first.
 
 **Exception**
 
@@ -300,6 +312,8 @@ Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
  ---------- | ------------------------------------------------------------ 
  -80100     | *XXX(API)*: *XXX(ParameterName)* is invalid.                
  -80102     | *XXX(API)*: *XXX(ParameterName)* is missing.                
+ -80502     | The '<%api%>' plugin must be installed before using the '<%param%>' plugin.
+ -80503     | The '<%param%>' plugin cannot be installed after a viewer or document has been created.
 
 
 ## Properties

@@ -42,7 +42,7 @@ if (field) {
 }
 ```
 
-The returned object is a [`FormField`]({{ site.api }}interface/formfield.html). All the properties except `alternateName` are optional and may vary depending on the field type, so you must handle missing properties in your business code. For example, a text field usually has a `string` value while a check box usually has a `boolean` value.
+The returned object is a [`FormField`]({{ site.api }}interface/formfield.html). All the properties except `alternateName` and `widgets` are optional and may vary depending on the field type, so you must handle missing properties in your business code. For example, a text field uses a `string` value, while a check box uses one of the state values listed in `field.options` (`"Off"` means unchecked).
 
 ## Update the runtime properties of a field
 
@@ -57,12 +57,19 @@ Dynamsoft.DDV.formManager.setFieldProps(fieldUid, {
 });
 ```
 
-Check a check box:
+Check a check box by writing one of its state values:
 
 ```typescript
-Dynamsoft.DDV.formManager.setFieldProps(fieldUid, {
-  value: true,
-});
+const field = Dynamsoft.DDV.formManager.getFieldByUid(fieldUid);
+const checkedValue = field?.type === "checkbox"
+  ? field.options.find(option => option !== "Off")
+  : undefined;
+
+if (checkedValue) {
+  Dynamsoft.DDV.formManager.setFieldProps(fieldUid, {
+    value: checkedValue,
+  });
+}
 ```
 
 Hide a field:
@@ -73,7 +80,7 @@ Dynamsoft.DDV.formManager.setFieldProps(fieldUid, {
 });
 ```
 
-The properties you can update are defined in [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html), including `value`, `alternateName`, `readonly`, `required`, `visible` and `removeUponSaving`. When `removeUponSaving` is set to `true`, the field is removed when the PDF is saved, which is useful when a signature is applied over the field.
+The properties you can update are defined in [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html): `value`, `alternateName`, `readonly`, `required` and `visible`. The accepted `value` depends on the field type, and a field whose type is `unknown` cannot be updated. Passing an empty object or a value that does not actually change the field returns `true` without triggering the `formFieldModified` event.
 
 ## Locate the rendered form widgets in the viewer
 
@@ -88,7 +95,7 @@ elements.forEach(el => el.content.classList.add("is-active"));
 
 ### Navigate to a field
 
-Use [`goToField()`]({{ site.api }}class/editviewer.html#gotofield) to navigate to the page containing the field and scroll the first rendered control of the field to the center of the viewport.
+Use [`goToField()`]({{ site.api }}class/editviewer.html#gotofield) to navigate to the page containing the field, scroll a rendered control of the field to the center of the viewport, and focus it. By default, the first widget of the field is used. Pass `options.widgetUid` to target a specific widget.
 
 ```typescript
 const located = editViewer.goToField(fieldUid);
@@ -99,7 +106,7 @@ if (!located) {
 
 ## Respond to widget clicks
 
-Use the `widgetClicked` event of `EditViewer` to detect clicks on the rendered form widgets. The listener receives an [`IWidgetClickedEvent`]({{ site.api }}interface/iwidgetclickedevent.html) object which contains the field uid, the widget uid, the [`FieldElement`]({{ site.api }}interface/fieldelement.html) of the clicked widget and the [`WidgetStyle`]({{ site.api }}interface/widgetstyle.html) of the widget.
+Use the `formWidgetClicked` event of `EditViewer` to detect clicks on the rendered form widgets. The listener receives an [`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html) object which contains the field uid, the widget uid, the clicked DOM element and the [`WidgetStyle`]({{ site.api }}interface/widgetstyle.html) of the widget. Only clickable widgets trigger the event; for example, a read-only widget cannot be clicked.
 
 ```typescript
 const listener = (event) => {
@@ -107,22 +114,23 @@ const listener = (event) => {
   const field = Dynamsoft.DDV.formManager.getFieldByUid(event.fieldUid);
 };
 
-editViewer.on("widgetClicked", listener);
+editViewer.on("formWidgetClicked", listener);
 
 // Unbind the listener when it is no longer needed.
-editViewer.off("widgetClicked", listener);
+editViewer.off("formWidgetClicked", listener);
 ```
 
-The `style` attribute describes the layout of the widget (position and size). It is not a `CSSStyleDeclaration`; to modify the widget style, use the DOM elements of `event.el` (for example `event.el.content`) or the application-side style management.
+The `style` attribute describes the layout of the widget (position and size). It is not a `CSSStyleDeclaration`; to modify the widget style, use the clicked DOM element `event.el`, the DOM elements returned by `getFieldElements()`, or the application-side style management.
 
 ## Listen for field modifications
 
-Use the `formFieldModified` event of `FormManager` to detect when the runtime properties of a form field are modified. The listener receives a [`FormFieldModifiedEvent`]({{ site.api }}interface/formfieldmodifiedevent.html) object which contains the form uid and the new [`FormField`]({{ site.api }}interface/formfield.html) snapshot of the modified field.
+Use the `formFieldModified` event of `FormManager` to detect when the runtime properties of a form field are actually modified. The listener receives a [`FormFieldModifiedEvent`]({{ site.api }}interface/formfieldmodifiedevent.html) object which contains the field uid and the field properties before and after the modification.
 
 ```typescript
 Dynamsoft.DDV.formManager.on("formFieldModified", (event) => {
-  console.log("Field modified in form:", event.formUid);
-  console.log("New field data:", event.newFieldProps);
+  console.log("Field modified:", event.fieldUid);
+  console.log("Old field props:", event.oldFieldProps);
+  console.log("New field props:", event.newFieldProps);
 });
 ```
 
@@ -144,7 +152,12 @@ fieldMap.forEach((field, fieldUid) => {
     Dynamsoft.DDV.formManager.setFieldProps(fieldUid, { value: "John" });
   }
   if (field.name === "Agree") {
-    Dynamsoft.DDV.formManager.setFieldProps(fieldUid, { value: true });
+    const checkedValue = field.type === "checkbox"
+      ? field.options.find(option => option !== "Off")
+      : undefined;
+    if (checkedValue) {
+      Dynamsoft.DDV.formManager.setFieldProps(fieldUid, { value: checkedValue });
+    }
   }
 });
 
@@ -155,7 +168,7 @@ if (signatureField) {
 }
 
 // 4. Listen for widget clicks.
-editViewer.on("widgetClicked", event => {
+editViewer.on("formWidgetClicked", event => {
   console.log("Field uid:", event.fieldUid);
   console.log("Widget style:", event.style);
 });

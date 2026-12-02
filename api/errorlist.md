@@ -90,6 +90,9 @@ permalink: /api/errorlist.html
  -80326     | The annotation has already been deleted.
  -80327     | The specified annotation(s) are not on the specified page or do not exist.
  -80328     | Rectangle-type redaction requires exactly one rect.
+ -80329     | The specified form field does not exist in the current document.
+ -80331     | Form fields with an unknown type cannot be updated.
+ -80332     | The field cannot be located because its type is unknown or no associated field element exists.
 
 ## Camera Related Errors
 
@@ -110,6 +113,8 @@ permalink: /api/errorlist.html
 ------------|----------------
  -80500     | The '<%param%>' plugin is not installed. 
  -80501     | Some elements are ignored because the required plugin is not installed. 
+ -80502     | The '<%api%>' plugin must be installed before using the '<%param%>' plugin.
+ -80503     | The '<%param%>' plugin cannot be installed after a viewer or document has been created.
 
 
 ## Wasm Error
