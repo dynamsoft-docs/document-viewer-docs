@@ -26,6 +26,8 @@ interface PrintSettings{
 
 Whether to print the printable annotation(s) as the part of image. Default value: `true`.
 
+Widget annotations are always printed.
+
 ## Related
 
 - [`print()`]({{ site.api }}interface/idocument/index.html#print)
