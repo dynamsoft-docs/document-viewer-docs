@@ -12,7 +12,7 @@ permalink: /api/interface/editablefieldprops.html
 
 # EditableFieldProps
 
-The runtime properties of a form field that can be updated with [`FormManager.setFieldProps()`]({{ site.api }}class/formmanager.html#setfieldprops). All the properties are optional; a call only updates the properties that are passed in.
+The properties of a form field that can be updated with [`FormManager.setFieldProps()`]({{ site.api }}class/formmanager.html#setfieldprops). All the properties are optional; a call only updates the properties that are passed in. The changes are written into the PDF when the document is saved.
 
 ## Syntax
 

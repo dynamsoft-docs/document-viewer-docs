@@ -12,7 +12,7 @@ permalink: /features/datamanagement/form-management.html
 
 # Form Management
 
-DDV provides PDF form field management and form-filling functionality through the [`FormManager`]({{ site.api }}class/formmanager.html) class. With `DDV.formManager`, you can read the data of the form fields in a document and update their runtime properties (value, visibility, read-only, required, etc.). Combined with the form-related methods and events of [`EditViewer`]({{ site.api }}class/editviewer.html), you can also locate the rendered form widgets in the viewer and respond to widget clicks.
+DDV provides PDF form field management and form-filling functionality through the [`FormManager`]({{ site.api }}class/formmanager.html) class. With `DDV.formManager`, you can read the data of the form fields in a document and update field values and other editable properties (alternate name, visibility, read-only, required, etc.). The changes are written back to the PDF when the document is saved. Combined with the form-related methods and events of [`EditViewer`]({{ site.api }}class/editviewer.html), you can also locate the rendered form widgets in the viewer and respond to widget clicks.
 
 The form functionality is provided by the standalone form [plugin](/features/plugins-and-on-demand-loading.md), which must be installed after the annotation plugin.
 
@@ -44,9 +44,9 @@ if (field) {
 
 The returned object is a [`FormField`]({{ site.api }}interface/formfield.html). All the properties except `alternateName` and `widgets` are optional and may vary depending on the field type, so you must handle missing properties in your business code. For example, a text field uses a `string` value, while a check box uses one of the state values listed in `field.options` (`"Off"` means unchecked).
 
-## Update the runtime properties of a field
+## Update the properties of a field
 
-Use [`setFieldProps()`]({{ site.api }}class/formmanager.html#setfieldprops) to update the runtime properties of a field. Only the properties passed in are updated; the others stay unchanged. The associated form controls refresh automatically.
+Use [`setFieldProps()`]({{ site.api }}class/formmanager.html#setfieldprops) to update the properties of a field. Only the properties passed in are updated; the others stay unchanged. The associated form controls refresh automatically, and the updated field data is written back to the PDF when the document is saved.
 
 For example, fill in a text field and mark it as read-only:
 
@@ -124,7 +124,7 @@ The `style` attribute describes the layout of the widget (position and size). It
 
 ## Listen for field modifications
 
-Use the `formFieldModified` event of `FormManager` to detect when the runtime properties of a form field are actually modified. The listener receives a [`FormFieldModifiedEvent`]({{ site.api }}interface/formfieldmodifiedevent.html) object which contains the field uid and the field properties before and after the modification.
+Use the `formFieldModified` event of `FormManager` to detect when the properties of a form field are actually modified. The listener receives a [`FormFieldModifiedEvent`]({{ site.api }}interface/formfieldmodifiedevent.html) object which contains the field uid and the field properties before and after the modification.
 
 ```typescript
 Dynamsoft.DDV.formManager.on("formFieldModified", (event) => {

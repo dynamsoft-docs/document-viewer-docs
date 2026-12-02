@@ -157,7 +157,7 @@ console.log(updatedField?.value, updatedField?.readonly);
 
 **Remark**
 
-- The operation updates the runtime state of the field and notifies the associated rendered controls in the document to refresh.
+- The operation updates the field data and notifies the associated rendered controls in the document to refresh. The updated field data is written to the PDF when the document is saved.
 - Passing an empty object `{}` to an existing field returns `true` without modifying the field, synchronizing the controls, or triggering the `formFieldModified` event.
 - A property whose value does not change does not trigger the `formFieldModified` event.
 - The accepted `value` depends on the field type. A field whose type is `unknown` cannot be updated.
