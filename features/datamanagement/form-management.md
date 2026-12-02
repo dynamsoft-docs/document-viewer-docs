@@ -134,6 +134,14 @@ Dynamsoft.DDV.formManager.on("formFieldModified", (event) => {
 });
 ```
 
+## Behavior and limitations
+
+- A user can interact with form controls only in `pan` mode. In other tool modes, the controls do not respond to user interaction, while field queries and API updates still work.
+- When the same document is opened in multiple `EditViewer` instances, they share the field state. A field modified by user input or `setFieldProps()` in one viewer is synchronized to the rendered controls in the other viewers.
+- Form filling and `setFieldProps()` updates are not added to the DDV undo/redo stack. Undo/redo for ordinary annotations does not revert these field updates.
+- Widget annotations of form fields are not exposed by `AnnotationManager`, such as through `getAnnotationsByPage()`, `getAnnotationsByDoc()` or `getAnnotationsByUids()`. Do not create, select, delete or modify them through the ordinary annotation APIs; use `FormManager` to query fields and `getFieldElements()` to access the rendered controls.
+- Cropping or rotating a page does not change the field state or the interaction rules. The display position, orientation and hit area of the controls are updated with the page.
+
 ## A complete example
 
 The following example opens a document in an `EditViewer`, fills in the field "Name", checks the field "Agree", navigates to the field "Signature" and listens for widget clicks.
