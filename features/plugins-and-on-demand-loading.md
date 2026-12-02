@@ -34,7 +34,7 @@ Provides lightweight PDF parsing for pure image-based PDFs (JPEG and JBIG2). Com
 
 ### Form Plugin
 
-Provides PDF form field management and form-filling functionality, including reading the raw data of form fields, updating their runtime properties (value, visibility, read-only, required, etc.), and locating the rendered form widgets in the viewer. Load this plugin only if your application needs to fill or manage PDF forms.
+Provides PDF form field management and form-filling functionality, including querying the form fields of a document, updating field values and other editable properties (alternate name, visibility, read-only, required, etc.), and locating the rendered form widgets in the viewer. The updated field data is written back to the PDF when the document is saved. Load this plugin only if your application needs to fill or manage PDF forms.
 
 The form plugin depends on the [annotation plugin](#annotation-plugin) and must be installed after it.
 
