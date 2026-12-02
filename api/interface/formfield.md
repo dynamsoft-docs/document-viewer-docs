@@ -32,7 +32,7 @@ type FormField = FormFieldBase & ({
   value?: string | string[];
   options: FormFieldOption[];
 } | {
-  type: "text" | "richText" | "button" | "signature" | "unknown";
+  type: "text" | "button" | "signature" | "unknown";
   value?: string;
   options?: never;
 });
@@ -70,15 +70,13 @@ The logical name of the PDF form field. A logical field may correspond to multip
 
 ### type
 
-The parsed field type. It can be one of `text`, `richText`, `checkbox`, `radio`, `combobox`, `listbox`, `button`, `signature` and `unknown`.
-
-File fields are exposed with the type `file` and use the same value shape as text fields.
+The parsed field type. It can be one of `text`, `checkbox`, `radio`, `combobox`, `listbox`, `button`, `signature` and `unknown`.
 
 ### value
 
 The current value of the field. The concrete type depends on the field type:
 
-- For `text`, `richText`, `button` and `signature` fields, it is a `string`.
+- For `text`, `button` and `signature` fields, it is a `string`.
 - For `checkbox` and `radio` fields, it is the current state value. The available state values are listed in `options`, and `"Off"` means that the control is not selected.
 - For `combobox` fields, it is the value of the selected option.
 - For `listbox` fields, it is the selected value, or a `string[]` when the list box allows multiple selection.

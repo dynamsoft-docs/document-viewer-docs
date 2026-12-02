@@ -32,7 +32,7 @@ interface EditableFieldProps {
 
 The value to write to the field. The accepted value depends on the field type:
 
-- For `text`, `richText` and `file` fields, only a `string` is accepted.
+- For `text` fields, only a `string` is accepted.
 - For `button` and `signature` fields, a `string` is accepted, but it currently has no practical effect.
 - For `checkbox`, `radio` and `combobox` fields, only a `string` that is included in the field options is accepted.
 - For `listbox` fields, a `string`, a `string[]` or `null` is accepted. For single-select list boxes, the first valid value in the array is used. For multi-select list boxes, invalid entries are filtered out and the valid entries are kept in order; an empty array clears the selection. A `null` value is accepted only by `listbox` and `combobox` fields and clears the selection.
