@@ -104,7 +104,7 @@ or
 
   ```html
   <script src="./node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-camera.js"></script>
-  <script src="../node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-annotation.js"></script>
+  <script src="./node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-annotation.js"></script>
   <script src="./node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-image-pdf.js"></script>
   <script src="./node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-form.js"></script>
   ```
