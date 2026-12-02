@@ -46,8 +46,7 @@ Viewers are used to display the data. According to the different uses of viewers
 - [Capture Viewer]({{ site.features }}viewers/captureviewer.html)
 - [Perspective Viewer]({{ site.features }}viewers/perspectiveviewer.html)
 - [Browse Viewer]({{ site.features }}viewers/others.html#browse-viewer)
-- [Custom Viewer]({{ site.features }}viewers/others.html#custom-viewer)
-{% comment %}- [Data synchronisation between viewers]({{ site.features }}viewers/datasync.html){% endcomment %}
+
 
 ## Plugins and On-Demand Loading
 
