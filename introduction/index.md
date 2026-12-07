@@ -11,7 +11,7 @@ description: Powerful JavaScript PDF viewer & document viewer SDK. Integrate sea
 
 # Introduction to Dynamsoft Document Viewer
 
-Dynamsoft Document Viewer is a browser-based JavaScript SDK designed for viewing and editing images and PDFs. It provides a wide range of functionalities, including PDF annotation, page manipulation, image quality enhancement, and document saving. To see it in action, please visit this [online demo](https://demo.dynamsoft.com/document-viewer/).
+Dynamsoft Document Viewer is a browser-based JavaScript SDK designed for viewing and editing images and PDFs. It provides a wide range of functionalities, including PDF annotation, PDF form filling, page manipulation, image quality enhancement, and document saving. To see it in action, please visit this [online demo](https://demo.dynamsoft.com/document-viewer/).
 
 ## Security
 
@@ -27,7 +27,19 @@ Dynamsoft Document Viewer is designed to work seamlessly across different browse
 
 Users can open, edit, and save PDFs, as well as images in various formats, such as JPEG, PNG, and TIFF.
 
-## Annotation Types
+
+## Data Management Concepts
+
+Dynamsoft Document Viewer organizes data using two main concepts: "document" and "page." A document can contain one or multiple pages, and each page must belong to a single document.
+
+- [Document Management](/features/datamanagement/docmanagement.md)
+- [Page Management](/features/datamanagement/pagemanagement.md)
+
+If you are using the default UI of DDV, data processing and management are handled internally.
+
+Dynamsoft Document Viewer also handles the data of PDF annotations and forms.
+
+### Annotation Types
 
 Dynamsoft Document Viewer supports a variety of annotation types to enhance document interaction and collaboration. Users can add, edit, and delete annotations such as:
 
@@ -40,19 +52,9 @@ Dynamsoft Document Viewer supports a variety of annotation types to enhance docu
 - freehand drawing
 - redaction
 
-## Data Management Concepts
+### PDF Form Filling
 
-Dynamsoft Document Viewer organizes data using two main concepts: "document" and "page." A document can contain one or multiple pages, and each page must belong to a single document.
-
-- Page: The smallest unit of data management. Each page has a unique page ID.
-- Document: A collection of pages, each with a unique doc ID. Documents collectively make up the entire data set.
-
-Managing data, therefore, involves managing documents and pages.
-
-- [Document Management]({{ site.features }}datamanagement/docmanagement.html)
-- [Page Management]({{ site.features }}datamanagement/pagemanagement.html)
-
-If you are using the default UI of DDV, data processing and management are handled internally.
+Dynamsoft Document Viewer supports filling PDF forms. You can query form fields, update field values and other editable properties, and save the updated data back to the PDF. Form controls are rendered in the Edit Viewer, where users can fill them in. See [Form Management](/features/datamanagement/form-management.md) for details.
 
 ## UI Customization
 

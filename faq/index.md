@@ -12,4 +12,5 @@ permalink: /faq/index.html
 
 # FAQ
 
+- [How to use Dynamsoft Document Viewer in a Shadow DOM]({{ site.faq }}shadowdom.html)
 - [How to acquire scanned images from the scanner?](https://www.dynamsoft.com/web-twain/docs/faq/dwt-with-annotation.html)

@@ -12,6 +12,28 @@ permalink: /releasenotes/index.html
 
 # Release Notes
 
+## 5.1.0 (12/24/2026)
+
+### New Features
+
+Added [PDF form filling](/features/datamanagement/form-management.md) support.
+
+### Improvements
+
+* Improved the support for using in Shadow DOM.
+* Improved the printing function, which no longer opens a new window on current browsers.
+* Improved the undo behavior of a text annotation, which restores the entire text to the state when the editing session started.
+* Improved the plugin loading logic. Plugins must be installed before creating any viewer or document. Installing a new plugin after a viewer or document that has been created fails.
+* Removed bundled fonts to use system font by default.
+
+### Deprecated APIs
+
+Marked the following APIs as deprecated.
+
+* `CaptureViewer`
+* `DocumentDetect` and `EnumDocumentDetectionStatus`
+* The `documentBoundariesDetect` processing handler
+
 ## 5.0.2 (12/03/2026)
 
 Updated third-party libraries to enhance security. 

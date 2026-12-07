@@ -26,11 +26,13 @@ permalink: /api/namespace/ddv.html
 | ------------------------------- | ------------------------------------------------- |
 | [`<static> documentManager`](#static-documentmanager)   | [`DocumentManager`]({{ site.api }}class/documentmanager.html) instance.   |
 | [`<static> annotationManager`](#static-annotationmanager)   | [`AnnotationManager`]({{ site.api }}class/annotationmanager.html) instance. |
+| [`<static> formManager`](#static-formmanager)   | [`FormManager`]({{ site.api }}class/formmanager.html) instance. It is `undefined` if the form plugin is not installed. |
 
 **Classes**
 
 - [DocumentManager]({{ site.api }}class/documentmanager.html)
 - [AnnotationManager]({{ site.api }}class/annotationmanager.html)
+- [FormManager]({{ site.api }}class/formmanager.html)
 - [EditViewer]({{ site.api }}class/editviewer.html)
 - [CaptureViewer]({{ site.api }}class/captureviewer.html)
 - [PerspectiveViewer]({{ site.api }}class/perspectiveviewer.html)
@@ -151,6 +153,34 @@ await Dynamsoft.DDV.Core.init();
 const annotManager = Dynamsoft.DDV.annotationManager;
 ```
 
+### `<static>` formManager
+
+[`FormManager`]({{ site.api }}class/formmanager.html) instance. It is `undefined` if the form [plugin](/features/plugins-and-on-demand-loading.md) is not installed.
+
+**Syntax**
+
+```typescript
+formManager: FormManager | undefined;
+```
+
+**Remark**
+
+- The form plugin depends on the annotation plugin. Install `AnnotationPlugin` before `FormPlugin`.
+- Install the plugins before creating any viewer or document.
+
+**Code Snippet**
+
+```typescript
+Dynamsoft.DDV.Core.license = "Your-License-String";
+Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine"; // lead to a folder containing the distributed WASM files
+await Dynamsoft.DDV.Core.init(); 
+
+Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
+Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
+
+const formManager = Dynamsoft.DDV.formManager;
+```
+
 
 ## Methods
 
@@ -267,7 +297,14 @@ static use(plugin: DDVPlugin): boolean;
 Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.CameraPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
+Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
 ```
+
+**Remark**
+
+- Install the plugins before creating any viewer or document. Once a viewer or document exists, installing a new plugin fails.
+- Calling `use()` with an already installed plugin is safe. It does not install the plugin again and is not restricted by the timing rule above.
+- Some plugins depend on other plugins. For example, `FormPlugin` requires `AnnotationPlugin`, so `AnnotationPlugin` must be installed first.
 
 **Exception**
 
@@ -275,6 +312,8 @@ Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
  ---------- | ------------------------------------------------------------ 
  -80100     | *XXX(API)*: *XXX(ParameterName)* is invalid.                
  -80102     | *XXX(API)*: *XXX(ParameterName)* is missing.                
+ -80502     | The '<%api%>' plugin must be installed before using the '<%param%>' plugin.
+ -80503     | The '<%param%>' plugin cannot be installed after a viewer or document has been created.
 
 
 ## Properties

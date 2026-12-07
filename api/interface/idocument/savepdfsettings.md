@@ -123,6 +123,10 @@ type SaveAnnotation = "none" | "image" | "annotation" | "flatten";
 
 - `flatten`: saving annotations as page content.
 
+**Remark**
+
+As for widget annotations of form fields, only the `flatten` type will apply changes to them.
+
 ### imageScaleFactor
 
 Specify the scale factor of the images in the file.
