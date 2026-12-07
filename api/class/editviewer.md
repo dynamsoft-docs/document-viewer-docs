@@ -1641,7 +1641,6 @@ if (content instanceof HTMLInputElement) {
 **Remark**
 
 - A [`FieldElement`]({{ site.api }}interface/fieldelement.html) contains the `container` and the `content` DOM elements of a widget. The `container` is the outer `<section>` element of the widget, and the `content` is the actual form element, such as `<input>`, `<select>` or `<textarea>`.
-- Only the controls already rendered in the current viewer are returned. The controls in virtual-rendered, invisible, or destroyed pages are not included in the result.
 - The returned elements belong to the current document opened in this viewer only. The elements of the same group in the thumbnail, other viewers, or other documents are not mixed in.
 - The elements are managed by the viewer. You can read or focus the `content` element, but do not replace or remove the `container` or `content` element.
 

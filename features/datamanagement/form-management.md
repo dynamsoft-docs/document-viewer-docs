@@ -86,7 +86,7 @@ The properties you can update are defined in [`EditableFieldProps`]({{ site.api 
 
 ### Get the widget DOM elements
 
-Use [`getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) to get the widget DOM elements of a field that are already rendered in the current `EditViewer`. Each returned [`FieldElement`]({{ site.api }}interface/fieldelement.html) contains the `container` and the `content` DOM elements of a widget. The result only contains the controls already rendered in the current viewer; the controls in virtual-rendered, invisible, or destroyed pages are not included.
+Use [`getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) to get the widget DOM elements of a field that are already rendered in the current `EditViewer`. Each returned [`FieldElement`]({{ site.api }}interface/fieldelement.html) contains the `container` and the `content` DOM elements of a widget.
 
 ```typescript
 const elements = editViewer.getFieldElements(fieldUid);
