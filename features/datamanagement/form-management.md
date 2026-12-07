@@ -140,7 +140,6 @@ Dynamsoft.DDV.formManager.on("formFieldModified", (event) => {
 - When the same document is opened in multiple `EditViewer` instances, they share the field state. A field modified by user input or `setFieldProps()` in one viewer is synchronized to the rendered controls in the other viewers.
 - Form filling and `setFieldProps()` updates are not added to the DDV undo/redo stack. Undo/redo for ordinary annotations does not revert these field updates.
 - Widget annotations of form fields are not exposed by `AnnotationManager`, such as through `getAnnotationsByPage()`, `getAnnotationsByDoc()` or `getAnnotationsByUids()`. Do not create, select, delete or modify them through the ordinary annotation APIs; use `FormManager` to query fields and `getFieldElements()` to access the rendered controls.
-- Cropping or rotating a page does not change the field state or the interaction rules. The display position, orientation and hit area of the controls are updated with the page.
 
 ## A complete example
 
