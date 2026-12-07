@@ -136,4 +136,9 @@ Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
 ```
 
-> Note: The form plugin must be installed after the annotation plugin. Please refer to [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
+> [!NOTE]
+> The form plugin must be installed after the annotation plugin. Please refer to [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
+
+> [!NOTE]
+> All plugins must be installed before creating any viewer or document (since v5.1.0).
+
