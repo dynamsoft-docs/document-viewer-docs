@@ -26,18 +26,20 @@ The default desktop toolbar includes `Download` and `Print`; the mobile toolbar 
 const ddv = Dynamsoft.DDV;
 
 function removeDownloadAndPrint(element) {
-    if (!element || typeof element !== "object") {
+    if (!element) {
         return element;
     }
 
+    const type = typeof element === "string" ? element : element.type;
+
     if (
-        element.type === ddv.Elements.Download ||
-        element.type === ddv.Elements.Print
+        type === ddv.Elements.Download ||
+        type === ddv.Elements.Print
     ) {
         return null;
     }
 
-    if (Array.isArray(element.children)) {
+    if (typeof element === "object" && Array.isArray(element.children)) {
         element.children = element.children
             .map(removeDownloadAndPrint)
             .filter(Boolean);
@@ -140,6 +142,162 @@ Yes. Removing the **Print** button does not disable the browser's own print comm
 ```
 
 Test the rule in the browsers you support. It prevents the viewer content from appearing in a normal browser print, but it does not prevent screenshots, screen recording, or a user who changes the CSS in DevTools. If you mount the viewer in a Shadow DOM, add the rule to the Shadow Root's stylesheet instead; see [How to use Dynamsoft Document Viewer in a Shadow DOM]({{ site.faq }}shadowdom.html).
+
+## Complete example: load a PDF and disable downloading
+
+The following page downloads a PDF from the URL stored in `pdfUrl` (`./demo.pdf` by default), opens it in `EditViewer`, removes the Download and Print buttons, and blocks the document save and print APIs. Replace the license key and `pdfUrl` with your own values.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DDV - Prevent PDF Download</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.css">
+    <style>
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+        #viewer {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Hide the viewer when the user presses Ctrl+P. */
+        @media print {
+            .ddv-edit-viewer-desktop,
+            .ddv-edit-viewer-mobile {
+                display: none !important;
+            }
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.js"></script>
+</head>
+<body>
+    <div id="viewer"></div>
+
+    <script>
+        (async () => {
+            const ddv = Dynamsoft.DDV;
+
+            // 1. Initialize DDV.
+            // Public trial license, valid for 24 hours.
+            ddv.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
+            ddv.Core.engineResourcePath =
+                "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
+            await ddv.Core.init();
+
+            // 2. Remove Download and Print from the default EditViewer UI.
+            const removeDownloadAndPrint = (element) => {
+                if (!element) {
+                    return element;
+                }
+
+                const type =
+                    typeof element === "string" ? element : element.type;
+
+                if (
+                    type === ddv.Elements.Download ||
+                    type === ddv.Elements.Print
+                ) {
+                    return null;
+                }
+
+                if (
+                    typeof element === "object" &&
+                    Array.isArray(element.children)
+                ) {
+                    element.children = element.children
+                        .map(removeDownloadAndPrint)
+                        .filter(Boolean);
+                }
+
+                return element;
+            };
+
+            const uiConfig = ddv.getDefaultUiConfig("editViewer");
+            removeDownloadAndPrint(uiConfig);
+
+            // 3. Disable the document save and print APIs.
+            const documentManager = ddv.documentManager;
+
+            const blockSave = () =>
+                Promise.reject(new Error("Downloading is disabled."));
+            const blockPrint = () => false;
+
+            const lockDocument = (doc) => {
+                if (!doc) {
+                    return;
+                }
+
+                doc.saveToPdf = blockSave;
+                doc.saveToPng = blockSave;
+                doc.saveToJpeg = blockSave;
+                doc.saveToTiff = blockSave;
+                doc.print = blockPrint;
+            };
+
+            // Lock existing documents.
+            documentManager.getAllDocuments().forEach(lockDocument);
+
+            // Lock documents created later.
+            documentManager.on("documentCreated", ({ docUid }) => {
+                lockDocument(documentManager.getDocument(docUid));
+            });
+
+            // 4. Create the EditViewer with the modified UI config.
+            const editViewer = new ddv.EditViewer({
+                container: "viewer",
+                uiConfig,
+            });
+
+            // 5. Download a PDF and open it.
+            // Replace this with the URL of your PDF. If the PDF is on a
+            // different origin, that origin must allow CORS, or you can use
+            // a relative URL such as "./demo.pdf" and host the file next to
+            // this page.
+            const pdfUrl = "./demo.pdf";
+            const response = await fetch(pdfUrl);
+
+            if (!response.ok) {
+                throw new Error(
+                    `Failed to download the sample PDF: ${response.status}`
+                );
+            }
+
+            const pdfBlob = await response.blob();
+            const doc = documentManager.createDocument({
+                name: "prevent-download-demo",
+            });
+
+            await doc.loadSource(pdfBlob);
+            editViewer.openDocument(doc.uid);
+        })().catch((error) => {
+            console.error(error);
+        });
+    </script>
+</body>
+</html>
+```
+
+Change `pdfUrl` in the sample to the URL of your PDF. If the PDF is served from a different origin, that server must allow CORS. In production, fetch the PDF from your own authenticated endpoint instead.
+
+Place `demo.pdf` next to the HTML file and serve the folder over HTTP. Opening the page directly from the file system can block `fetch()` because of the browser's local-file policy.
+
+To verify that the API guard is active, run the following in the browser console. It should reject with `Downloading is disabled.`:
+
+```javascript
+const doc = Dynamsoft.DDV.documentManager.getAllDocuments()[0];
+await doc.saveToPdf();
+```
+
+The reader should no longer see the Download or Print buttons, and the document APIs cannot be used to save a PDF through the normal `IDocument` interface. As explained above, this prevents ordinary users from downloading the file, but it is not designed to stop someone who modifies the page or inspects the network traffic.
 
 ## When do you need server-side protection?
 
