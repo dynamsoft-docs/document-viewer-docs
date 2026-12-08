@@ -19,7 +19,7 @@ Enumeration for stamp annotation icon. It is undefined if the annotation plugin 
 enum EnumStampIcon { 
     REJECTED = "rejected", 
     ACCEPTED = "accepted", 
-    INIT_ALHERE = "initalHere",
+    INITIAL_HERE = "initalHere",
     SIGN_HERE = "signHere",
     WITNESS = "witness",
     APPROVED = "approved",
@@ -38,7 +38,7 @@ enum EnumStampIcon {
 | ------------- | ------------------- |
 | REJECTED      | ![Stamp Rejected](/assets/imgs/stampRejected.png)                    |
 | ACCEPTED      | ![Stamp Accepted](/assets/imgs/stampAccepted.png)                    |
-| INITAL_HERE   | ![Stamp InitalHere](/assets/imgs/stampInitalHere.png)                    |
+| INITIAL_HERE   | ![Stamp InitalHere](/assets/imgs/stampInitalHere.png)                    |
 | SIGN_HERE     | ![Stamp SignHere](/assets/imgs/stampSignHere.png)                    |
 | WITNESS       | ![Stamp Witness](/assets/imgs/stampWitness.png)                    |
 | APPROVED      | ![Stamp Approved](/assets/imgs/stampApproved.png)                    |
