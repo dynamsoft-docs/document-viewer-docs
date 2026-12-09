@@ -49,6 +49,7 @@ Add the dependency with the following code:
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.js"></script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.css">
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-annotation.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-form.js"></script>
 ```
 
 You can refer to [Adding the dependency]({{ site.gettingstarted }}add_dependency.html).
@@ -92,8 +93,9 @@ Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
 Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
 // Wasm files are loaded on demand by default. Uncomment to preload all.
 // Dynamsoft.DDV.Core.loadWasm();
-// Load the annotation plugin.
+// Load the annotation plugin and the form plugin.
 Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
+Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
 await Dynamsoft.DDV.Core.init(); 
 ```
 
@@ -120,6 +122,7 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.css">
     <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-annotation.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-form.js"></script>
 </head>
 <style>
     html,body {
@@ -147,8 +150,9 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
         Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
         // Wasm files are loaded on demand by default. Uncomment to preload all.
         // Dynamsoft.DDV.Core.loadWasm();
-        // Load the annotation plugin.
+        // Load the annotation plugin and the form plugin.
         Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
+        Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
         await Dynamsoft.DDV.Core.init();
         const editViewer = new Dynamsoft.DDV.EditViewer({
             container: "container",
