@@ -12,7 +12,7 @@ permalink: /releasenotes/index.html
 
 # Release Notes
 
-## 5.1.0 (12/24/2026)
+## 5.1.0 (12/17/2026)
 
 ### New Features
 
