@@ -68,4 +68,4 @@ Dynamsoft Document Viewer is built to support a wide range of document-centric w
 * **Perspective Viewer**: Allows document cropping with perspective transformation.
 * **Browse Viewer**: Suitable for previewing and reordering multi-page documents.
 
-It is a great companion for other document scanning SDKs like [Dynamic Web TWAIN](https://www.dynamsoft.com/web-twain/overview/) and [Dynamsoft Mobile document Scanner](https://www.dynamsoft.com/use-cases/mobile-document-scanner/).
+It is a great companion for other document scanning SDKs like [Dynamic Web TWAIN](https://www.dynamsoft.com/web-twain/overview/) and [Dynamsoft Mobile Document Scanner](https://www.dynamsoft.com/use-cases/mobile-document-scanner/).
