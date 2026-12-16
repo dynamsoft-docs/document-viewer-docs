@@ -88,7 +88,7 @@ For HelloWorld, we define below elements.
 
 ```javascript
 // Public trial license which is valid for 24 hours
-// You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv
+// You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv&deploymenttype=browser
 Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
 Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
 // Wasm files are loaded on demand by default. Uncomment to preload all.
@@ -96,6 +96,7 @@ Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-
 // Load the annotation plugin and the form plugin.
 Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
+// Preload DDV Resource
 await Dynamsoft.DDV.Core.init(); 
 ```
 
@@ -105,7 +106,6 @@ await Dynamsoft.DDV.Core.init();
 // Create an edit viewer
 const editViewer = new Dynamsoft.DDV.EditViewer({
     container: "container",
-    uiConfig: Dynamsoft.DDV.getDefaultUiConfig("editViewer"),
 });
 ```
 
@@ -145,18 +145,17 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
 <script type="module">
     (async () => {
         // Public trial license which is valid for 24 hours
-        // You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv
+        // You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv&deploymenttype=browser
         Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
         Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
-        // Wasm files are loaded on demand by default. Uncomment to preload all.
-        // Dynamsoft.DDV.Core.loadWasm();
-        // Load the annotation plugin and the form plugin.
+        // Use DDV Plugin
         Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
         Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
+        // Preload DDV Resource
         await Dynamsoft.DDV.Core.init();
+
         const editViewer = new Dynamsoft.DDV.EditViewer({
             container: "container",
-            uiConfig: Dynamsoft.DDV.getDefaultUiConfig("editViewer"),
         });
     })();
 </script>

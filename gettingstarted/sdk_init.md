@@ -53,7 +53,7 @@ await Dynamsoft.DDV.Core.init();
 
 ```javascript
 Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9"; // Public trial license which is valid for 24 hours
-Dynamsoft.DDV.Core.engineResourcePath = "./node_modules/dynamsoft-document-viewer/dist/engine";// Lead to a folder containing the distributed WASM files
+Dynamsoft.DDV.Core.engineResourcePath = "/dynamsoft-document-viewer/dist/engine";// Lead to a folder containing the distributed WASM files
 await Dynamsoft.DDV.Core.loadWasm();
 await Dynamsoft.DDV.Core.init(); 
 ```
@@ -61,6 +61,9 @@ await Dynamsoft.DDV.Core.init();
 <div class="multi-panel-end"></div>
 
 <div class="multi-panel-switching-end"></div>
+
+> [!NOTE]
+> The "Host the SDK yourself" examples assume the SDK resources are hosted at `/dynamsoft-document-viewer/dist/`. See [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html) to learn how to download, host and configure the resources.
 
 ### deviceFriendlyName
 
@@ -95,7 +98,7 @@ await Dynamsoft.DDV.Core.init();
 
 ```javascript
 Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";// Public trial license which is valid for 24 hours
-Dynamsoft.DDV.Core.engineResourcePath = "./node_modules/dynamsoft-document-viewer/dist/engine"; // Lead to a folder containing the distributed WASM files
+Dynamsoft.DDV.Core.engineResourcePath = "/dynamsoft-document-viewer/dist/engine"; // Lead to a folder containing the distributed WASM files
 Dynamsoft.DDV.Core.deviceFriendlyName = "Dynamsoft-iPhone"; // A string representing the device which is easier to recognize than its UUID
 await Dynamsoft.DDV.Core.loadWasm();
 await Dynamsoft.DDV.Core.init(); 

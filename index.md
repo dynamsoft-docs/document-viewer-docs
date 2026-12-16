@@ -12,10 +12,12 @@ description: Dynamsoft Document Viewer Documentation Homepage
 - Getting Started
     - [System Requirements]({{ site.gettingstarted }}sys_requirements.html)
     - [Adding the dependency]({{ site.gettingstarted }}add_dependency.html)
+    - [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html)
     - [SDK Initialization]({{ site.gettingstarted }}sdk_init.html) 
     - [Creating HelloWorld]({{ site.gettingstarted }}helloworld.html)
     - Libraries and Frameworks
         - [Angular](/gettingstarted/angular.md)
+        - [Next.js](/gettingstarted/next.md)
         - [React](/gettingstarted/react.md)
         - [Vue](/gettingstarted/vue.md)
 - [Features]({{ site.features }}index.html)

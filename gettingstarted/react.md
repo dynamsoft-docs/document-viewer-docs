@@ -13,9 +13,9 @@ description: Learn how to integrate Dynamsoft Document Viewer into your React pr
 
 This guide will show you how to integrate Dynamsoft Document Viewer into a React project.
 
-You can can download the sample on GitHub:
+You can download the sample on GitHub:
 
-![Download](/assets/imgs/download.png)[React Helloworld](https://github.com/Dynamsoft/document-viewer-samples/blob/main/hello-world/react-vite)
+![Download](/assets/imgs/download.png)[React Helloworld](https://github.com/Dynamsoft/document-viewer-samples/tree/main/hello-world/react-vite)
 
 ## Preparation
 
@@ -31,90 +31,79 @@ npm create vite@latest ddv-react -- --template react
 
 ## Add Dependencies
 
-1. Install Dynamsoft Document Viewer.
+Install Dynamsoft Document Viewer.
 
-   ```bash
-   npm install dynamsoft-document-viewer
-   ```
-   
-2. Copy the resources of Dynamsoft Document Viewer into the public folder.
+```bash
+npm install dynamsoft-document-viewer
+```
 
-   
-   1. Install `rollup-plugin-copy` as `devDependencies`.
-   
-      ```bash
-      npm install rollup-plugin-copy --save-dev
-      ```
-      
-   
-   2. Modify `vite.config.js` to copy the resources.
-   
-      ```js
-      import copy from "rollup-plugin-copy";
-      export default defineConfig({
-        plugins: [
-          copy({
-            targets: [
-              {
-                src: "node_modules/dynamsoft-document-viewer/dist",
-                dest: "public/dynamsoft-document-viewer",
-              },
-            ],
-            hook: "buildStart",
-          }),
-          react()
-        ],
-      })
-      ```
-      
-      
+> [!NOTE]
+> The JavaScript and CSS files of the SDK are bundled by Vite through the `import` statements below. The WASM engine resources are loaded from the jsDelivr CDN by default. If you want to serve the resources from your own server, please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html).
+
 ## Create a Document Viewer Component
 
-1. Create a viewer component file under `src\components\Viewer.jsx`.
-   
-2. Add the following content in the component file. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv).
+1. Create a viewer component file under `src/components/Viewer.jsx`.
+
+2. Add the following content in the component file. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser).
 
    ```jsx
    import { useEffect } from 'react'
    import { DDV } from 'dynamsoft-document-viewer'
-   import "dynamsoft-document-viewer/dist/ddv.css"
-   import "./Viewer.css"
+   import { AnnotationPlugin } from 'dynamsoft-document-viewer/annotation'
+   import { FormPlugin } from 'dynamsoft-document-viewer/form'
+   import 'dynamsoft-document-viewer/dist/ddv.css'
+   import './Viewer.css'
+
    export default function Viewer() {
      const init = async () => {
        DDV.on('error', (e) => {
          alert(e.message)
        })
-     
-       // Public trial license which is valid for 24 hours
-       DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
-       DDV.Core.engineResourcePath = "/dynamsoft-document-viewer/dist/engine";
-       // Preload DDV Resource
-       DDV.Core.loadWasm();
-       await DDV.Core.init();
 
-       const viewer = new DDV.EditViewer({
-         container: 'container'
-       });
+       // Public trial license which is valid for 24 hours
+       // You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser
+       DDV.Core.license = 'DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9'
+       DDV.Core.engineResourcePath = 'https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine'
+       // Use DDV Plugin
+       // DDV.use registers plugins; it is not a React hook.
+       // eslint-disable-next-line react-hooks/rules-of-hooks
+       DDV.use(AnnotationPlugin)
+       // eslint-disable-next-line react-hooks/rules-of-hooks
+       DDV.use(FormPlugin)
+       // Preload DDV Resource
+       await DDV.Core.init()
+
+       new DDV.EditViewer({
+         container: 'container',
+       })
      }
 
      useEffect(() => {
-       init();
-     },[])
+       init()
+
+       return () => {
+         DDV.unload()
+       }
+     }, [])
 
      return (
        <div id="container"></div>
      )
    }
    ```
-   
+
    `Viewer.css`:
-   
+
    ```css
    #container {
      width: 100%;
      height: 100%;
    }
    ```
+
+> [!NOTE]
+> - The form plugin depends on the annotation plugin, so it must be installed after it. Both plugins must be installed before creating any viewer or document. See [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
+> - Call `DDV.unload()` in the cleanup function to release all DDV resources when the component is unmounted.
 
 ## Use the Document Viewer Component
 
@@ -127,7 +116,7 @@ import Viewer from './components/Viewer'
 function App() {
   return (
     <>
-      <h1>Hello World for React + Vite</h1>
+      <h1>Hello World for React</h1>
       <Viewer />
     </>
   )
@@ -167,5 +156,4 @@ npm run dev
 
 ## Other Samples
 
-You can find other samples on [this GitHub repo](https://github.com/Dynamsoft/document-viewer-samples/).
-
+You can find other samples on [this GitHub repo](https://github.com/Dynamsoft/document-viewer-samples/tree/main/hello-world).
