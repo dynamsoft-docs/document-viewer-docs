@@ -25,7 +25,6 @@ It is `undefined` if the form [plugin](/features/plugins-and-on-demand-loading.m
 | [`getFields()`](#getfields) | Return an array of all field objects in the specified document. |
 | [`getFieldByUid()`](#getfieldbyuid) | Get a form field by the field uid. |
 | [`setFieldProps()`](#setfieldprops) | Update the properties of a form field. |
-| [`dispose()`](#dispose) | Destroy the `FormManager` instance and release its event listeners. |
 
 **Events**
 
@@ -173,21 +172,6 @@ console.log(updatedField?.value, updatedField?.readonly);
  -80102 | *XXX(API)*: *XXX(ParameterName)* is missing. | `false`
  -80107 | *XXX(API)*: The specified form field does not exist. | `false`
  -80331 | Form fields with an unknown type cannot be updated. | `false`
-
-### dispose()
-
-Destroy the `FormManager` instance and release its event listeners.
-
-**Syntax**
-
-```typescript
-dispose(): void;
-```
-
-**Remark**
-
-- The form plugin calls this method when it is uninstalled. After the instance is disposed, its event listeners are no longer triggered.
-- Do not call any other method of a disposed `FormManager` instance.
 
 ## Events
 
