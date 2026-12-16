@@ -5,7 +5,7 @@ needGenerateH3Content: true
 noTitleIndex: true
 title: Dynamsoft Document Viewer User Interface - Viewer Config
 keywords: Documentation, Dynamsoft Document Viewer, Viewer, Viewer Config
-breadcrumbText: UiConfig
+breadcrumbText: Viewer Config
 description: Dynamsoft Document Viewer Documentation Viewer Config part
 permalink: /viewer/viewerconfig.html
 ---

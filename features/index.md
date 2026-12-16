@@ -5,7 +5,7 @@ needGenerateH3Content: true
 noTitleIndex: true
 title: Dynamsoft Document Viewer Features
 keywords: Documentation, Dynamsoft Document Viewer, Features
-breadcrumbText: User Interface
+breadcrumbText: Features
 description: Dynamsoft Document Viewer Documentation Features
 permalink: /features/index.html
 ---

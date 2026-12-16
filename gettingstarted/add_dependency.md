@@ -3,14 +3,14 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer Getting Started - Adding the dependency
+title: Dynamsoft Document Viewer Getting Started - Adding the Dependency
 keywords: Documentation, Dynamsoft Document Viewer, Getting Started, Adding the dependency
-breadcrumbText: Adding the dependency
+breadcrumbText: Adding the Dependency
 description: Dynamsoft Document Viewer Documentation Getting Started, Adding the dependency
 permalink: /gettingstarted/add_dependency.html
 ---
 
-# Adding the dependency
+# Adding the Dependency
 
 To use the SDK, we need to include the package below.
 
