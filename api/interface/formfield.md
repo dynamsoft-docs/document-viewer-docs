@@ -21,19 +21,19 @@ The returned object is a read-only snapshot. To update a field, call [`FormManag
 ```typescript
 type FormField = FormFieldBase & ({
   type: "checkbox" | "radio";
-  value?: string;
+  value?: string | null;
   options: string[];
 } | {
   type: "combobox";
-  value?: string;
+  value?: string | null;
   options: FormFieldOption[];
 } | {
   type: "listbox";
-  value?: string | string[];
+  value?: string | string[] | null;
   options: FormFieldOption[];
 } | {
-  type: "text" | "richText" | "button" | "signature" | "unknown";
-  value?: string;
+  type: "text" | "file" | "richText" | "button" | "signature" | "unknown";
+  value?: string | null;
   options?: never;
 });
 
