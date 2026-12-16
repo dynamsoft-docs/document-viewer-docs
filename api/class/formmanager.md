@@ -160,7 +160,7 @@ console.log(updatedField?.value, updatedField?.readonly);
 - The operation updates the field data and notifies the associated rendered controls in the document to refresh. The updated field data is written to the PDF when the document is saved.
 - Passing an empty object `{}` to an existing field returns `true` without modifying the field, synchronizing the controls, or triggering the `formFieldModified` event.
 - A property whose value does not change does not trigger the `formFieldModified` event.
-- The accepted `value` depends on the field type. A field whose type is `unknown` cannot be updated.
+- The accepted `value` depends on the field type. A field whose type is `unknown` cannot be updated. Only `listbox` and `combobox` fields can be set to `null` to clear the selection.
 - If the properties fail validation, nothing is modified and no event is triggered. A value that can be normalized to a valid value is committed, and ignored values are reported through warnings.
 - Updating `value` synchronizes the rendered controls, but it does not dispatch the native DOM `change` event. Modifying the DOM elements directly does not necessarily update the field data.
 - If the field is not found, no other fields or documents are modified.

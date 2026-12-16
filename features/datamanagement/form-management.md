@@ -80,7 +80,7 @@ Dynamsoft.DDV.formManager.setFieldProps(fieldUid, {
 });
 ```
 
-The properties you can update are defined in [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html): `value`, `alternateName`, `readonly`, `required` and `visible`. The accepted `value` depends on the field type, and a field whose type is `unknown` cannot be updated. Passing an empty object or a value that does not actually change the field returns `true` without triggering the `formFieldModified` event.
+The properties you can update are defined in [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html): `value`, `alternateName`, `readonly`, `required` and `visible`. The accepted `value` depends on the field type, and a field whose type is `unknown` cannot be updated. Only `listbox` and `combobox` fields can be set to `null` to clear the selection. Passing an empty object or a value that does not actually change the field returns `true` without triggering the `formFieldModified` event.
 
 ## Locate the rendered form widgets in the viewer
 

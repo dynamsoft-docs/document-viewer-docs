@@ -81,6 +81,8 @@ The current value of the field. The concrete type depends on the field type:
 - For `combobox` fields, it is the value of the selected option.
 - For `listbox` fields, it is the selected value, or a `string[]` when the list box allows multiple selection.
 
+The value can be `null`, which means that the field has no value. Only `listbox` and `combobox` fields can be set to `null` with [`FormManager.setFieldProps()`]({{ site.api }}class/formmanager.html#setfieldprops) to clear the selection.
+
 ### options
 
 The available options of the field:
