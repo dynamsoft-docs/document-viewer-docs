@@ -70,13 +70,13 @@ The logical name of the PDF form field. A logical field may correspond to multip
 
 ### type
 
-The parsed field type. It can be one of `text`, `richText`, `checkbox`, `radio`, `combobox`, `listbox`, `button`, `signature` and `unknown`.
+The parsed field type. It can be one of `text`, `file`, `richText`, `checkbox`, `radio`, `combobox`, `listbox`, `button`, `signature` and `unknown`.
 
 ### value
 
 The current value of the field. The concrete type depends on the field type:
 
-- For `text`, `richText`, `button` and `signature` fields, it is a `string`.
+- For `text`, `file`, `richText`, `button` and `signature` fields, it is a `string`.
 - For `checkbox` and `radio` fields, it is the current state value. The available state values are listed in `options`, and `"Off"` means that the control is not selected.
 - For `combobox` fields, it is the value of the selected option.
 - For `listbox` fields, it is the selected value, or a `string[]` when the list box allows multiple selection.
