@@ -18,3 +18,4 @@ In actual scenarios, the default UI may not meet all requirements. Developers wi
     - [Layout]({{ site.ui }}customize/layout.html)
     - [Elements]({{ site.ui }}customize/elements.html)
     - [Update UI dynamically]({{ site.ui }}customize/dynamically.html)
+    - [Fonts]({{ site.ui }}customize/font.html)

@@ -57,6 +57,7 @@ description: Dynamsoft Document Viewer Documentation Homepage
         - [Layout]({{ site.ui }}customize/layout.html)
         - [Elements]({{ site.ui }}customize/elements.html)
         - [Update UI dynamically]({{ site.ui }}customize/dynamically.html)
+        - [Fonts]({{ site.ui }}customize/font.html)
 - [API Reference]({{ site.api }}index.html)
 - [Release Notes]({{ site.releasenotes }}index.html)
 - [FAQ]({{ site.faq }}index.html)

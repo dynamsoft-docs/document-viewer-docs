@@ -28,3 +28,4 @@ permalink: /ui/index.html
         - [Layout]({{ site.ui }}customize/layout.html)
         - [Elements]({{ site.ui }}customize/elements.html)
         - [Update UI dynamically]({{ site.ui }}customize/dynamically.html)
+        - [Fonts]({{ site.ui }}customize/font.html)

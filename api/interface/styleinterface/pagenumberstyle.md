@@ -100,7 +100,7 @@ The size of page number font.
 
 ### fontFamily
 
-The font-family of page number font.
+The font-family of page number font. Default value: `sans-serif`.
 
 ![Page Number](/assets/imgs/pagenumber-1.png)
 
