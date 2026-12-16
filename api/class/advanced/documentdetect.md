@@ -22,7 +22,9 @@ The APIs for this class include:
 ----------------------------|---------------------------------------------
  [`detect()`](#detect)                   | Detect the boundaries quadrangle.                   
  [`processDetectResult()`](#processdetectresult)      | Process the detected result.                
- [`getStatusMsg()`](#getstatusmsg)             | Get the message of status during detection.             
+ [`getStatusMsg()`](#getstatusmsg)             | Get the message of status during detection.         
+
+{% include deprecated.md %}
 
 ## detect()
 
