@@ -42,7 +42,7 @@ if (field) {
 }
 ```
 
-The returned object is a [`FormField`]({{ site.api }}interface/formfield.html). All the properties except `alternateName` and `widgets` are optional and may vary depending on the field type, so you must handle missing properties in your business code. For example, a text field uses a `string` value, while a check box uses one of the state values listed in `field.options` (`"Off"` means unchecked).
+The returned object is a [`FormField`]({{ site.api }}interface/formfield.html).
 
 ## Update the properties of a field
 
