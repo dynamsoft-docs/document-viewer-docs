@@ -817,6 +817,10 @@ firstDoc.print({
 });
 ```
 
+**Remark**
+
+On mobile browsers and desktop Safari < 15.6, it will open a new page to print.
+
 **Exception**
 
  Error Code  | Error Message                                        
