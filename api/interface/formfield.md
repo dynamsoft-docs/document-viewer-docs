@@ -115,7 +115,6 @@ The processed extended field data kept by the form service. It is not the raw PD
 
 - The available properties depend on the field type. `uid`, `alternateName`, `widgets` and `type` are always present; `value` is optional; `options` is only defined for `checkbox`, `radio`, `combobox` and `listbox` fields. Handle the properties that are not defined for a field type.
 - The returned snapshot does not expose a mutable reference that can update the internal form model.
-- Form controls are only rendered and displayed in [`EditViewer`]({{ site.api }}class/editviewer.html). The snapshot itself is available regardless of which viewer type is used.
 
 ## Related
 
