@@ -91,6 +91,7 @@ permalink: /api/errorlist.html
  -80327     | The specified annotation(s) are not on the specified page or do not exist.
  -80328     | Rectangle-type redaction requires exactly one rect.
  -80329     | The specified form field does not exist in the current document.
+ -80330     | The viewer has been created in a shadow root without its CSS fully appended, so it may not be styled correctly.
  -80331     | Form fields with an unknown type cannot be updated.
  -80332     | The field cannot be located because its type is unknown or no associated field element exists.
 
