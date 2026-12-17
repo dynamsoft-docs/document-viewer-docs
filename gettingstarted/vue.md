@@ -13,9 +13,9 @@ description: Learn how to integrate Dynamsoft Document Viewer into your Vue proj
 
 This guide will show you how to integrate Dynamsoft Document Viewer into a Vue project.
 
-You can can download the sample on GitHub:
+You can download the sample on GitHub:
 
-![Download](/assets/imgs/download.png)[Vue Helloworld](https://github.com/Dynamsoft/document-viewer-samples/blob/main/hello-world/vue)
+![Download](/assets/imgs/download.png)[Vue Helloworld](https://github.com/Dynamsoft/document-viewer-samples/tree/main/hello-world/vue)
 
 ## Preparation
 
@@ -31,56 +31,28 @@ npm create vite@latest ddv-vue -- --template vue-ts
 
 ## Add Dependencies
 
-1. Install Dynamsoft Document Viewer.
+Install Dynamsoft Document Viewer.
 
-   ```bash
-   npm install dynamsoft-document-viewer
-   ```
-   
-2. Copy the resources of Dynamsoft Document Viewer into the public folder.
+```bash
+npm install dynamsoft-document-viewer
+```
 
-   
-   1. Install `rollup-plugin-copy` as `devDependencies`.
-   
-      ```bash
-      npm install rollup-plugin-copy --save-dev
-      ```
-      
-   
-   2. Modify `vite.config.ts` to copy the resources.
-   
-      ```js
-      import copy from "rollup-plugin-copy";
-      export default defineConfig({
-        //...
-        plugins: [
-          copy({
-            targets: [
-              {
-                src: "node_modules/dynamsoft-document-viewer/dist",
-                dest: "public/dynamsoft-document-viewer",
-              },
-            ],
-            hook: "buildStart",
-          }),
-          vue(),
-        ],
-        //...
-      })
-      ```
-      
-      
+> [!NOTE]
+> The JavaScript and CSS files of the SDK are bundled by Vite through the `import` statements below. The WASM engine resources are loaded from the jsDelivr CDN by default. If you want to serve the resources from your own server, please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html).
+
 ## Create a Document Viewer Component
 
-1. Create a viewer component file under `src/Component/viewer.vue`.
-   
-2. Add the following content in the component file. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv).
+1. Create a viewer component file under `src/Component/Viewer.vue`.
+
+2. Add the following content in the component file. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser).
 
    ```html
    <!-- eslint-disable vue/multi-word-component-names -->
    <script setup lang="ts">
-   import { onMounted } from 'vue'
+   import { onMounted, onUnmounted } from 'vue'
    import { DDV } from 'dynamsoft-document-viewer'
+   import { AnnotationPlugin } from 'dynamsoft-document-viewer/annotation'
+   import { FormPlugin } from 'dynamsoft-document-viewer/form'
    import 'dynamsoft-document-viewer/dist/ddv.css'
 
    onMounted(async () => {
@@ -89,15 +61,22 @@ npm create vite@latest ddv-vue -- --template vue-ts
      })
 
      // Public trial license which is valid for 24 hours
-     DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
-     DDV.Core.engineResourcePath = "/dynamsoft-document-viewer/dist/engine";
+     // You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser
+     DDV.Core.license = 'DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9'
+     DDV.Core.engineResourcePath = 'https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine'
+     // Use DDV Plugin
+     DDV.use(AnnotationPlugin)
+     DDV.use(FormPlugin)
      // Preload DDV Resource
-     DDV.Core.loadWasm();
-     await DDV.Core.init();
-     
-     const viewer = new DDV.EditViewer({
-       container: 'container'
-     });
+     await DDV.Core.init()
+
+     new DDV.EditViewer({
+       container: 'container',
+     })
+   })
+
+   onUnmounted(() => {
+     DDV.unload()
    })
    </script>
 
@@ -112,6 +91,10 @@ npm create vite@latest ddv-vue -- --template vue-ts
    }
    </style>
    ```
+
+> [!NOTE]
+> - The form plugin depends on the annotation plugin, so it must be installed after it. Both plugins must be installed before creating any viewer or document. See [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
+> - Call `DDV.unload()` in `onUnmounted` to release all DDV resources when the component is unmounted.
 
 ## Use the Document Viewer Component
 
@@ -157,4 +140,4 @@ npm run dev
 
 ## Other Samples
 
-You can find other samples on [this GitHub repo](https://github.com/Dynamsoft/document-viewer-samples/).
+You can find other samples on [this GitHub repo](https://github.com/Dynamsoft/document-viewer-samples/tree/main/hello-world).

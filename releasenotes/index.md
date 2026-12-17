@@ -12,6 +12,28 @@ permalink: /releasenotes/index.html
 
 # Release Notes
 
+## 5.1.0 (12/17/2026)
+
+### New Features
+
+Added [PDF form filling](/features/datamanagement/form-management.md) support.
+
+### Improvements
+
+* Improved support for use in [Shadow DOM](/faq/shadowdom.md).
+* Improved the [`print()`](/api/interface/idocument/index.md#print) function: it no longer opens a new page in modern desktop browsers, while mobile browsers and desktop Safari < 15.6 still open a new page to print.
+* Improved the undo behavior of a text annotation, which restores the entire text to the state when the editing session started.
+* Improved the plugin loading logic. Plugins must be installed before creating any viewer or document.
+* Removed bundled Open Sans font to use the system's sans-serif fonts by default ([customization guide](/ui/customize/font.md)).
+
+### Deprecated APIs
+
+Marked the following APIs as deprecated.
+
+* `CaptureViewer`
+* `DocumentDetect` and `EnumDocumentDetectionStatus`
+* The `documentBoundariesDetect` processing handler
+
 ## 5.0.2 (12/03/2026)
 
 Updated third-party libraries to enhance security. 

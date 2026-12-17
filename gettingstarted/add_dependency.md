@@ -3,20 +3,20 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer Getting Started - Adding the dependency
+title: Dynamsoft Document Viewer Getting Started - Adding the Dependency
 keywords: Documentation, Dynamsoft Document Viewer, Getting Started, Adding the dependency
-breadcrumbText: Adding the dependency
+breadcrumbText: Adding the Dependency
 description: Dynamsoft Document Viewer Documentation Getting Started, Adding the dependency
 permalink: /gettingstarted/add_dependency.html
 ---
 
-# Adding the dependency
+# Adding the Dependency
 
 To use the SDK, we need to include the package below.
 
 - `dynamsoft-document-viewer`: Required, it provides functions to create the viewers.
 
-It has several plugins that we can load on demand. Check [Plugins and On-Demand Loading](/features//plugins-and-on-demand-loading.md) to learn more.
+It has several plugins that we can load on demand. Check [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) to learn more.
 
 ## Use a CDN
 
@@ -35,6 +35,7 @@ The simplest way to include the SDK is to use either the [jsDelivr](https://jsde
   <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-camera.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-annotation.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-image-pdf.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-form.js"></script>
   ```
 
 - UNPKG
@@ -50,23 +51,12 @@ The simplest way to include the SDK is to use either the [jsDelivr](https://jsde
   <script src="https://unpkg.com/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-camera.js"></script>
   <script src="https://unpkg.com/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-annotation.js"></script>
   <script src="https://unpkg.com/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-image-pdf.js"></script>
+  <script src="https://unpkg.com/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-form.js"></script>
   ```
 
-## Host the SDK yourself
+## Install the npm package
 
-Besides using the CDN, you can also download the Solution and host related files on your own website/server before including it in your application.
-
-Options to download the SDK:
-
-- From the website
-
-  [Download the JavaScript ZIP package](https://www.dynamsoft.com/document-viewer/downloads)
-
-- yarn
-
-  ```cmd
-  yarn add dynamsoft-document-viewer@latest
-  ```
+For projects using a bundler (such as Vite, Angular CLI or Next.js), install the SDK from npm or yarn:
 
 - npm
 
@@ -74,58 +64,65 @@ Options to download the SDK:
   npm install dynamsoft-document-viewer@latest
   ```
 
-Depending on how you downloaded the SDK and where you put it, you can typically include it like this:
+- yarn
 
-  ```html
-  <!-- Upon extracting the zip package into your project, you can generally include it in the following manner -->
-  <script src="./Your-Folder/dist/ddv.js"></script>
-  <link rel="stylesheet" href="./Your-Folder/dist/ddv.css">
+  ```cmd
+  yarn add dynamsoft-document-viewer@latest
   ```
 
-  With plugins:
+Then import the SDK and its stylesheet:
 
-  ```html
-  <script src="./Your-Folder/dist/plugins/ddv-plugin-camera.js"></script>
-  <script src="./Your-Folder/dist/plugins/ddv-plugin-annotation.js"></script>
-  <script src="./Your-Folder/dist/plugins/ddv-plugin-image-pdf.js"></script>
-  ```
+```typescript
+import { DDV } from 'dynamsoft-document-viewer';
+import "dynamsoft-document-viewer/dist/ddv.css";
+```
 
-or
+With plugins, import them from their subpaths:
 
-  ```html
-  <script src="./node_modules/dynamsoft-document-viewer/dist/ddv.js"></script>
-  <link rel="stylesheet" href="./node_modules/dynamsoft-document-viewer/dist/ddv.css">
-  ```
+```typescript
+import { CameraPlugin } from 'dynamsoft-document-viewer/camera';
+import { AnnotationPlugin } from 'dynamsoft-document-viewer/annotation';
+import { ImagePdfParserPlugin } from 'dynamsoft-document-viewer/imagePdf';
+import { FormPlugin } from 'dynamsoft-document-viewer/form';
+```
 
-  With plugins:
+> [!NOTE]
+> By default, the WASM engine resources are still loaded from the jsDelivr CDN through `Dynamsoft.DDV.Core.engineResourcePath`. See [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html) if you want to serve all the SDK files from your own server.
 
-  ```html
-  <script src="./node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-camera.js"></script>
-  <script src="../node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-annotation.js"></script>
-  <script src="./node_modules/dynamsoft-document-viewer/dist/plugins/ddv-plugin-image-pdf.js"></script>
-  ```
+## Host the SDK yourself
 
-or
-
-  ```typescript
-  import { DDV } from 'dynamsoft-document-viewer';
-  import "dynamsoft-document-viewer/dist/ddv.css";
-  ```
-
-  With plugins:
-
-  ```typescript
-  import { CameraPlugin } from 'dynamsoft-document-viewer/camera';
-  import { AnnotationPlugin } from 'dynamsoft-document-viewer/annotation';
-  import { ImagePdfParserPlugin } from 'dynamsoft-document-viewer/imagePdf';
-  ```
+Instead of using a CDN, you can download the SDK and host the files on your own website/server, and include them with `<script>` tags or bundle them with your project. Please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html) for the complete guide, including how to set `engineResourcePath` and how to copy the resources in React, Vue, Angular and Next.js projects.
 
 ## Use Plugins
 
-To actually use the plugins, you also need to run the following JavaScript code:
+To actually use the plugins, you also need to run the following JavaScript code.
+
+When using `<script>` tags, the plugin scripts register the plugin classes on the `Dynamsoft.DDV` namespace:
 
 ```js
 Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.CameraPlugin);
 Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
+Dynamsoft.DDV.use(Dynamsoft.DDV.FormPlugin);
 ```
+
+When using npm imports:
+
+```ts
+import { DDV } from 'dynamsoft-document-viewer';
+import { AnnotationPlugin } from 'dynamsoft-document-viewer/annotation';
+import { CameraPlugin } from 'dynamsoft-document-viewer/camera';
+import { ImagePdfParserPlugin } from 'dynamsoft-document-viewer/imagePdf';
+import { FormPlugin } from 'dynamsoft-document-viewer/form';
+
+DDV.use(AnnotationPlugin);
+DDV.use(CameraPlugin);
+DDV.use(ImagePdfParserPlugin);
+DDV.use(FormPlugin);
+```
+
+> [!NOTE]
+> The form plugin must be installed after the annotation plugin. Please refer to [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
+
+> [!NOTE]
+> All plugins must be installed before creating any viewer or document (since v5.1.0).

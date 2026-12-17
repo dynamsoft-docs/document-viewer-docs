@@ -5,7 +5,7 @@ needGenerateH3Content: true
 noTitleIndex: true
 title: Dynamsoft Document Viewer Viewer Style - Customize
 keywords: Documentation, Dynamsoft Document Viewer, Viewer Style, Customize 
-breadcrumbText: How to Customize UI
+breadcrumbText: How to Customize Viewer
 description: Dynamsoft Document Viewer Documentation Viewer Configuration How to Customize Viewer Style
 permalink: /viewer/customize.html
 --- 

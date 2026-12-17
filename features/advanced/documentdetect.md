@@ -19,6 +19,23 @@ DDV provides [`setProcessingHandler()`]({{ site.api }}namespace/ddv.html#static-
 
 As you may know, Dynamsoft has an SDK which is named [Dynamsoft Document Normalizer](https://www.dynamsoft.com/document-normalizer/docs/web/programming/javascript/user-guide/index.html#check-the-code) and it contains two main features, "Detect the document boundaries" and "Normalize the document based on the detected boundaries". Let us take its "Detect the document boundaries" feature as the example document boundaries detection algorithm.
 
+## Before you start: include the DDV plugins
+
+The camera functionality used by Capture Viewer is provided by the standalone camera plugin. The image PDF parser plugin enables lightweight parsing of image-based PDFs without loading the full PDF WASM module. Include the plugins after `ddv.js`:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-camera.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-image-pdf.js"></script>
+```
+
+Install the plugins before creating the Capture Viewer:
+
+```typescript
+Dynamsoft.DDV.use(Dynamsoft.DDV.CameraPlugin);
+Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
+```
+
 ## Step one: Include and Initialize DDN
 
 ### Include DDN
@@ -145,6 +162,8 @@ Dynamsoft.DDV.setProcessingHandler("documentBoundariesDetect", detectHandler);
     <div id="viewer"></div>
 </body>
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-camera.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/plugins/ddv-plugin-image-pdf.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-core@3.0.30/dist/core.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-license@3.0.20/dist/license.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/dynamsoft-document-normalizer@2.0.20/dist/ddn.js"></script>
@@ -155,6 +174,10 @@ Dynamsoft.DDV.setProcessingHandler("documentBoundariesDetect", detectHandler);
         Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9"; // Public trial license which is valid for 24 hours
         Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine";
         await Dynamsoft.DDV.Core.init(); 
+
+        // Install the plugins before creating the Capture Viewer.
+        Dynamsoft.DDV.use(Dynamsoft.DDV.CameraPlugin);
+        Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
 
         // Initializes the DDN license using a license key string.
         Dynamsoft.License.LicenseManager.initLicense("**********"); 

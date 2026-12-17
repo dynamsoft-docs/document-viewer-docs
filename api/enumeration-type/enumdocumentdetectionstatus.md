@@ -12,6 +12,8 @@ permalink: /api/enumeration-type/enumdocumentdetectionstatus.html
 
 # EnumDocumentDetectionStatus
 
+{% include deprecated.md %}
+
 ```typescript
 enum EnumDocumentDetectionStatus {
     AUTO_CAPTURE = "AutoCaptured",

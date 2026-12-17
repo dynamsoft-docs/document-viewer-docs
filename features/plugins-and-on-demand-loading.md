@@ -18,10 +18,6 @@ Starting from version 5.0, Dynamsoft Document Viewer adopts a **pluggable archit
 
 The following feature modules are provided as standalone plugins:
 
-### Camera Plugin
-
-Provides the Capture Viewer's camera functionality, including video stream playback and image capture. Load this plugin only if your application requires camera capture.
-
 ### Annotation Plugin
 
 Provides all annotation-related functionality, including creating, editing, and managing annotations. If your application doesn't require annotation editing, you can omit this module to reduce the overall bundle size.
@@ -31,6 +27,17 @@ When the annotation plugin is not loaded, annotation-related UI elements in the 
 ### Image PDF Parser Plugin
 
 Provides lightweight PDF parsing for pure image-based PDFs (JPEG and JBIG2). Combined with the built-in support for saving image-based PDFs, this plugin enables image PDF workflows without the full PDF WASM module.
+
+### Form Plugin
+
+Provides PDF form field management and form-filling functionality, including querying the form fields of a document, updating field values and other editable properties (alternate name, visibility, read-only, required, etc.), and locating the rendered form widgets in the viewer. The updated field data is written back to the PDF when the document is saved. Load this plugin only if your application needs to fill or manage PDF forms.
+
+The form plugin depends on the [annotation plugin](#annotation-plugin) and must be installed after it.
+
+
+### Camera Plugin (deprecated)
+
+Provides the Capture Viewer's camera functionality, including video stream playback and image capture. Load this plugin only if your application requires camera capture.
 
 ## WASM On-Demand Loading
 

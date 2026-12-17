@@ -13,13 +13,13 @@ description: Learn how to integrate Dynamsoft Document Viewer into your Angular 
 
 This guide will show you how to integrate Dynamsoft Document Viewer into an Angular project.
 
-You can can download the sample on GitHub:
+You can download the sample on GitHub:
 
-![Download](/assets/imgs/download.png)[Angular Helloworld](https://github.com/Dynamsoft/document-viewer-samples/blob/main/hello-world/angular)
+![Download](/assets/imgs/download.png)[Angular Helloworld](https://github.com/Dynamsoft/document-viewer-samples/tree/main/hello-world/angular)
 
 ## Preparation
 
-Make sure you have node and Angular CLI (v17 in this guide) installed.
+Make sure you have node and Angular CLI (v22 in this guide) installed.
 
 ## New Project
 
@@ -36,21 +36,11 @@ ng new ddv-angular
    ```bash
    npm install dynamsoft-document-viewer
    ```
-   
-2. Modify `angular.json` to copy the resources of Dynamsoft Document Viewer and import its CSS.
 
+2. Modify `angular.json` to import the CSS of Dynamsoft Document Viewer.
 
    ```json
    {
-     "assets": [
-       "src/favicon.ico",
-       "src/assets",
-       {
-         "glob": "**/*",
-         "input": "node_modules/dynamsoft-document-viewer/dist",
-         "output": "/dynamsoft-document-viewer/dist"
-       }
-     ],
      "styles": [
        "src/styles.css",
        "node_modules/dynamsoft-document-viewer/dist/ddv.css"
@@ -58,21 +48,24 @@ ng new ddv-angular
    }
    ```
 
+> [!NOTE]
+> The JavaScript of the SDK is bundled by Angular through the `import` statements below. The WASM engine resources are loaded from the jsDelivr CDN by default. If you want to serve the resources from your own server, please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html).
+
 ## Create a Document Viewer Component
 
 1. Generate a viewer component.
 
    ```bash
-   ng generate component viewer
+   ng generate component components/viewer
    ```
-   
-2. Add the following HTML code to `viewer.component.html`.
+
+2. Add the following HTML code to `src/app/components/viewer/viewer.component.html`.
 
    ```html
    <div id="container"></div>
    ```
 
-3. Add the following CSS code to `viewer.component.css`.
+3. Add the following CSS code to `src/app/components/viewer/viewer.component.css`.
 
    ```css
    :host, #container {
@@ -81,11 +74,16 @@ ng new ddv-angular
    }
    ```
 
-4. Add the following JavaScript code to `viewer.component.ts`. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense/?product=ddv).
+4. Add the following code to `src/app/components/viewer/viewer.component.ts`. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser).
 
    ```ts
-   import { Component } from '@angular/core';
+   import { Component, OnDestroy, OnInit } from '@angular/core';
    import { DDV } from 'dynamsoft-document-viewer';
+   import { AnnotationPlugin } from 'dynamsoft-document-viewer/annotation';
+   import { FormPlugin } from 'dynamsoft-document-viewer/form';
+
+   // The external CSS for an Angular project should be imported via the angular.json file.
+   // import "dynamsoft-document-viewer/dist/ddv.css"
 
    @Component({
      selector: 'app-viewer',
@@ -94,58 +92,71 @@ ng new ddv-angular
      templateUrl: './viewer.component.html',
      styleUrl: './viewer.component.css'
    })
-
-   export class ViewerComponent {
+   export class ViewerComponent implements OnInit, OnDestroy {
      async ngOnInit() {
        DDV.on('error', (e) => {
          alert(e.message)
        })
-       
+
        // Public trial license which is valid for 24 hours
+       // You can request a 30-day trial key from https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser
        DDV.Core.license = 'DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9';
-       DDV.Core.engineResourcePath = '/dynamsoft-document-viewer/dist/engine';
-       DDV.Core.loadWasm();
+       DDV.Core.engineResourcePath = 'https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine';
+       // Use DDV Plugin
+       DDV.use(AnnotationPlugin);
+       DDV.use(FormPlugin);
+       // Preload DDV Resource
        await DDV.Core.init();
 
-       const viewer = new DDV.EditViewer({
+       new DDV.EditViewer({
          container: 'container'
        });
+     }
+
+     ngOnDestroy() {
+       DDV.unload();
      }
    }
    ```
 
+> [!NOTE]
+> - The form plugin depends on the annotation plugin, so it must be installed after it. Both plugins must be installed before creating any viewer or document. See [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
+> - Call `DDV.unload()` in `ngOnDestroy` to release all DDV resources when the component is destroyed.
+
 ## Use the Document Viewer Component
 
-
-1. Open `app.component.html` and add the viewer component.
+1. Open `src/app/app.component.html` and add the viewer component.
 
    ```html
-   <style></style>
    <h1>Hello World for Angular</h1>
-   <app-viewer
-   ></app-viewer>
+   <app-viewer></app-viewer>
    <router-outlet></router-outlet>
    ```
 
-2. Import the viewer component in `app.component.ts`.
+2. Import the viewer component in `src/app/app.component.ts`.
 
-   ```js
+   ```ts
+   import { Component } from '@angular/core';
+   import { CommonModule } from '@angular/common';
+   import { RouterOutlet } from '@angular/router';
    import { ViewerComponent } from './components/viewer/viewer.component';
-   
+
    @Component({
-       selector: 'app-root',
-       standalone: true,
-       templateUrl: './app.component.html',
-       styleUrl: './app.component.css',
-       imports: [
-         CommonModule,
-         RouterOutlet,
-         ViewerComponent,
-       ],
+     selector: 'app-root',
+     standalone: true,
+     templateUrl: './app.component.html',
+     styleUrl: './app.component.css',
+     imports: [
+       CommonModule,
+       RouterOutlet,
+       ViewerComponent,
+     ],
    })
+   export class AppComponent {
+   }
    ```
-   
-3. Add CSS in `app.component.css`.
+
+3. Add CSS in `src/app/app.component.css`.
 
    ```css
    :host {
@@ -156,15 +167,28 @@ ng new ddv-angular
    }
    ```
 
+4. Add the following global CSS in `src/styles.css`.
+
+   ```css
+   html,
+   body {
+       width: 100%;
+       height: 100%;
+   }
+
+   body {
+       margin: 0px;
+       padding: 0px 8px 8px 8px;
+       box-sizing: border-box;
+   }
+   ```
+
 Run the app with the following command and you should see the viewer mounted in your application!
 
 ```bash
-ng serve
+npm run start
 ```
 
 ## Other Samples
 
-You can find other samples on [this GitHub repo](https://github.com/Dynamsoft/document-viewer-samples/).
-
-
-
+You can find other samples on [this GitHub repo](https://github.com/Dynamsoft/document-viewer-samples/tree/main/hello-world).

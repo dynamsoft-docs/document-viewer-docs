@@ -3,7 +3,7 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer User Interface - Default Elements
+title: Dynamsoft Document Viewer User Interface - Default User Interface
 keywords: Documentation, Dynamsoft Document Viewer, User Interface, Default Elements
 breadcrumbText: Default User Interface
 description: Dynamsoft Document Viewer Documentation User Interface Default Elements part

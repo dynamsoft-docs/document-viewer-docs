@@ -24,7 +24,9 @@ interface PrintSettings{
 
 ### printAnnotation
 
-Whether to print the printable annotation(s) as the part of image. Default vaule: `true`.
+Whether to print the printable annotation(s) as the part of image. Default value: `true`.
+
+Widget annotations are always printed.
 
 ## Related
 

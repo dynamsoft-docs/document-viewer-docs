@@ -22,6 +22,7 @@ permalink: /api/index.html
 
 - Dynamsoft.DDV
     - [DocumentManager]({{ site.api }}class/documentmanager.html)
+    - [FormManager]({{ site.api }}class/formmanager.html)
     - [EditViewer]({{ site.api }}class/editviewer.html)
     - [CaptureViewer]({{ site.api }}class/captureviewer.html)
     - [PerspectiveViewer]({{ site.api }}class/perspectiveviewer.html)
@@ -124,7 +125,15 @@ permalink: /api/index.html
 - [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html)
 - [`EditViewerConfig`]({{ site.api }}interface/editviewerconfig.html)
 - [`EditViewerConstructorOptions`]({{ site.api }}interface/editviewerconstructoroptions.html)
+- [`EditableFieldProps`]({{ site.api }}interface/editablefieldprops.html)
+- [`FieldElement`]({{ site.api }}interface/fieldelement.html)
+- [`FormField`]({{ site.api }}interface/formfield.html)
+- [`FormFieldModifiedEvent`]({{ site.api }}interface/formfieldmodifiedevent.html)
+- [`FormFieldOption`]({{ site.api }}interface/formfieldoption.html)
+- [`FormWidget`]({{ site.api }}interface/formwidget.html)
+- [`GoToFieldOptions`]({{ site.api }}interface/gotofieldoptions.html)
 - [`IBrowseViewer`]({{ site.api }}interface/ibrowseviewer.html)
+- [`IFormWidgetClickedEvent`]({{ site.api }}interface/iformwidgetclickedevent.html)
 - [`IImageFilter`]({{ site.api }}interface/iimagefilter.html)
 - [`IPointerEvent`](/api/interface/ipointerevent.md)
 - [`IPageData`](/api/interface/ipagedata.md)
@@ -153,6 +162,7 @@ permalink: /api/index.html
 - [`VideoConfig`]({{ site.api }}interface/videoconfig.html)
 - [`VideoDeviceInfo`]({{ site.api }}interface/videodeviceinfo.html)
 - [`VImageData`]({{ site.api }}interface/vimagedata.html)
+- [`WidgetStyle`]({{ site.api }}interface/widgetstyle.html)
 - [`ZoomOrigin`]({{ site.api }}interface/zoomorigin.html)
 
 ## Enumeration & Type

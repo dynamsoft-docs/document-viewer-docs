@@ -11,7 +11,7 @@ permalink: /ui/customize/dynamically.html
 ---
 
 
-# Update UI dynamically after creating the viewer
+# Update UI Dynamically After Creating the Viewer
 
 Sometimes, dynamically changing the layout is required, such as hiding specified elements or modifying the available status of elements under certain conditions. `getUiConfig()` and `updateUiConfig()` can help to achieve these requirements.
 

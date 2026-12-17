@@ -12,7 +12,7 @@ permalink: /features/viewers/editviewer.html
 
 # Edit Viewer
 
-Edit Viewer is used to edit the pages in document, such as, rotating, cropping, filtering, annotating, etc. as well as adjust the layout of the display.
+Edit Viewer is used to edit the pages in document, such as, rotating, cropping, filtering, annotating, filling PDF forms, etc. as well as adjust the layout of the display.
 
 - [Default user interface]({{ site.ui }}default_ui.html#edit-viewer)
 - [Default viewer configuration]({{ site.viewer }}viewerconfig.html#edit-viewer)
@@ -196,3 +196,13 @@ Using [`getSelectedAnnotations`]({{ site.api }}class/editviewer.html#getselected
 ```typescript
 const annotations = editViewer.getSelectedAnnotations();
 ```
+
+## Form filling
+
+Edit Viewer renders the controls of PDF form fields. Use [`FormManager`]({{ site.api }}class/formmanager.html) to query fields and update their values or other properties, and use [`getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) and [`goToField()`]({{ site.api }}class/editviewer.html#gotofield) to locate the rendered controls. The `formWidgetClicked` event notifies clicks on the controls. This feature requires the form [plugin](/features/plugins-and-on-demand-loading.md).
+
+```typescript
+const fields = Dynamsoft.DDV.formManager.getFields(editViewer.currentDocument.uid);
+```
+
+Form controls are only displayed in Edit Viewer, and users can interact with them only in `pan` mode. See [Form Management]({{ site.features }}datamanagement/form-management.html) for details.
