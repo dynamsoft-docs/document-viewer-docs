@@ -100,7 +100,7 @@ type HandlerType = "documentBoundariesDetect"|"imageFilter";
 
 `handler`: The handler to set. Please refer to [IDocumentDetect]({{ site.api }}interface/idocumentdetect.html) and [IImageFilter]({{ site.api }}interface/iimagefilter.html).
 
-> ![WARNING]
+> [!WARNING]
 > The `documentBoundariesDetect` handler type is deprecated.
 
 **Exception**
