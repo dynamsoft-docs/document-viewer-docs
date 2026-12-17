@@ -148,7 +148,7 @@ The following list shows the common elements which could be used within all view
 |----------------------------|---------------------------|----------------
 | Dynamsoft.DDV.Elements.Blank         | N/A                       |
 | Dynamsoft.DDV.Elements.SeparatorLine | N/A                       |
-| Dynamsoft.DDV.Elements.MainView      | N/A                       | It cannot be used in CustomViewer.
+| Dynamsoft.DDV.Elements.MainView      | N/A                       | 
 
 Besides, three designed icons are provided and can be used if you want to add the related buttons in order to unify the icon style.
 

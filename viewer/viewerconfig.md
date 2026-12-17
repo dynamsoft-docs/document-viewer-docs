@@ -25,7 +25,6 @@ Each viewer class has its own `viewerConfig` structure. Please refer to the link
 - [`PerspectiveViewerConfig`]({{ site.api }}interface/perspectiveviewerconfig.html)
 - [`BrowseViewerConfig`]({{ site.api }}interface/browseviewerconfig.html)
 
-*`CustomViewer` does not have `viewerConfig`.*
 
 {% comment %} 
 Take `EditViewerConfig` as example, we can configure some styles of the viewer and configurations of the viewer.
