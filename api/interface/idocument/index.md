@@ -790,8 +790,8 @@ Use the browser’s built-in print feature to print the specified image(s).
 **Syntax**
 
 ```typescript
-print(printSettings?: PrintSettings);
-print(indices: number[], printSettings?: PrintSettings);
+print(printSettings?: PrintSettings): void;
+print(indices: number[], printSettings?: PrintSettings): void;
 ```
 
 **Parameters**
@@ -799,12 +799,6 @@ print(indices: number[], printSettings?: PrintSettings);
 `indices`: The array of page indices which will be printed. If not set, will export all pages to the browser’s built-in print window.
 
 `printSettings`: Specify the print settings. Please refer to [`PrintSettings`](/api/interface/idocument/printsettings.md).
-
-**Return Values**
-
-`true`: Successfully.
-
-`false`: Failed.
 
 ---
 
@@ -819,9 +813,13 @@ firstDoc.print([1,2]);
 
 // To print the whole doc pages, including printable annotations.
 firstDoc.print({
-    printAnnotation: true;
+    printAnnotation: true,
 });
 ```
+
+**Remark**
+
+On mobile browsers and desktop Safari < 15.6, it will open a new page to print.
 
 **Exception**
 
