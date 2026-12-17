@@ -813,7 +813,7 @@ firstDoc.print([1,2]);
 
 // To print the whole doc pages, including printable annotations.
 firstDoc.print({
-    printAnnotation: true;
+    printAnnotation: true,
 });
 ```
 
