@@ -24,7 +24,7 @@ Added [PDF form filling](/features/datamanagement/form-management.md) support.
 * Improved the [`print()`](/api/interface/idocument/index.md#print) function: it no longer opens a new page in modern desktop browsers, while mobile browsers and desktop Safari < 15.6 still open a new page to print.
 * Improved the undo behavior of a text annotation, which restores the entire text to the state when the editing session started.
 * Improved the plugin loading logic. Plugins must be installed before creating any viewer or document.
-* Removed bundled Open Sans font to use the system's sans-serif fonts by default ([customization guide](/ui/customize/font.md)).
+* Removed bundled fonts to use the system's sans-serif fonts by default ([customization guide](/ui/customize/font.md)).
 
 ### Deprecated APIs
 
