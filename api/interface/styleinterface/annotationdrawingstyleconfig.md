@@ -52,6 +52,10 @@ The default drawing style of the polyline annotation - see [`PolylineStyle`]({{ 
 
 The default drawing style of the line annotation - see [`LineStyle`]({{ site.api }}interface/annotationinterface/linestyle.html) for more details. If not set, this uses the default values of `LineStyle`.
 
+### ink
+
+The default drawing style of the ink annotation - see [`InkStyle`]({{ site.api }}interface/annotationinterface/inkstyle.html) for more details. If not set, this uses the default values of `InkStyle`.
+
 ### textBox
 
 The default drawing style of the textbox annotation - see [`TextBoxStyle`]({{ site.api }}interface/annotationinterface/textboxstyle.html) for more details. If not set, this uses the default values of `TextBoxStyle`.
