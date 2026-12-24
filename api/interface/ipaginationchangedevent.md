@@ -3,7 +3,7 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer API Reference - Interface IPointerEvent
+title: Dynamsoft Document Viewer API Reference - Interface IPaginationChangedEvent
 keywords: Documentation, Dynamsoft Document Viewer, API Reference, Interface IPaginationChangedEvent
 breadcrumbText: Interface IPaginationChangedEvent
 description: Dynamsoft Document Viewer Documentation API Reference Interface IPaginationChangedEvent Page

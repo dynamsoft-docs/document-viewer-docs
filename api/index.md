@@ -107,10 +107,11 @@ permalink: /api/index.html
     - [`HighlightStyle`](/api/interface/annotationinterface/highlightstyle.md)
     - [`UnderlineStyle`](/api/interface/annotationinterface/underlinestyle.md)
     - [`StrikeoutStyle`](/api/interface/annotationinterface/strikeoutstyle.md)
-    - [`RedactionStyle`](/api/interface/annotationinterface/rectanglestyle.md)
+    - [`RedactionStyle`](/api/interface/annotationinterface/redactionstyle.md)
     - [`ToolbarConfig`]({{ site.api }}interface/annotationinterface/toolbarconfig.html)
     - [`PaletteConfig`]({{ site.api }}interface/annotationinterface/paletteconfig.html)
     - [`AnnotationToolbarButton`]({{ site.api }}interface/annotationinterface/annotationtoolbarbutton.html)
+    - [`AnnotationDrawingStyleConfig`]({{ site.api }}interface/styleinterface/annotationdrawingstyleconfig.html)
 
 - [`AnnotationConfig`]({{ site.api }}interface/annotationconfig.html)
 - [`BrowseViewerConfig`]({{ site.api }}interface/browseviewerconfig.html)
@@ -143,6 +144,10 @@ permalink: /api/index.html
 - [`ITextSelectedInfo`](/api/interface/itextselectedinfo.md)
 - [`IDocumentDetect`]({{ site.api }}interface/idocumentdetect.html)
 - [`ImageFilterItem`]({{ site.api }}interface/imagefilteritem.html)
+- [`InfoObject`]({{ site.api }}interface/infoobject.html)
+- [`IPaginationChangedEvent`](/api/interface/ipaginationchangedevent.md)
+- [`IUndoRedoStateChangedEvent`](/api/interface/iundoredostatechangedevent.md)
+- [`KeyBoardInteractionConfig`]({{ site.api }}interface/keyboardinteractionconfig.html)
 - [`MergeDocumentsOptions`]({{ site.api }}interface/mergedocumentsoptions.html)
 - [`PageImageInfo`](/api/interface/pageimageinfo.md)
 - [`PageVisualInfo`](/api/interface/pagevisualinfo.md)
@@ -168,9 +173,9 @@ permalink: /api/index.html
 
 ## Enumeration & Type
 
-- [`EnumPdfPageType`]({{ site.api }}enumeration-type/enumpdfpagetype.html)
-- [`EnumPdfCompressionType`]({{ site.api }}enumeration-type/enumpdfcompressiontype.html)
-- [`EnumTiffCompressionType`]({{ site.api }}enumeration-type/enumtiffcompressiontype.html)
+- [`EnumPDFPageType`]({{ site.api }}enumeration-type/enumpdfpagetype.html)
+- [`EnumPDFCompressionType`]({{ site.api }}enumeration-type/enumpdfcompressiontype.html)
+- [`EnumTIFFCompressionType`]({{ site.api }}enumeration-type/enumtiffcompressiontype.html)
 - [`EnumConvertMode`]({{ site.api }}enumeration-type/enumconvertmode.html)
 - [`EnumAnnotationRenderMode`]({{ site.api }}enumeration-type/enumannotationrendermode.html)
 - [`EnumImageDataType`]({{ site.api }}enumeration-type/enumimagedatatype.html)

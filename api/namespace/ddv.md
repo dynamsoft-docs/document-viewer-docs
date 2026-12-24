@@ -113,7 +113,7 @@ type HandlerType = "documentBoundariesDetect"|"imageFilter";
 
 **Remark**
 
-- Please configure the handler before creating 
+- Please configure the handler before creating a viewer.
 - If `documentBoundariesDetect` handler is not set, the default element `Dynamsoft.DDV.Elements.AutoDetect` will be disabled.
 - If `imageFilter` handler is not set, the default element `Dynamsoft.DDV.Elements.Filter` will be disabled.
 - [How to configure image filter]({{ site.features }}advanced/imagefilter.html)
