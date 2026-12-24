@@ -17,7 +17,6 @@ permalink: /api/interface/captureviewerconstructoroptions.html
 ```typescript
 interface CaptureViewerConstructorOptions {
     container?: string | HTMLElement;
-    keyboardInteractionConfig?: KeyBoardInteractionConfig;
     viewerConfig?: CaptureViewerConfig;
     uiConfig?: UiConfig;
     groupUid?: string;
@@ -29,10 +28,6 @@ interface CaptureViewerConstructorOptions {
 ### container
 
 The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
-
-### keyboardInteractionConfig
-
-This configures the use of keyboard shortcuts for the viewer - please see [`KeyBoardInteractionConfig`]({{ site.api }}interface/keyboardinteractionconfig.html) for details. If not specified, all keyboard shortcuts are disabled by default.
 
 ### viewerConfig
 
