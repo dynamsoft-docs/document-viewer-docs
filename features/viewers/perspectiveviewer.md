@@ -36,7 +36,7 @@ In addition to drawing and adjusting the selection through the UI, DDV also prov
 - Set a quadrilateral selection on the current page by using [`setQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#setquadselection). If the selection exceeds the bounds of the current page, it won't take effect.
 
     ```typescript
-    const quad = [
+    const quad: [[number, number], [number, number], [number, number], [number, number]] = [
         [314,518],
         [2200,625],
         [2204,3339],
@@ -52,7 +52,7 @@ In addition to drawing and adjusting the selection through the UI, DDV also prov
     const quad = perspectiveViewer.getQuadSelection();
     ```
 
-- Reset the quadrilateral selection to the original one by using [`resetQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#resetquadselection). The original selection on the page can be detected by [Document Detect]({{ site.features }}advanced/documentdetect.html) during capturing in the capture viewer or set by [`ExtraPageData`]({{ site.api }}interface/idocument/extrapagedata.html) in [`loadSource()`]({{ site.api }}interface/idocument/index.html#loadsource) when loading the page. If it is not detected or set before, the original selection would be the whole page range.
+- Reset the quadrilateral selection to the original one by using [`resetQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#resetquadselection). The original selection on the page can be detected by [Document Detect]({{ site.features }}advanced/documentdetect.html) during capturing in the capture viewer or set by `ExtraPageData` in [`loadSource()`]({{ site.api }}interface/idocument/index.html#loadsource) when loading the page. If it is not detected or set before, the original selection would be the whole page range.
 
     ```typescript
     perspectiveViewer.resetQuadSelection();

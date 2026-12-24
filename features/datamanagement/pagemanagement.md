@@ -52,7 +52,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
     await firstDoc.loadSource(blobs);
     ```
 
-- Load an image file with [`ExtraPageData`]({{ site.api }}interface/idocument/extrapagedata.html)
+- Load an image file with `ExtraPageData`
 
     ```typescript
     const extraData = {
@@ -132,7 +132,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
     // Set SaveTiffSettings
     const tiffSettings = {
         customTag: [customTag1],
-        compression: "tiff/auto",
+        compression: Dynamsoft.DDV.EnumTIFFCompressionType.TIFF_AUTO,
     };
 
     // Save the fifth, sixth, seventh pages to a multi-page TIFF file with the specified tiff settings.
@@ -151,8 +151,8 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
     // Set SavePdfSettings
     const pdfSettings = {
         author: "Dynamsoft",
-        compression: "pdf/jpeg",
-        pageType: "page/a4",
+        compression: Dynamsoft.DDV.EnumPDFCompressionType.PDF_JPEG,
+        pageType: Dynamsoft.DDV.EnumPDFPageType.PAGE_A4,
         creator: "DDV",
         creationDate: "D:20230101085959-08'00'",
         keyWords: "samplepdf",
@@ -190,7 +190,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
 
     ```typescript  
     const pdfSettings = {
-        saveAnnotation: "annotation",
+        saveAnnotation: "annotation" as const,
     };
 
     // Save the whole document to a multi-page PDF file.
@@ -238,13 +238,12 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
 - Update the first page in the document with the new page, [`updatePage()`]({{ site.api }}interface/idocument/index.html#updatepage)
 
     ```typescript
-    const updateFirstPage = {
+    const updateSource = {
+        fileData: /*Sample file blob*/,
         fileIndex: 0, // using the first page of new file.
     };
 
-    const fileData = /*Sample file blob*/;
-
-    await firstDoc.updatePage(firstDoc.pages[0], fileData, updateFirstPage);
+    await firstDoc.updatePage(firstDoc.pages[0], updateSource);
     ```
 ## Set/get custom data to page
 

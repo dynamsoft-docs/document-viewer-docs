@@ -20,7 +20,7 @@ ViewerConfig contains two parts of configuration, one is the configuration on th
 
 ### Customize styles while creating a viewer
 
-Take the edit viewer as an example, according to the structure [`EditViewerConfig`]({{ site.api }}interface/editviewerconfig.html), there are three styles which can be configured, [`canvasStyle`]({{ site.api }}interface/editviewerconfig.html#canvasstyle), [`pageStyle`]({{ site.api }}interface/editviewerconfig.html#pagestyle) and [`quadSelectionStyle`]({{ site.api }}interface/editviewerconfig.html#quadselectionstyle).
+Take the edit viewer as an example, according to the structure [`EditViewerConfig`]({{ site.api }}interface/editviewerconfig.html), there are four styles which can be configured, [`canvasStyle`]({{ site.api }}interface/editviewerconfig.html#canvasstyle), [`pageStyle`]({{ site.api }}interface/editviewerconfig.html#pagestyle), [`currentPageStyle`]({{ site.api }}interface/editviewerconfig.html#currentpagestyle) and [`quadSelectionStyle`]({{ site.api }}interface/editviewerconfig.html#quadselectionstyle).
 
 **Use case**
 
@@ -398,12 +398,12 @@ It can be customized by the attribute [`toolbarConfig`]({{ site.api }}interface/
     const newToolbar = {
         paletteButton: {
             style:{
-                order: 1,
+                order: "1",
             },
         },
         deleteButton: {
             style: {
-                order: 0,
+                order: "0",
             },
         },
     };

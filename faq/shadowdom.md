@@ -43,7 +43,7 @@ HTML:
 TypeScript:
 
 ```typescript
-const host = document.getElementById("ddv-host");
+const host = document.getElementById("ddv-host")!;
 const shadowRoot = host.attachShadow({ mode: "open" });
 
 const ddvCssUrl = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/ddv.css";
