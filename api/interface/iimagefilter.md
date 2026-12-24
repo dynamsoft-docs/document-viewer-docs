@@ -34,7 +34,7 @@ Please refer to [`ImageFilterItem`]({{ site.api }}interface/imagefilteritem.html
 **Syntax**
 
 ```typescript
-get defaultFilterType(): EnumImageFilterType;
+get defaultFilterType(): string;
 ```
 
 **Return Value**
@@ -46,12 +46,13 @@ Please refer to [`EnumImageFilterType`]({{ site.api }}enumeration-type/enumimage
 **Syntax**
 
 ```typescript
-applyFilter(image: VImageData, type: EnumImageFilterType): Promise<Blob>;
+applyFilter(image: VImageData, type: string): Promise<Blob>;
 ```
 
 **Parameters**
 
 `image`: The image which will be filtered. Please refer to [`VImageData`]({{ site.api }}interface/vimagedata.html).
+
 `type`: The image filter type. Please refer to [`EnumImageFilterType`]({{ site.api }}enumeration-type/enumimagefiltertype.html).
 
 **Return Value**

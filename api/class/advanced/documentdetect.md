@@ -66,7 +66,7 @@ processDetectResult(detectResult: DetectResult): DocumentDetectResult;
 
 **Return Value**
 
-A promise resolving to a [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
+A [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
 
 ## getStatusMsg()
 

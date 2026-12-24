@@ -42,6 +42,8 @@ The `Dynamsoft.DDV.documentManager` instance will be created automatically as so
 | --------------- | ----------------------------------------- |
 | [`documentCreated`](#documentcreated) | Triggered when a new document is created. |
 | [`documentDeleted`](#documentdeleted) | Triggered when a document is deleted.     |
+| [`pagesAdded`](#pagesadded) | Triggered when pages are added. |
+| [`pagesDeleted`](#pagesdeleted) | Triggered when pages are deleted. |
 
 ## Methods
 
@@ -269,7 +271,7 @@ Copy pages from a specified document to another document.
 **Syntax**
 
 ```typescript
-copyPagesToDocument(sourceDocUid: string, targetDocUid: string, transferOptions?: TransferOptions): void;
+copyPagesToDocument(sourceDocUid: string, targetDocUid: string, transferOptions?: TransferOptions): boolean;
 ```
 
 **Parameters**
@@ -279,6 +281,12 @@ copyPagesToDocument(sourceDocUid: string, targetDocUid: string, transferOptions?
 `targetDocUid`: The uid of target document.
 
 `transferOptions`: The transfer options. Please refer to [`TransferOptions`]({{ site.api }}interface/transferoptions.html).
+
+**Return value**
+
+`true`: Successfully.
+
+`false`: Failed.
 
 **Code Snippet**
 
@@ -308,7 +316,7 @@ Move pages from a specified document to another document.
 **Syntax**
 
 ```typescript
-movePagesToDocument(sourceDocUid: string, targetDocUid: string, transferOptions?: TransferOptions): void;
+movePagesToDocument(sourceDocUid: string, targetDocUid: string, transferOptions?: TransferOptions): boolean;
 ```
 
 **Parameters**
@@ -318,6 +326,12 @@ movePagesToDocument(sourceDocUid: string, targetDocUid: string, transferOptions?
 `targetDocUid`: The uid of target document.
 
 `transferOptions`: The transfer options. Please refer to [`TransferOptions`]({{ site.api }}interface/transferoptions.html).
+
+**Return value**
+
+`true`: Successfully.
+
+`false`: Failed.
 
 **Code Snippet**
 
@@ -446,15 +460,13 @@ Triggered when a document is deleted.
 
  `docName`: The name of the deleted document.
 
-{% comment %} 
-
 #### pagesAdded
 
 Triggered when the page(s) are added.
 
 **Callback**
 
- `PageAddedEvent`: An EventObject.
+ `PagesAddedEvent`: An EventObject.
 
 **Attributes**
 
@@ -470,7 +482,7 @@ Triggered when the page(s) are deleted.
 
 **Callback**
 
- `PageDeletedEvent`: An EventObject.
+ `PagesDeletedEvent`: An EventObject.
 
 **Attributes**
 
@@ -478,6 +490,4 @@ Triggered when the page(s) are deleted.
 
  `indices[]`: The array of the deleted page(s) indices.
 
- `pageUids[]`: The array of the deleted page(s) uids. 
- 
- {% endcomment %}
+ `pageUids[]`: The array of the deleted page(s) uids.

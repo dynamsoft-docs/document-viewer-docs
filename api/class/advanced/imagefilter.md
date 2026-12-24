@@ -21,7 +21,7 @@ The APIs for this class include:
  API Name            | Description                                             
 ---------------------|-----------------------------------------------------------
  [`constructor() `](#constructor)       | Constructor of `ImageFilter` instance.
- [`defaultFilterType`](#defaultfiltertype)   | Configure the default image filter type.
+ [`defaultFilterType`](#defaultfiltertype)   | Get the default image filter type.
  [`querySupported()`](#querysupported)    | Query supported image filter types and their label string, then create the completed Filter Element.
  [`applyFilter()`](#applyfilter)       | Apply the specified image filter type to image(s).
  [`destroy()`](#destroy)           | Destroy the instance.
@@ -33,16 +33,12 @@ Constructor of `ImageFilter` instance.
 **Syntax**
 
 ```typescript
-constructor(image?: VImageData);
+constructor();
 ```
-
-**Parameters**
-
-`image`: The image which will be filtered. Please refer to [`VImageData`]({{ site.api }}interface/vimagedata.html).
 
 ## defaultFilterType
 
-Configure the default image filter type.
+Get the default image filter type.
 
 ```typescript
 readonly defaultFilterType: string;
@@ -72,14 +68,14 @@ Apply the specified image filter type to image(s).
 **Syntax**
 
 ```typescript
-applyFilter(type: string): Promise<Blob>;
 applyFilter(image: VImageData, type: string): Promise<Blob>;
 ```
 
 **Parameters**
 
-`type`: The image filter type. Please refer to [`EnumImageFilterType`]({{ site.api }}enumeration-type/enumimagefiltertype.html).
 `image`: The image which will be filtered. Please refer to [`VImageData`]({{ site.api }}interface/vimagedata.html).
+
+`type`: The image filter type. Please refer to [`EnumImageFilterType`]({{ site.api }}enumeration-type/enumimagefiltertype.html).
 
 **Return Value**
 
