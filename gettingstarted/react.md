@@ -55,7 +55,7 @@ npm install dynamsoft-document-viewer
    import './Viewer.css'
 
    export default function Viewer() {
-     const init = async () => {
+     const init = async (cancelled) => {
        DDV.on('error', (e) => {
          alert(e.message)
        })
@@ -73,15 +73,19 @@ npm install dynamsoft-document-viewer
        // Preload DDV Resource
        await DDV.Core.init()
 
+       if (cancelled.value) return
+
        new DDV.EditViewer({
          container: 'container',
        })
      }
 
      useEffect(() => {
-       init()
+       const cancelled = { value: false }
+       init(cancelled)
 
        return () => {
+         cancelled.value = true
          DDV.unload()
        }
      }, [])
@@ -104,6 +108,7 @@ npm install dynamsoft-document-viewer
 > [!NOTE]
 > - The form plugin depends on the annotation plugin, so it must be installed after it. Both plugins must be installed before creating any viewer or document. See [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md) for more details.
 > - Call `DDV.unload()` in the cleanup function to release all DDV resources when the component is unmounted.
+> - In development mode, React Strict Mode runs the effect twice. The `cancelled` flag prevents a second viewer.
 
 ## Use the Document Viewer Component
 
