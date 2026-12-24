@@ -180,9 +180,6 @@ If you need to add or change the display texts of the default elements, DDV prov
         uiConfig: viewerUi,
     });
     ```
-    
-**See Also**
-
 
 <div class="multi-panel-end"></div>
 
