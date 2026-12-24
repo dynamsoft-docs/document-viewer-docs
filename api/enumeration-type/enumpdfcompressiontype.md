@@ -3,14 +3,14 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer API Reference - Enumeration EnumPdfCompressionType
-keywords: Documentation, Dynamsoft Document Viewer, API Reference, Enumeration EnumPdfCompressionType
-breadcrumbText: Enumeration EnumPdfCompressionType
-description: Dynamsoft Document Viewer Documentation API Reference Enumeration EnumPdfCompressionType Page
+title: Dynamsoft Document Viewer API Reference - Enumeration EnumPDFCompressionType
+keywords: Documentation, Dynamsoft Document Viewer, API Reference, Enumeration EnumPDFCompressionType
+breadcrumbText: Enumeration EnumPDFCompressionType
+description: Dynamsoft Document Viewer Documentation API Reference Enumeration EnumPDFCompressionType Page
 permalink: /api/enumeration-type/enumpdfcompressiontype.html
 ---
 
-# EnumPdfCompressionType
+# EnumPDFCompressionType
 
 ```typescript
 enum EnumPDFCompressionType {

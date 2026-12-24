@@ -3,14 +3,14 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer API Reference - Interface KeyboardInteractionConfig
-keywords: Documentation, Dynamsoft Document Viewer, API Reference, Interface KeyboardInteractionConfig
-breadcrumbText: Interface KeyboardInteractionConfig
-description: Dynamsoft Document Viewer Documentation API Reference Interface KeyboardInteractionConfig Page
+title: Dynamsoft Document Viewer API Reference - Interface KeyBoardInteractionConfig
+keywords: Documentation, Dynamsoft Document Viewer, API Reference, Interface KeyBoardInteractionConfig
+breadcrumbText: Interface KeyBoardInteractionConfig
+description: Dynamsoft Document Viewer Documentation API Reference Interface KeyBoardInteractionConfig Page
 permalink: /api/interface/keyboardinteractionconfig.html
 ---
 
-# KeyboardInteractionConfig
+# KeyBoardInteractionConfig
 
 ```typescript
 interface KeyBoardInteractionConfig {
@@ -27,7 +27,7 @@ interface KeyBoardInteractionConfig {
 
 ## Attributes
 
-Aside from the shortcuts controlled by `KeyboardInteractionConfig`, the uncontrolled shortcuts are always available for use.
+Aside from the shortcuts controlled by `KeyBoardInteractionConfig`, the uncontrolled shortcuts are always available for use.
 - Esc: Deselects annotations or exits annotation editing mode.
 - Delete/Backspace: Deletes text content in text-based annotations while in editing mode.
 - Arrow keys: Move the cursor within text-based annotations while in editing mode.

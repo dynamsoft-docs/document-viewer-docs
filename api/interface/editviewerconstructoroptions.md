@@ -21,7 +21,7 @@ interface EditViewerConstructorOptions {
     uiConfig?: UiConfig;
     thumbnailConfig?: ThumbnailConfig;
     annotationConfig?: AnnotationConfig;
-    keyboardInteractionConfig?: KeyboardInteractionConfig;
+    keyboardInteractionConfig?: KeyBoardInteractionConfig;
     groupUid?: string;
 }
 ```
@@ -50,7 +50,7 @@ The configurations of annotation part in the viewer, please refer to [`Annotatio
 
 ### keyboardInteractionConfig
 
-This configures the use of keyboard shortcuts for the viewer - please see [`KeyboardInteractionConfig`]({{ site.api }}interface/keyboardinteractionconfig.html) for details. If not specified, all keyboard shortcuts are disabled by default.
+This configures the use of keyboard shortcuts for the viewer - please see [`KeyBoardInteractionConfig`]({{ site.api }}interface/keyboardinteractionconfig.html) for details. If not specified, all keyboard shortcuts are disabled by default.
 
 ### groupUid
 

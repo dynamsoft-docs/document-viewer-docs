@@ -3,17 +3,17 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer API Reference - Enumeration EnumPdfPageType
-keywords: Documentation, Dynamsoft Document Viewer, API Reference, Enumeration EnumPdfPageType
-breadcrumbText: Enumeration EnumPdfPageType
-description: Dynamsoft Document Viewer Documentation API Reference Enumeration EnumPdfPageType Page
+title: Dynamsoft Document Viewer API Reference - Enumeration EnumPDFPageType
+keywords: Documentation, Dynamsoft Document Viewer, API Reference, Enumeration EnumPDFPageType
+breadcrumbText: Enumeration EnumPDFPageType
+description: Dynamsoft Document Viewer Documentation API Reference Enumeration EnumPDFPageType Page
 permalink: /api/enumeration-type/enumpdfpagetype.html
 ---
 
-# EnumPdfPageType
+# EnumPDFPageType
 
 ```typescript
-enum EnumPdfPageType {
+enum EnumPDFPageType {
     PAGE_DEFAULT = "page/default",
     PAGE_A4 = "page/a4",
     PAGE_A4_REVERSE  = "page/a4reverse",
