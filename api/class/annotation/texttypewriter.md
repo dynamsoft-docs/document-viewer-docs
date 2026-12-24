@@ -199,9 +199,9 @@ updateOptions(textTypewriterAnnotationOptions: TextTypewriterAnnotationOptions):
 const pageUid = editViewer.indexToUid(0);
 const textTypewriter = Dynamsoft.DDV.annotationManager.createAnnotation(pageUid, "textTypewriter"); // Create a default TextTypewriter annotation instance.
 const textTypewriterOptions = {
-    background: "red",
+    opacity: 0.5,
 };
-textTypewriter.updateOptions(textTypewriterOptions); // Update the background of the text typewriter to red.
+textTypewriter.updateOptions(textTypewriterOptions); // Update the opacity of the text typewriter.
 ```
 
 **Warning**
