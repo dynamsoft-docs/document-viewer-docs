@@ -52,7 +52,7 @@ In addition to drawing and adjusting the selection through the UI, DDV also prov
     const quad = perspectiveViewer.getQuadSelection();
     ```
 
-- Reset the quadrilateral selection to the original one by using [`resetQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#resetquadselection). The original selection on the page can be detected by [Document Detect]({{ site.features }}advanced/documentdetect.html) during capturing in the capture viewer or set by `ExtraPageData` in [`loadSource()`]({{ site.api }}interface/idocument/index.html#loadsource) when loading the page. If it is not detected or set before, the original selection would be the whole page range.
+- Reset the quadrilateral selection to the original one by using [`resetQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#resetquadselection). The original selection on the page can be detected by [Document Detect]({{ site.features }}advanced/documentdetect.html) during capturing in the capture viewer. If it is not detected before, the original selection would be the whole page range.
 
     ```typescript
     perspectiveViewer.resetQuadSelection();

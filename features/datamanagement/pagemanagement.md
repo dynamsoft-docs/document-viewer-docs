@@ -52,22 +52,6 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
     await firstDoc.loadSource(blobs);
     ```
 
-- Load an image file with `ExtraPageData`
-
-    ```typescript
-    const extraData = {
-        index: 0, // Extra data for the first page
-        rotation: 90,
-    };
-
-    const testSource = {
-        fileData: /*Sample image blob*/,
-        extraPageData: [extraData],
-    };
-
-    await firstDoc.loadSource(testSource);
-    ```
-
 - Load a PDF file and render its annotations using [`PDFSource`]({{ site.api }}interface/idocument/pdfsource.html)
 
     ```typescript
