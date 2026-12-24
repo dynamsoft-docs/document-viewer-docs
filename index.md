@@ -31,7 +31,6 @@ description: Dynamsoft Document Viewer Documentation Homepage
         - [Capture Viewer]({{ site.features }}viewers/captureviewer.html)
         - [Perspective Viewer]({{ site.features }}viewers/perspectiveviewer.html)
         - [Browse Viewer]({{ site.features }}viewers/others.html#browse-viewer)
-        - [Custom Viewer]({{ site.features }}viewers/others.html#custom-viewer)
         {% comment %} - [Data Synchronisation Between Viewers]({{ site.features }}viewers/datasync.html){% endcomment %}
     - [Plugins and On-Demand Loading](/features/plugins-and-on-demand-loading.md)
     - Advanced
@@ -48,7 +47,6 @@ description: Dynamsoft Document Viewer Documentation Homepage
     - [UiConfig]({{ site.ui }}uiconfig.html)
         - [Structure]({{ site.ui }}uiconfig.html#structure)
         - [How to Configure]({{ site.ui }}uiconfig.html#how-to-configure)
-        - [Reference]({{ site.ui }}uiconfig.html#reference)
     - [Built-in Elements]({{ site.ui }}default_elements.html)
     - [Default User Interface]({{ site.ui }}default_ui.html)
         - [Edit Viewer]({{ site.ui }}default_ui.html#edit-viewer)

@@ -31,7 +31,7 @@ Edit Viewer is used to edit the pages in a document, such as rotating, cropping,
 | [`unbindContainer()`](#unbindcontainer) | Unbind the viewer from the specified container.      |
 | [`isBoundContainer`](#isboundcontainer) | Return whether the viewer is bound to a container.   |
 | [`getStyle()`](#getstyle)               | Get the style object of `EditViewer`.                |
-| [`getVisiblePagesInfo()`](#getVisiblePagesInfo)               | Get the visible pages info                |
+| [`getVisiblePagesInfo()`](#getvisiblepagesinfo)               | Get the visible pages info                |
 | [`updateStyle()`](#updatestyle)         | Update the style object of `EditViewer`.             |
 | [`getUiConfig()`](#getuiconfig)         | Get current `UiConfig` object.                       |
 | [`updateUiConfig()`](#updateuiconfig)   | Update `UiConfig` object.                            |
@@ -135,7 +135,7 @@ Edit Viewer is used to edit the pages in a document, such as rotating, cropping,
 | [`annotationDrawingStyleChanged`](#annotationdrawingstylechanged)                     |
 | [`selectedAnnotationsChanged`](#selectedannotationschanged) |
 | [`click`](#click)                                           |
-| [`dblclick`](#dbclick)                                      |
+| [`dblclick`](#dblclick)                                      |
 | [`rightclick`](#rightclick)                                 |
 | [`visibilityChanged`](#visibilitychanged)                   |
 | [`textUnselected`](#textunselected)                   |
@@ -1180,7 +1180,7 @@ editViewer.zoom = 0.1;
 
 **Remark**
 
-- The interval of available values depends on `minZoom` and `maxZoom` which is set in [EditViewerConfig](#editviewerconfig) when creating the `EditViewer` object.
+- The interval of available values depends on `minZoom` and `maxZoom` which is set in [EditViewerConfig]({{ site.api }}interface/editviewerconfig.html) when creating the `EditViewer` object.
 - 1 means actual size of the page and is equal to `actualSize` in [`fitMode`](#fitmode).
 - Return value will be rounded to four decimal places.
 

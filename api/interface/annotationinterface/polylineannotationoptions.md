@@ -143,6 +143,6 @@ Please refer to [`Flags`]({{ site.api }}interface/annotationinterface/flags.html
 
 ## Related
 
-- [`Polyline()`]({{ site.api }}class/annotation/polyline.html#polyline)
+- [`Polyline()`]({{ site.api }}class/annotation/polyline.html)
 - [`getOptions()`]({{ site.api }}class/annotation/polyline.html#getoptions) under `Polyline` class
 - [`updateOptions()`]({{ site.api }}class/annotation/polyline.html#updateoptions) under `Polyline` class

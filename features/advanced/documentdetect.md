@@ -56,10 +56,10 @@ The simplest way to include the SDK is to use either the [jsDelivr](https://jsde
 - UNPKG
 
     ```html
-    <script src="https://unpkg.com/npm/dynamsoft-core@3.0.30/dist/core.js"></script>
-    <script src="https://unpkg.com/npm/dynamsoft-license@3.0.20/dist/license.js"></script>
-    <script src="https://unpkg.com/npm/dynamsoft-document-normalizer@2.0.20/dist/ddn.js"></script>
-    <script src="https://unpkg.com/npm/dynamsoft-capture-vision-router@2.0.30/dist/cvr.js"></script>
+    <script src="https://unpkg.com/dynamsoft-core@3.0.30/dist/core.js"></script>
+    <script src="https://unpkg.com/dynamsoft-license@3.0.20/dist/license.js"></script>
+    <script src="https://unpkg.com/dynamsoft-document-normalizer@2.0.20/dist/ddn.js"></script>
+    <script src="https://unpkg.com/dynamsoft-capture-vision-router@2.0.30/dist/cvr.js"></script>
     ```
 
 You can also download the SDK and host its files on your own website/server before including it in your application. Please refer to [Host the SDK yourself](https://www.dynamsoft.com/document-normalizer/docs/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself).

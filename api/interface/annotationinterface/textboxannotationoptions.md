@@ -168,6 +168,6 @@ Default value: 0
 
 ## Related
 
-- [`TextBox()`]({{ site.api }}class/annotation/textbox.html#textbox)
+- [`TextBox()`]({{ site.api }}class/annotation/textbox.html)
 - [`getOptions()`]({{ site.api }}class/annotation/textbox.html#getoptions) under `TextBox` class
 - [`updateOptions()`]({{ site.api }}class/annotation/textbox.html#updateoptions) under `TextBox` class

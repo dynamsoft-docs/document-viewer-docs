@@ -71,6 +71,6 @@ Please refer to [`Flags`]({{ site.api }}interface/annotationinterface/flags.html
 
 ## Related
 
-- [`TextTypewriter()`]({{ site.api }}class/annotation/texttypewriter.html#texttypewriter)
+- [`TextTypewriter()`]({{ site.api }}class/annotation/texttypewriter.html)
 - [`getOptions()`]({{ site.api }}class/annotation/texttypewriter.html#getoptions) under `TextTypewriter` class
 - [`updateOptions()`]({{ site.api }}class/annotation/texttypewriter.html#updateoptions) under `TextTypewriter` class

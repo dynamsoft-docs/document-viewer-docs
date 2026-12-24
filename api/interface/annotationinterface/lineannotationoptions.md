@@ -146,6 +146,6 @@ Please refer to [`Flags`]({{ site.api }}interface/annotationinterface/flags.html
 
 ## Related
 
-- [`Line()`]({{ site.api }}class/annotation/line.html#line)
+- [`Line()`]({{ site.api }}class/annotation/line.html)
 - [`getOptions()`]({{ site.api }}class/annotation/line.html#getoptions) under `Line` class
 - [`updateOptions()`]({{ site.api }}class/annotation/line.html#updateoptions) under `Line` class

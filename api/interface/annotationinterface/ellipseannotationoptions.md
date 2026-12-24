@@ -150,6 +150,6 @@ Default value: 0
 
 ## Related
 
-- [`Ellipse()`]({{ site.api }}class/annotation/ellipse.html#ellipse)
+- [`Ellipse()`]({{ site.api }}class/annotation/ellipse.html)
 - [`getOptions()`]({{ site.api }}class/annotation/ellipse.html#getoptions) under `Ellipse` class
 - [`updateOptions()`]({{ site.api }}class/annotation/ellipse.html#updateoptions) under `Ellipse` class

@@ -23,7 +23,7 @@ Please note that it is `undefined` if the annotation [plugin](/features/plugins-
 | API Name                       | Description                                                  |
 | ------------------------------ | ------------------------------------------------------------ |
 | [`applyRedactions()`](#applyredactions)          | Apply redaction annotations. |
-| [`createAnnotation()`](#createAnnotation)          | Create an annotation instance. |
+| [`createAnnotation()`](#createannotation)          | Create an annotation instance. |
 | [`getAnnotationsByUids()`](#getannotationsbyuids)   | Get annotations by annotation uids.                          |
 | [`getAnnotationsByPage()`](#getannotationsbypage)   | Get annotations in specified page.                           |
 | [`getAnnotationsByDoc()`](#getannotationsbydoc)    | Get all annotations in specified document.                   |

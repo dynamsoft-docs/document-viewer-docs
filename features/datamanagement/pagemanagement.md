@@ -230,7 +230,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
 
 **Use case**
 
-- Get [`PageData`]({{ site.api }}interface/idocument/pagedata.html) of the first page using [`getPageData()`]({{ site.api }}interface/idocument/index.html#getpagedata)
+- Get [`IPageData`]({{ site.api }}interface/ipagedata.html) of the first page using [`getPageData()`]({{ site.api }}interface/idocument/index.html#getpagedata)
 
     ```typescript
     const pageData = await firstDoc.getPageData(firstDoc.pages[0]);

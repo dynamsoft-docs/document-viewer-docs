@@ -104,6 +104,6 @@ Default value: 0
 
 ## Related
 
-- [`Stamp()`]({{ site.api }}class/annotation/stamp.html#stamp)
+- [`Stamp()`]({{ site.api }}class/annotation/stamp.html)
 - [`getOptions()`]({{ site.api }}class/annotation/stamp.html#getoptions) under `Stamp` class
 - [`updateOptions()`]({{ site.api }}class/annotation/stamp.html#updateoptions) under `Stamp` class

@@ -31,7 +31,7 @@ Perspective Viewer is used to do page boundaries manual adjustment & perspective
 | [`unbindContainer()`](#unbindcontainer) | Unbind the viewer from the specified container.              |
 | [`isBoundContainer`](#isboundcontainer) | Return whether the viewer is bound to a container. |
 | [`getStyle()`](#getstyle)            | Get the style object of `PerspectiveViewer`.                        |
-| [`getVisiblePagesInfo()`](#getVisiblePagesInfo)               | Get the visible pages info                |
+| [`getVisiblePagesInfo()`](#getvisiblepagesinfo)               | Get the visible pages info                |
 | [`updateStyle()`](#updatestyle)        | Update the style object of `PerspectiveViewer`.                     |
 | [`getUiConfig()`](#getuiconfig)         | Get current `UiConfig` object.                               |
 | [`updateUiConfig()`](#updateuiconfig)     | Update `UiConfig` object.                                    |
@@ -86,7 +86,7 @@ Perspective Viewer is used to do page boundaries manual adjustment & perspective
 | [`currentPageChanged`](#currentpagechanged)  |
 | [`quadModified`](#quadmodified)    |
 | [`click`](#click)               |
-| [`dblclick`](#dbclick)            |
+| [`dblclick`](#dblclick)            |
 | [`rightclick`](#rightclick)          |
 | [`visibilityChanged`](#visibilitychanged)                   |
 | [`paginationChanged`](#paginationchanged)                   |

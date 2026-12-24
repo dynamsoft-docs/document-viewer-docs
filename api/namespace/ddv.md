@@ -37,7 +37,6 @@ permalink: /api/namespace/ddv.html
 - [CaptureViewer]({{ site.api }}class/captureviewer.html)
 - [PerspectiveViewer]({{ site.api }}class/perspectiveviewer.html)
 - [BrowseViewer]({{ site.api }}class/browseviewer.html)
-- [CustomViewer]({{ site.api }}class/customviewer.html)
 
 - Advanced
     - [ImageFilter]({{ site.api }}class/advanced/imagefilter.html)

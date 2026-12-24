@@ -17,7 +17,6 @@ permalink: /ui/index.html
     - [UiConfig]({{ site.ui }}uiconfig.html)
         - [Structure]({{ site.ui }}uiconfig.html#structure)
         - [How to configure]({{ site.ui }}uiconfig.html#how-to-configure)
-        - [Reference]({{ site.ui }}uiconfig.html#reference)
     - [Built-in Elements]({{ site.ui }}default_elements.html)
     - [Default User Interface]({{ site.ui }}default_ui.html)
         - [Edit viewer]({{ site.ui }}default_ui.html#edit-viewer)

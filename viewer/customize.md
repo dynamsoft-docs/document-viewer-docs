@@ -196,7 +196,7 @@ By default, when an annotation is selected, it remains displayed on its original
 
 ![DefaultAnnotationSelect](/assets/imgs/defaultannotationselect.gif)
 
-By setting [`showOnTopWhenSelected`]({{ site.api }}interface/annotationconfig.html#showOnTopWhenSelected) to `true`, you can configure the selected annotation to be displayed on top.
+By setting [`showOnTopWhenSelected`]({{ site.api }}interface/annotationconfig.html#showontopwhenselected) to `true`, you can configure the selected annotation to be displayed on top.
 
 ```typescript
 const newAnnotationConfig = {

@@ -31,7 +31,7 @@ Browse Viewer is used to display multiple pages at once. Multiple pages can be s
 | [`unbindContainer()`](#unbindcontainer) | Unbind the viewer from the specified container.              |
 | [`isBoundContainer`](#isboundcontainer) | Return whether the viewer is bound to a container. |
 | [`getStyle()`](#getstyle)            | Get the style object of `BrowseViewer`.                        |
-| [`getVisiblePagesInfo()`](#getVisiblePagesInfo)               | Get the visible pages info                |
+| [`getVisiblePagesInfo()`](#getvisiblepagesinfo)               | Get the visible pages info                |
 | [`updateStyle()`](#updatestyle)        | Update the style object of `BrowseViewer`.                     |
 | [`getUiConfig()`](#getuiconfig)         | Get current `UiConfig` object.                               |
 | [`updateUiConfig()`](#updateuiconfig)     | Update `UiConfig` object.                                    |
@@ -91,7 +91,7 @@ Browse Viewer is used to display multiple pages at once. Multiple pages can be s
 | [`pagesDragged`](#pagesdragged)         |
 | [`pagesDropped`](#pagesdropped)         |
 | [`click`](#click)               |
-| [`dblclick`](#dbclick)            |
+| [`dblclick`](#dblclick)            |
 | [`rightclick`](#rightclick)          |
 | [`visibilityChanged`](#visibilitychanged)                   |
 | [`paginationChanged`](#paginationchanged)                   |

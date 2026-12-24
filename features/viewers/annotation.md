@@ -113,7 +113,7 @@ const newRectOptions = {
 rect.updateOptions(newRectOptions);
 ```
 
-Even after the annotation has been created by [`createAnnotation()`]({{ site.api }}class/annotationmanager.html#createAnnotation), updating the options will lead to instant changes in the displayed annotation on the page.
+Even after the annotation has been created by [`createAnnotation()`]({{ site.api }}class/annotationmanager.html#createannotation), updating the options will lead to instant changes in the displayed annotation on the page.
 
 ### Create an annotation instance after image cropping
 

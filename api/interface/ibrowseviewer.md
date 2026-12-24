@@ -32,7 +32,7 @@ const thumbnailObj = editViewer.thumbnail;
 | [`getStyle()`](#getstyle)            | Get the style object of `BrowseViewer`.                        |
 | [`updateStyle()`](#updatestyle)        | Update the style object of `BrowseViewer`.                     |
 | [`getUiConfig()`](#getuiconfig)         | Get current `UiConfig` object.                               |
-| [`getVisiblePagesInfo()`](#getVisiblePagesInfo)               | Get the visible pages info                |
+| [`getVisiblePagesInfo()`](#getvisiblepagesinfo)               | Get the visible pages info                |
 | [`updateUiConfig()`](#updateuiconfig)     | Update `UiConfig` object.                                    |
 | [`show()`](#show)                | Show the viewer.                                             |
 | [`hide()`](#hide)                | Hide the viewer.                                             |

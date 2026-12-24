@@ -123,6 +123,6 @@ Please refer to [`Flags`]({{ site.api }}interface/annotationinterface/flags.html
 
 ## Related
 
-- [`Polygon()`]({{ site.api }}class/annotation/polygon.html#polygon)
+- [`Polygon()`]({{ site.api }}class/annotation/polygon.html)
 - [`getOptions()`]({{ site.api }}class/annotation/polygon.html#getoptions) under `Polygon` class
 - [`updateOptions()`]({{ site.api }}class/annotation/polygon.html#updateoptions) under `Polygon` class

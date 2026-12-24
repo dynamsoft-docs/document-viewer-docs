@@ -150,6 +150,6 @@ Default value: 0
 
 ## Related
 
-- [`Rectangle()`]({{ site.api }}class/annotation/rectangle.html#rectangle)
+- [`Rectangle()`]({{ site.api }}class/annotation/rectangle.html)
 - [`getOptions()`]({{ site.api }}class/annotation/rectangle.html#getoptions) under `Rectangle` class
 - [`updateOptions()`]({{ site.api }}class/annotation/rectangle.html#updateoptions) under `Rectangle` class

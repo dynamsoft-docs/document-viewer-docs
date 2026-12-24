@@ -88,6 +88,6 @@ Default value: 0
 
 ## Related
 
-- [`Ink()`]({{ site.api }}class/annotation/ink.html#ink)
+- [`Ink()`]({{ site.api }}class/annotation/ink.html)
 - [`getOptions()`]({{ site.api }}class/annotation/ink.html#getoptions) under `Ink` class
 - [`updateOptions()`]({{ site.api }}class/annotation/ink.html#updateoptions) under `Ink` class

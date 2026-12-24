@@ -22,6 +22,7 @@ permalink: /api/index.html
 
 - Dynamsoft.DDV
     - [DocumentManager]({{ site.api }}class/documentmanager.html)
+    - [AnnotationManager]({{ site.api }}class/annotationmanager.html)
     - [FormManager]({{ site.api }}class/formmanager.html)
     - [EditViewer]({{ site.api }}class/editviewer.html)
     - [CaptureViewer]({{ site.api }}class/captureviewer.html)
