@@ -46,7 +46,7 @@ Specify the ink creation delay. The delay allows users to create the annotation 
 
 Default value: 1000
 
-[`annotationsAdded`]({{ site.api }}class/annotationmanager.html#annotationsadded) event will be triggered delay.
+[`annotationsAdded`]({{ site.api }}class/annotationmanager.html#annotationsadded) event will be triggered after a delay.
 
 Only works for the built-in UI.
 

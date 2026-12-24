@@ -145,7 +145,7 @@ readonly modificationDate: string;
 
 - The string would be `D:YYYYMMDDHHmmSSOHH'mm'`, like `D:20230101085959-08'00'`.
 - It will return `''`, if the annotation is deleted. 
-- If the annotation is created but not be modified after adding, it equals to [`creationDate`](#creationdate). 
+- If the annotation is created but not modified after being added, it equals to [`creationDate`](#creationdate). 
 
 
 ## getOptions()
@@ -178,12 +178,12 @@ Update the annotation options.
 **Syntax**
 
 ```typescript
-updateOptions(polylineannotationoptions: PolylineAnnotationOptions): boolean;
+updateOptions(polylineAnnotationOptions: PolylineAnnotationOptions): boolean;
 ```
 
 **Parameters**
 
-`polylineannotationoptions`: The new polyline annotation options. Please refer to [`PolylineAnnotationOptions`]({{ site.api }}interface/annotationinterface/polylineannotationoptions.html).
+`polylineAnnotationOptions`: The new polyline annotation options. Please refer to [`PolylineAnnotationOptions`]({{ site.api }}interface/annotationinterface/polylineannotationoptions.html).
 
 **Return value**
 

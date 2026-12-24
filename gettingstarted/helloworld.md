@@ -56,7 +56,7 @@ You can refer to [Adding the dependency]({{ site.gettingstarted }}add_dependency
 
 ## Define necessary HTML elements
 
-For HelloWorld, we define below elements.
+For HelloWorld, we define the elements below.
 
 - Container to hold the viewer
 

@@ -30,7 +30,7 @@ interface EditViewerConstructorOptions {
 
 ### container
 
-The container which is used to show the viewer. Its `id` or `HTMLElement` is acceppted.
+The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
 
 ### viewerConfig
 

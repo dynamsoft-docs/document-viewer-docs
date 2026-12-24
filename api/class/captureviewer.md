@@ -14,7 +14,7 @@ permalink: /api/class/captureviewer.html
 
 # CaptureViewer Class
 
-Capture Viewer is used to control camera, play video stream, and capture the images from camera.
+Capture Viewer is used to control the camera, play the video stream, and capture images from the camera.
 
 Please note that you need to load the camera [plugin](/features/plugins-and-on-demand-loading.md) to use Capture Viewer.
 
@@ -165,7 +165,7 @@ bindContainer(container: string | HTMLElement): void;
 
 **Parameters**
 
-`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is acceppted.
+`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
 
 **Code Snippet**
 
@@ -267,7 +267,7 @@ updateStyle(captureViewerStyleName: CaptureViewerStyleName, captureViewerStyle: 
 type CaptureViewerStyleName = "canvasStyle" | "quadSelectionStyle";
 ```
 
-`captureViewerStyle`: The style object. Please refer to [Style Interfaces]({{ site.api }}interface/styleinterface/index.html)..
+`captureViewerStyle`: The style object. Please refer to [Style Interfaces]({{ site.api }}interface/styleinterface/index.html).
 
 **Return Value**
 
@@ -466,7 +466,7 @@ captureViewer.openDocument(firstDoc);
 
 **Remark**
 
-- If another ducument is opened when there is a document already opened, the opened document will be closed automatically.
+- If another document is opened when there is a document already opened, the opened document will be closed automatically.
 - If there are already pages in the opened document, the number of existing pages and the preview image of the last page will appear in the elements `Dynamsoft.DDV.Elements.ImagePreview`.
 
 ### closeDocument()
@@ -1096,6 +1096,6 @@ Triggered when right click in the viewer's viewing area. On mobile device, trigg
 
 `canvasX`: The relative x-coordinate of the click pointer on the canvas.
 
-`canvasY`: The relative x-coordinate of the click pointer on the canvas.
+`canvasY`: The relative y-coordinate of the click pointer on the canvas.
 
 `nativeEvent`: [`PointerEvent`](https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent)

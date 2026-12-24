@@ -20,7 +20,7 @@ The default UI provided by DDV is basically a top-down layout. Taking the defaul
 
 Without changing the toolbar, only changing the relative position of the toolbar and the main view, you can refer to the following steps:
 
-- **Step one**: Refer to the default UiConfig which is listed on [Default user interface]({{ site.ui }}default_ui.html) section and reverse two elements in its children. Can use [`getDefaultUiConfig()`]({{ site.api }}namespace/ddv.html#static-getdefaultuiconfig) method,
+- **Step one**: Refer to the default UiConfig which is listed on [Default user interface]({{ site.ui }}default_ui.html) section and reverse two elements in its children. You can use the [`getDefaultUiConfig()`]({{ site.api }}namespace/ddv.html#static-getdefaultuiconfig) method,
     ```typescript
     const newUiConfig = Dynamsoft.DDV.getDefaultUiConfig("editViewer");
     newUiConfig.children.reverse();
@@ -86,7 +86,7 @@ Without changing the toolbar, only changing the relative position of the toolbar
 
 ## Customize as you wish
 
-Sometimes the requirements don't match the default UI layout at all, then it's also possible to completely customize the UiConfig. For example, adjust the toolbar to a sidebar, the UiConfig would be,
+Sometimes the requirements don't match the default UI layout at all, then it's also possible to completely customize the UiConfig. For example, to change the toolbar to a sidebar, the UiConfig would be,
 
 ```typescript
 const newUiConfig = {

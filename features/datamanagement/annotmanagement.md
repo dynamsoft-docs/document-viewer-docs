@@ -61,7 +61,7 @@ The following properties of the annotation can be accessed from the created inst
     const annotPageUid = rect.pageUid;
     ```
 
-    if the annotation is deleted, the `pageUid` will return `''`.
+    If the annotation is deleted, the `pageUid` will return `''`.
 
 {% comment %}
 
@@ -80,9 +80,9 @@ The following properties of the annotation can be accessed from the created inst
     const modificationDate = rect.modificationDate; //D:YYYYMMDDHHmmSSOHH'mm'
     ```
 
-    if the annotation is deleted, the `modificationDate` will return `''`.
+    If the annotation is deleted, the `modificationDate` will return `''`.
 
-    If the annotation is created but not be modified after adding, `modificationDate` equals to `creationDate`. 
+    If the annotation is created but not modified after being added, `modificationDate` is equal to `creationDate`. 
 
 ### Modify the annotation options while creating
 
@@ -146,7 +146,7 @@ const rect = Dynamsoft.DDV.annotationManager.createAnnotation(pageUid, "rectangl
 
 #### Add image to the page by using Stamp Annotation
 
-Observing the structure of [`StampAnnotationOptions`]({{ site.api }}interface/annotationinterface/stampannotationoptions.html), the data type of stamp is `EnumStampIcon` or `Blob`. When stamp is set to `EnumStampIcon`, it indicates that the generated annotation will be displayed as a standard business stamp icon, with the default value being `DRAFT`. When stamp is set to `EnumStampIcon`, it indicates that the generated annotation will be displayed as a standard business stamp icon, with the default value being `DRAFT`. When stamp is set to a Blob, such as the blob of a custom image, it means the annotation will be displayed as an image.
+Observing the structure of [`StampAnnotationOptions`]({{ site.api }}interface/annotationinterface/stampannotationoptions.html), the data type of stamp is `EnumStampIcon` or `Blob`. When stamp is set to `EnumStampIcon`, it indicates that the generated annotation will be displayed as a standard business stamp icon, with the default value being `DRAFT`. When stamp is set to a Blob, such as the blob of a custom image, it means the annotation will be displayed as an image.
 
 The supported types of standard business stamps are as follows:
 
@@ -180,7 +180,7 @@ const pageUid = editViewer.indexToUid(0);
 const stamp = await Dynamsoft.DDV.annotationManager.createAnnotation(pageUid, "stamp", stampOptions);
 ```
 
-#### Configure the styling for the part content of text within TextBox annotation or TextTypewriter annotation
+#### Configure the styling for part of the text within TextBox annotation or TextTypewriter annotation
 
 The `textContents` attribute in the [`TextBoxAnnotationOptions`]({{ site.api }}interface/annotationinterface/textboxannotationoptions.html) and [`TextTypewriterAnnotationOptions`]({{ site.api }}interface/annotationinterface/texttypewriterannotationoptions.html) accepts an array of [`TextContent`]({{ site.api }}interface/annotationinterface/textcontent.html), which means that even within the same text annotation, you can configure specified text content with different styles.
 

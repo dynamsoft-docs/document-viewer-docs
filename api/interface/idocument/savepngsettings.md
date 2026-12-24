@@ -24,7 +24,7 @@ interface SavePngSettings {
 
 ### saveAnnotation
 
-Whether to save the annotation(s) as the part of image. Default vaule: `false`.
+Whether to save the annotation(s) as part of the image. Default value: `false`.
 
 ## Related
 

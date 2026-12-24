@@ -12,7 +12,7 @@ permalink: /viewer/customize.html
 
 # How to customize viewer 
 
-Altough DDV has provided the [default ViewerConfig]({{ site.viewer }}viewerconfig.html#default-viewerconfig) for each type of viewer, developer can also customize it as needed.
+Although DDV has provided the [default ViewerConfig]({{ site.viewer }}viewerconfig.html#default-viewerconfig) for each type of viewer, developers can also customize it as needed.
 
 ViewerConfig contains two parts of configuration, one is the configuration on the viewer style and the other is the configuration on the viewer properties.
 
@@ -53,7 +53,7 @@ Please notice that only the customized style will be modified, and the remaining
 
 ### Update styles dynamically
 
-Besides customize the initial viewer style, DDV also allows update the styles dynamically after the viewer is created by using [`getStyle()`]({{ site.api }}class/editviewer.html#getstyle) & [`updateStyle()`]({{ site.api }}class/editviewer.html#updatestyle).
+Besides customizing the initial viewer style, DDV also allows you to update the styles dynamically after the viewer is created by using [`getStyle()`]({{ site.api }}class/editviewer.html#getstyle) & [`updateStyle()`]({{ site.api }}class/editviewer.html#updatestyle).
 
 **Use case**
 
@@ -74,7 +74,7 @@ editViewer.updateStyle("canvasStyle", newCanvasStyle);
 
 ## Viewer Properties
 
-Some properties can also customized, for example, the values of [`minZoom`]({{ site.api }}interface/editviewerconfig.html#minzoom) and [`maxZoom`]({{ site.api }}interface/editviewerconfig.html#maxzoom) can be customized for a edit viewer.
+Some properties can also be customized, for example, the values of [`minZoom`]({{ site.api }}interface/editviewerconfig.html#minzoom) and [`maxZoom`]({{ site.api }}interface/editviewerconfig.html#maxzoom) can be customized for an edit viewer.
 
 **Use case**
 
@@ -94,7 +94,7 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
 
 Please notice that only the customized properties will be modified, and the remaining properties will remain in their default state.
 
-## Annotation related properties(Edit Viewer-specific)
+## Annotation related properties (Edit Viewer-specific)
 
 The related properties of the drawn annotations are determined by the attributes [`annotationConfig`]({{ site.api }}interface/editviewerconstructoroptions.html#annotationconfig) provided when creating the Edit Viewer.
 
@@ -220,7 +220,7 @@ Default annotation selection:
 
 ![DefaultAnnotationSelection](/assets/imgs/defaultannotationselection.png)
 
-Customize the selection style of annotation configuring [`annotationSelectionStyle`]({{ site.api }}interface/annotationconfig.html#annotationselectionstyle). For example,
+Customize the selection style of annotations by configuring [`annotationSelectionStyle`]({{ site.api }}interface/annotationconfig.html#annotationselectionstyle). For example,
 
 ```typescript
 const newAnnotationSelectionStyle = {
@@ -244,7 +244,7 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
 
 It's worth noting that `annotationSelectionStyle` can also be customized dynamically using [`getStyle()`]({{ site.api }}class/editviewer.html#getstyle) & [`updateStyle()`]({{ site.api }}class/editviewer.html#updatestyle) after the edit viewer is created.
 
-### Toolbar of annnotation
+### Toolbar of annotation
 
 The toolbar for the annotation appears when it is selected.
 
@@ -421,7 +421,7 @@ It can be customized by the attribute [`toolbarConfig`]({{ site.api }}interface/
     });
     ```
 
-    ![ChanageButtonOrder](/assets/imgs/changetoolbarbuttonorder.png)
+    ![ChangeButtonOrder](/assets/imgs/changetoolbarbuttonorder.png)
 
 
 ### Palette of annotation
@@ -474,7 +474,7 @@ It can be customized by the attribute [`paletteConfig`]({{ site.api }}interface/
     });
     ```
 
-    ![ChanageStyle](/assets/imgs/changepalettestyle.png)
+    ![ChangeStyle](/assets/imgs/changepalettestyle.png)
 
 - Customize the color list
 
@@ -496,12 +496,12 @@ It can be customized by the attribute [`paletteConfig`]({{ site.api }}interface/
     });
     ```
 
-    ![ChanageColorList](/assets/imgs/changepalettecolorlist.png)
+    ![ChangeColorList](/assets/imgs/changepalettecolorlist.png)
 
     - The palette's UI defaults to presenting 27 color circles for display. Consequently, only the first 27 values within the `colorList` array can be utilized and will appear in the UI in a sequential manner. The remaining values in the array will be disregarded.
-    - If the number of values in the `colorList` array are less than 27, after applying the values configured in the array, the remaining color circles will be replaced by custom color circles. 
+    - If the number of values in the `colorList` array is less than 27, after applying the values configured in the array, the remaining color circles will be replaced by custom color circles. 
     - Besides customizing the color list via programming, custom color circles can be set to a specified color by clicking on the circle via the user interface. Similarly, for color circles, the color can be modified by double-clicking on them through the user interface.
-    - Behind 27 the color circles and custom color circles in Fill tab, there is a no fill circle. 
+    - Behind the 27 color circles and custom color circles in Fill tab, there is a no fill circle. 
 
     ![ColorList](/assets/imgs/colorlist.png)
 
@@ -511,7 +511,7 @@ It can be customized by the attribute [`paletteConfig`]({{ site.api }}interface/
     const spanishText = {
         text: "Texto",
         stroke: "Trazos",
-        fill: "Rellene",
+        fill: "Relleno",
         opacity: "Opacidad",
         style: "Estilo",
         standardBusiness: "NegocioEstándar",
@@ -532,4 +532,4 @@ It can be customized by the attribute [`paletteConfig`]({{ site.api }}interface/
     });
     ```
 
-    ![ChanageDisplayText](/assets/imgs/changepalettedisplaytext.png)
+    ![ChangeDisplayText](/assets/imgs/changepalettedisplaytext.png)

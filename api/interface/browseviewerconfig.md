@@ -118,7 +118,7 @@ Default value: `vertical`
 
 ## Remark
 
-- If you see a blank display after importing images, it is because the container size is too small and rows&columns exceeds, please adjust the container size or [`rows`](#rows)&[`columns`](#columns).
+- If you see a blank display after importing images, it is because the container size is too small for the rows and columns, please adjust the container size or [`rows`](#rows)&[`columns`](#columns).
 
 ## Related
 

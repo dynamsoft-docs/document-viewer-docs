@@ -12,7 +12,7 @@ permalink: /api/class/browseviewer.html
 
 # BrowseViewer Class
 
-Browse Viewer is used to display pages in multiple-mode, pages can be multiple selected in this viewer.
+Browse Viewer is used to display multiple pages at once. Multiple pages can be selected in this viewer.
 
 ## API Index
 
@@ -156,7 +156,7 @@ browseViewer.destroy();
 
 **Remark**
 
-- The editing operations (rotating) in pages will be saved to document automatically when destroy the viewer instance.
+- The editing operations (rotating) in pages will be saved to document automatically when the viewer instance is destroyed.
 
 **See Also**
 
@@ -176,7 +176,7 @@ bindContainer(container: string | HTMLElement): void;
 
 **Parameters**
 
-`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is acceppted.
+`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
 
 **Code Snippet**
 
@@ -555,7 +555,7 @@ browseViewer.openDocument(firstDoc);
 
 **Remark**
 
-- If another ducument is opened when there is a document already opened, the opened document will be closed automatically.
+- If another document is opened when there is a document already opened, the opened document will be closed automatically.
 
 ### closeDocument()
 
@@ -643,11 +643,11 @@ goToPage(index: number): number;
 
 **Parameters**
 
-`index`: The index of the page which need to navigate to.
+`index`: The index of the page to navigate to.
 
 **Return Value**
 
-The index of the page which navigate to.
+The index of the page navigated to.
 
 **Code Snippet**
 
@@ -819,7 +819,7 @@ const selPages = browseViewer.getSelectedPageIndices();
 **Remark**
 
 - If no page is selected in the viewer, returns [].
-- The order of the returned array elements is based on the order in which the pages are selected. For example, if select the pages with the index 6, 5, 2 in order, the returned array will be [6,5,2].
+- The order of the returned array elements is based on the order in which the pages are selected. For example, if you select the pages with the index 6, 5, 2 in order, the returned array will be [6,5,2].
 
 ### selectPages()
 
@@ -1253,6 +1253,6 @@ Triggered when right click in the viewer's viewing area. On mobile device, trigg
 
 `canvasX`: The relative x-coordinate of the click pointer on the canvas.
 
-`canvasY`: The relative x-coordinate of the click pointer on the canvas.
+`canvasY`: The relative y-coordinate of the click pointer on the canvas.
 
 `nativeEvent`: [`PointerEvent`](https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent)

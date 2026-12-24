@@ -12,7 +12,7 @@ permalink: /api/class/annotation/unknown.html
 
 # Unknown Class
 
-This type of annotation may be cannot read by Dynamsoft Document Viewer so far.
+This type of annotation may not be readable by Dynamsoft Document Viewer so far.
 
 ## API Index
 
@@ -105,7 +105,7 @@ readonly modificationDate: string;
 
 - The string would be `D:YYYYMMDDHHmmSSOHH'mm'`, like `D:20230101085959-08'00'`.
 - It will return `''`, if the annotation is deleted. 
-- If the annotation is created but not be modified after adding, it equals to [`creationDate`](#creationdate). 
+- If the annotation is created but not modified after being added, it equals to [`creationDate`](#creationdate). 
 
 {% comment %}
 

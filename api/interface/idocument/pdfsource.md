@@ -54,7 +54,7 @@ Default value: `""`.
 
 Specify how to load the annotations. Please refer to [`EnumAnnotationRenderMode`]({{ site.api }}enumeration-type/enumannotationrendermode.html).
 
-Only take effects when [`convertMode`](#convertmode) is set to `Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` or `Dynamsoft.DDV.EnumConvertMode.CM_AUTO`(`Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` in fact).
+Only takes effect when [`convertMode`](#convertmode) is set to `Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` or `Dynamsoft.DDV.EnumConvertMode.CM_AUTO`(`Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` in fact).
 
 Default value: `Dynamsoft.DDV.EnumAnnotationRenderMode.NO_ANNOTATIONS`
 
@@ -62,7 +62,7 @@ Default value: `Dynamsoft.DDV.EnumAnnotationRenderMode.NO_ANNOTATIONS`
 
 PDF DPI. Only effective when the actual `convertMode` is rendering.
 
-Since v4.0 has added high-fidelity rendering, it does not affect the image displayed and only affects the image saved using methods like [`saveToJpeg()`](/api/interface/idocument/index.md#savetojpeg).
+Since v4.0 added high-fidelity rendering, it does not affect the image displayed and only affects the image saved using methods like [`saveToJpeg()`](/api/interface/idocument/index.md#savetojpeg).
 
 Default value: 200
 
@@ -80,11 +80,11 @@ In pixels. 0 means no limit. Default value: 0
 
 #### renderGrayscale
 
-Whether rasterize the PDF in grayscale.
+Whether to rasterize the PDF in grayscale.
 
 Default value: `false`
 
-Only take effects when [`convertMode`](#convertmode) is set to `Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` or `Dynamsoft.DDV.EnumConvertMode.CM_AUTO`(`Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` in fact).
+Only takes effect when [`convertMode`](#convertmode) is set to `Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` or `Dynamsoft.DDV.EnumConvertMode.CM_AUTO`(`Dynamsoft.DDV.EnumConvertMode.CM_RENDERALL` in fact).
 
 ## Related
 

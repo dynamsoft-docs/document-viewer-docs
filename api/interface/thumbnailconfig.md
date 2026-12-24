@@ -30,7 +30,7 @@ interface ThumbnailConfig extends BrowseViewerConfig {
 
 ### position
 
-Specify the position of the thumbnail view box displayed on the main eidt viewer.
+Specify the position of the thumbnail view box displayed on the main edit viewer.
 
 Supported value: `left`, `right`, `top`, `bottom`
 
@@ -38,7 +38,7 @@ Default value: `left`
 
 **Remark**
 
-If you see a blank display after importing images, it is because the size is too small and rows&columns exceeds, please adjust the [`size`](#size) or [`rows`]({{ site.api }}interface/browseviewerconfig.html#rows)&[`columns`]({{ site.api }}interface/browseviewerconfig.html#columns).
+If you see a blank display after importing images, it is because the size is too small for the rows and columns, please adjust the [`size`](#size) or [`rows`]({{ site.api }}interface/browseviewerconfig.html#rows)&[`columns`]({{ site.api }}interface/browseviewerconfig.html#columns).
 
 ### size
 

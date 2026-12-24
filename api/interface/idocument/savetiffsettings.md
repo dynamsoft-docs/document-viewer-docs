@@ -41,7 +41,7 @@ Specify the quality of the images in the file. The value ranges from 0 to 100. O
 
 ### saveAnnotation
 
-Whether to save the annotation(s) as the part of image. Default vaule: `false`.
+Whether to save the annotation(s) as part of the image. Default value: `false`.
 
 ## Related
 

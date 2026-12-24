@@ -14,7 +14,7 @@ permalink: /ui/uiconfig.html
 
 # UiConfig
 
-First, we need to know how DDV creates the UI. DDV has an interface named `UiConfig`, which is used to configure the layout and the elements includes. And UiConfig can be nested to achieve a complex layout.
+First, we need to know how DDV creates the UI. DDV has an interface named `UiConfig`, which is used to configure the layout and the elements it includes. And UiConfig can be nested to achieve a complex layout.
 
 ## Structure
 
@@ -26,7 +26,7 @@ Take the mobile edit viewer below as the example to learn how UiConfig is config
 
 ![EditViewer mobile UiConfig](/assets/imgs/editmuiconfig.png)
 
-As shown in the figure above, whole layout can be divided into three parts, header, main view and footer. 
+As shown in the figure above, the whole layout can be divided into three parts, header, main view and footer. 
 
 So simply speaking, the overall UiConfig framework is roughly as follows,
 
@@ -46,7 +46,7 @@ const mobileEditViewerUiConfig = {
 - When [`type`]({{ site.api }}interface/uiconfig.html#type) is set to `Dynamsoft.DDV.Elements.Layout` and flexDirection is `column`, it means the layout is from top to bottom.
 - `Dynamsoft.DDV.Elements.MainView` is one of the default elements DDV provides. Learn more about default elements.
 
-Next, the specific configuration of headerUiConfig, it can be seen that the icons are arranged from left to right, then
+Next, for the specific configuration of headerUiConfig, it can be seen that the icons are arranged from left to right, then
 
 
 ![EditViewer mobile header UiConfig](/assets/imgs/editmhuiconfig.png)
@@ -66,7 +66,7 @@ Next, the specific configuration of headerUiConfig, it can be seen that the icon
 ```
 
 
-Also can know the footerUiConfig is as follows,
+The footerUiConfig is as follows,
 
 ![EditViewer mobile footer UiConfig](/assets/imgs/editmfuiconfig.png)
 

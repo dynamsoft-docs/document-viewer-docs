@@ -72,7 +72,7 @@ permalink: /api/namespace/ddv.html
 | Event Name            | Description                          |
 | --------------------- | ------------------------------------ |
 | [`error`](#error)     | Triggered when any error occurs.     |
-| [`warning`](#warning) | Triggered when any warning occurs .  |
+| [`warning`](#warning) | Triggered when any warning occurs.  |
 | [`verbose`](#verbose) | Triggered when DDV is running.       |
 | [`info`](#info)       | Triggered during various operations. |
 
@@ -447,7 +447,7 @@ Triggered when DDV is running.
 
 **Callback**
 
-EventObject array which contain the detailed verbose info.
+EventObject array which contains the detailed verbose info.
 
 **Example**
 

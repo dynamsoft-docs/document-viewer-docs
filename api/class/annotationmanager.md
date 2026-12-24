@@ -52,7 +52,7 @@ Please note that it is `undefined` if the annotation [plugin](/features/plugins-
 | --------------- | ----------------------------------------- |
 | [`annotationsAdded`](#annotationsadded) | Triggered when new annotation(s) is added. |
 | [`annotationsDeleted`](#annotationsdeleted) | Triggered when annotation(s) is deleted.     |
-| [`annotationLayerChanged`](#annotationlayerchanged) | Triggered when annotation's layer is changed.     |
+| [`annotationLayerChanged`](#annotationlayerchanged) | Triggered when an annotation's layer is changed.     |
 | [`annotationsModified`](#annotationsmodified) | Triggered when annotation(s) is modified.     |
 
 
@@ -116,7 +116,7 @@ The instance of annotation. Please refer to [Annotation](/api/class/annotation/i
 
 **Code Snippet**
 
-- To creat new annotations.
+- To create new annotations.
 
     ```typescript
     // Given that editViewer is an existing instance of EditViewer and a document is currently open.
@@ -197,7 +197,7 @@ getAnnotationsByPage(pageUid: string): Annotation[];
 
 **Return value**
 
-An array of [Annotation](/api/class/annotation/index.md) object.
+An array of [Annotation](/api/class/annotation/index.md) objects.
 
 **Warning**
 
@@ -541,7 +541,7 @@ An EventObject.
 
 **Attributes**
 
-`annotationUids`: The array of new added annotations uids.
+`annotationUids`: The array of newly added annotations uids.
 
 #### annotationsDeleted
 
@@ -557,7 +557,7 @@ An EventObject.
 
 #### annotationLayerChanged
 
-Triggered when annotation's layer is changed.
+Triggered when an annotation's layer is changed.
 
 **Callback**
 

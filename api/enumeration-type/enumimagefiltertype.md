@@ -12,7 +12,7 @@ permalink: /api/enumeration-type/enumimagefiltertype.html
 
 # EnumImageFilterType
 
-Bulid-in image filter type.
+Built-in image filter type.
 
 ```typescript
 enum EnumImageFilterType {

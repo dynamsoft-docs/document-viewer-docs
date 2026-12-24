@@ -82,7 +82,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
     await firstDoc.loadSource(pdfSource);
     ```
 
-- Load a PDF file with it annotations using [`PDFSource`]({{ site.api }}interface/idocument/pdfsource.html)
+- Load a PDF file with its annotations using [`PDFSource`]({{ site.api }}interface/idocument/pdfsource.html)
 
     ```typescript
     const pdfSource = {
@@ -204,7 +204,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
 - Move pages to the specified order using [`movePages()`]({{ site.api }}interface/idocument/index.html#movepages)
 
     ```typescript
-    // Move the second, fourth, sixth pages to the begining of the doc. 
+    // Move the second, fourth, sixth pages to the beginning of the doc. 
     // The moved pages are in (original sixth, fourth, second) order.
     firstDoc.movePages([5,3,1], 0);
     ```

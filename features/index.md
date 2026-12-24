@@ -26,7 +26,7 @@ And the pages are placed in the document. Each document also has its unique docU
 
 ![Doc&Page](/assets/imgs/doc&page.png)
 
-So manage data is to manage documents and pages.
+So, managing data means managing documents and pages.
 
 - [Document management]({{ site.features }}datamanagement/docmanagement.html)
 - [Page management]({{ site.features }}datamanagement/pagemanagement.html)
@@ -40,7 +40,7 @@ In addition, DDV supports annotation and PDF form filling functionalities.
 
 ## Viewers
 
-Viewers are used to display the data. According to the different uses of viewers, DDV provides five different viewer types, which are implemented through five viewer classes.
+Viewers are used to display the data. According to the different uses of viewers, DDV provides four different viewer types, which are implemented through four viewer classes.
 
 - [Edit Viewer]({{ site.features }}viewers/editviewer.html)
 - [Capture Viewer]({{ site.features }}viewers/captureviewer.html)

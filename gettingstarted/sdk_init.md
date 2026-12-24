@@ -23,9 +23,9 @@ permalink: /gettingstarted/sdk_init.html
 
 - [Contact us](https://www.dynamsoft.com/company/contact/)  to purchase a full license
 
-## Initializiation
+## Initialization
 
-The following code snippets are using the public trial license to initialize the license. You can replace the public trial license with your own license key.
+The following code snippets are using the public trial license to initialize the SDK. You can replace the public trial license with your own license key.
 
 <div class="multi-panel-switching-prefix"></div>
 
@@ -67,7 +67,7 @@ await Dynamsoft.DDV.Core.init();
 
 ### deviceFriendlyName
 
-A human-readable name for the device which corresponds to its UUID is able to set during initialization. This name will appear in the device details table when you check the statistics of the according license.
+A human-readable name for the device which corresponds to its UUID can be set during initialization. This name will appear in the device details table when you check the statistics of the corresponding license.
 
 
 <div class="multi-panel-switching-prefix"></div>
@@ -121,7 +121,7 @@ await Dynamsoft.DDV.Core.init();
 
 ### deviceFriendlyName
 
-A human-readable name for the device which corresponds to its UUID is able to set during initialization. This name will appear in the device details table when you check the statistics of the according license.
+A human-readable name for the device which corresponds to its UUID can be set during initialization. This name will appear in the device details table when you check the statistics of the corresponding license.
 
 ```javascript
 Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";// Public trial license which is valid for 24 hours

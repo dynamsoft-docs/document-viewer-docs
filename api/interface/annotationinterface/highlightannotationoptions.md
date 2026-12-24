@@ -26,7 +26,7 @@ interface HighlightAnnotationOptions {
 
 ### background
 
-The backgroud style of annotation.
+The background style of annotation.
 
 Default value: `#FD7C10`.
 

@@ -29,7 +29,7 @@ Specify the quality for JPEG compression. The value range is [0, 100], default v
 
 ### saveAnnotation
 
-Whether to save the annotation(s) as the part of image. Default vaule: `false`.
+Whether to save the annotation(s) as part of the image. Default value: `false`.
 
 ## Related
 

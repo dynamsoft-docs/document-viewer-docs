@@ -25,7 +25,7 @@ Although DDV provides many default elements, some customizations are also requir
 
 <div class="multi-panel-start"></div>
 
-To change the style and icon of the default elements, can use the properties `style` and `className` of [`UiConfig`]({{ site.api }}interface/uiconfig.html), please refer to the example below.
+To change the style and icon of the default elements, you can use the properties `style` and `className` of [`UiConfig`]({{ site.api }}interface/uiconfig.html), please refer to the example below.
 
 **Use case**
 
@@ -45,7 +45,7 @@ To change the style and icon of the default elements, can use the properties `st
 
 <div class="multi-panel-start"></div>
 
-Most of default elements have their own event, you may need to add new event(s) to them.
+Most of the default elements have their own events, you may need to add new event(s) to them.
 
 **Use case**
 
@@ -78,7 +78,7 @@ captureViewer.on("myClick", (e) => {
 
 <div class="multi-panel-start"></div>
 
-DDV does not provide the default tooptips to the default elements, developers can configure it by use [`getTooltip()`]({{ site.api }}namespace/ddv_elements.html#static-gettooltip) and [`setTooltip()`]({{ site.api }}namespace/ddv_elements.html#static-settooltip) easily. 
+DDV does not provide default tooltips for the default elements. Developers can easily configure them by using [`getTooltip()`]({{ site.api }}namespace/ddv_elements.html#static-gettooltip) and [`setTooltip()`]({{ site.api }}namespace/ddv_elements.html#static-settooltip). 
 
 >It must be set before creating the viewer.
 
@@ -102,7 +102,7 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
 
 <div class="multi-panel-start"></div>
 
-If any accompanying display texts are required to add or change of the default elements, DDV provides the methods [`getDisplayTextConfig()`]({{ site.api }}namespace/ddv_elements.html#static-getdisplaytextconfig) and [`setDisplayTextConfig()`]({{ site.api }}namespace/ddv_elements.html#static-setdisplaytextconfig) for this requirement. 
+If you need to add or change the display texts of the default elements, DDV provides the methods [`getDisplayTextConfig()`]({{ site.api }}namespace/ddv_elements.html#static-getdisplaytextconfig) and [`setDisplayTextConfig()`]({{ site.api }}namespace/ddv_elements.html#static-setdisplaytextconfig) for this requirement. 
 
 >It must be set before creating the viewer.
 
@@ -137,7 +137,7 @@ If any accompanying display texts are required to add or change of the default e
     });
     ```
 
-- Change the position of the new-added display text relative to the icon. The default position of display text is on the right of the icon. 
+- Change the position of the newly added display text relative to the icon. The default position of display text is on the right of the icon. 
 
     ![Change position of display text](/assets/imgs/positiondistext.png)
 

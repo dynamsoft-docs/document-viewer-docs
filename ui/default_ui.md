@@ -12,7 +12,7 @@ permalink: /ui/default_ui.html
 
 # Default User Interface
 
-It can be seen from Viewers part, DDV provides the default UI design for the edit viewer, capture viewer and perspective viewer. They basically contain the main features of each type of viewer. 
+As can be seen from the Viewers part, DDV provides the default UI design for the edit viewer, capture viewer and perspective viewer. They basically contain the main features of each type of viewer. 
 
 The default UI varies depending on the screen size (desktop or mobile). You can get the default UI by using [`getDefaultUiConfig()`](/api/namespace/ddv.md#static-getdefaultuiconfig).
 

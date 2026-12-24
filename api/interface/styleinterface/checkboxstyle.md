@@ -54,7 +54,7 @@ The height of checkbox. Supports unit `px` or `%`, for example, `"10px"` or `"10
 
 The border style of checkbox. It contains three parts, borderWidth, borderStyle and borderColor.
 
-Only takes effect when set borderWidth, borderStyle and borderColor at the same time.
+Only takes effect when borderWidth, borderStyle, and borderColor are all set.
 
 borderWidth only supports `px` unit.
 
@@ -100,7 +100,7 @@ Position the checkbox. Supports unit `px` or `%`, for example, `"10px"` or `"10%
 
 **Remark**
 
-- To position a checkbox, one of `left` and `right` and one of `top` and `bottom` must be set, with the remaining positioning attributes should be set to empty strings. For example, 
+- To position a checkbox, one of `left` and `right` and one of `top` and `bottom` must be set, and the remaining positioning attributes should be set to empty strings. For example, 
     ```typescript
     left: "10%",
     top: "10%",

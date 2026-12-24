@@ -60,7 +60,7 @@ Perspective Viewer is used to do page boundaries manual adjustment & perspective
 | [`setQuadSelection()`](#setquadselection)    | Set a quadrilateral selection on the current page.              |
 | [`getQuadSelection()`](#getquadselection)    | Get the quadrilateral selection.                                |
 | [`resetQuadSelection()`](#resetquadselection)  | Reset the quadrilateral selection to the original one.          |
-| [`applyPerspective()`](#applyperspective)         | Performs a perspective transformation in current page based on the specified quadrangle. |
+| [`applyPerspective()`](#applyperspective)         | Performs a perspective transformation on the current page based on the specified quadrangle. |
 
 **Edit Operations**
 
@@ -152,7 +152,7 @@ perspectiveViewer.destroy();
 
 **Remark**
 
-- The editing operations (rotating) in pages will be saved to document automatically when destroy the viewer instance.
+- The editing operations (rotating) in pages will be saved to document automatically when the viewer instance is destroyed.
 
 **See Also**
 
@@ -172,7 +172,7 @@ bindContainer(container: string | HTMLElement): void;
 
 **Parameters**
 
-`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is acceppted.
+`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
 
 **Code Snippet**
 
@@ -239,7 +239,7 @@ type PerspectiveViewerStyleName = "canvasStyle" | "pageStyle" | "quadSelectionSt
 
 **Return values**
 
-The style object. Please refer to [Style Interfaces]({{ site.api }}interface/styleinterface/index.html)..
+The style object. Please refer to [Style Interfaces]({{ site.api }}interface/styleinterface/index.html).
 
 **Code Snippet**
 
@@ -487,7 +487,7 @@ perspectiveViewer.openDocument(firstDoc);
 
 **Remark**
 
-- If another ducument is opened when there is a document already opened, the opened document will be closed automatically.
+- If another document is opened when there is a document already opened, the opened document will be closed automatically.
 
 ### closeDocument()
 
@@ -575,11 +575,11 @@ goToPage(index: number): number;
 
 **Parameters**
 
-`index`: The index of the page which need to navigate to.
+`index`: The index of the page to navigate to.
 
 **Return Value**
 
-The index of the page which navigate to.
+The index of the page navigated to.
 
 **Code Snippet**
 
@@ -764,7 +764,7 @@ perspectiveViewer.setQuadSelection(quad);
 
 **Remark**
 
-- In the viewer, only one quadrilateral selection can exist on the page at a time, which means if there is a quadrilateral selection existed when a new selection is drawn, the old one will be clear automatically.
+- In the viewer, only one quadrilateral selection can exist on the page at a time, which means if a quadrilateral selection exists when a new selection is drawn, the old one is cleared automatically.
 
 ### getQuadSelection()
 
@@ -830,7 +830,7 @@ perspectiveViewer.resetQuadSelection();
 
 ### applyPerspective()
 
-Performs a perspective transformation in current page based on the specified quadrangle.
+Performs a perspective transformation on the current page based on the specified quadrangle.
 
 **Syntax**
 
@@ -840,7 +840,7 @@ applyPerspective(quad: Quad): Promise<Blob>;
 
 **Parameters**
 
-`quad`: The quadrangle to be transferred. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
+`quad`: The quadrangle to be transformed. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
 
 **Return value**
 
@@ -1142,6 +1142,6 @@ Triggered when right click in the viewer's viewing area. On mobile device, trigg
 
 `canvasX`: The relative x-coordinate of the click pointer on the canvas.
 
-`canvasY`: The relative x-coordinate of the click pointer on the canvas.
+`canvasY`: The relative y-coordinate of the click pointer on the canvas.
 
 `nativeEvent`: [`PointerEvent`](https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent)

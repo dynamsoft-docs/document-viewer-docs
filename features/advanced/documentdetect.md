@@ -40,7 +40,7 @@ Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
 
 ### Include DDN
 
-To include document boundaries detection feature, we need to include three packages.
+To include the document boundaries detection feature, we need to include four packages.
 
 The simplest way to include the SDK is to use either the [jsDelivr](https://jsdelivr.com/) or [UNPKG](https://unpkg.com/) CDN.
 

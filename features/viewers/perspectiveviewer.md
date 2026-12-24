@@ -33,7 +33,7 @@ Quadrilateral Selection in the perspective viewer means the selection which will
 
 In addition to drawing and adjusting the selection through the UI, DDV also provides some additional interfaces to operate the selection.
 
-- Set a quadrilateral selection on the current page by using [`setQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#setquadselection). If the selection is exceeds the bounds of the current page, it won't take effect.
+- Set a quadrilateral selection on the current page by using [`setQuadSelection()`]({{ site.api }}class/perspectiveviewer.html#setquadselection). If the selection exceeds the bounds of the current page, it won't take effect.
 
     ```typescript
     const quad = [

@@ -42,7 +42,7 @@ Default value: `true`
 
 ### id
 
-The id of Dom Element. If it is not specified, a random string will be generated.
+The id of DOM Element. If it is not specified, a random string will be generated.
 
 ### className
 
@@ -74,7 +74,7 @@ colorList: ["red", "green", "#0000ff", "#ffff00" , "rgb(0, 0, 0)", "rgb(128, 128
 **Remarks**
 
 - The palette's UI defaults to presenting 27 color circles for display. Consequently, only the first 27 values within the `colorList` array can be utilized and will appear in the UI in a sequential manner. The remaining values in the array will be disregarded.
-- If the number of values in the `colorList` array are less than 27, after applying the values configured in the array, the remaining color circles will be replaced by custom color circles. 
+- If the number of values in the `colorList` array is less than 27, after applying the values configured in the array, the remaining color circles will be replaced by custom color circles. 
 - Custom color circles can be set to a specified color by clicking on the circle via the user interface. Similarly, for color circles, the color can be modified by double-clicking on them through the user interface.
 
 ### displayText

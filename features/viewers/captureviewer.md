@@ -14,7 +14,7 @@ permalink: /features/viewers/captureviewer.html
 
 # Capture Viewer
 
-Capture Viewer is used to control camera, play video stream, and capture the images from camera.
+Capture Viewer is used to control the camera, play the video stream, and capture images from the camera.
 
 - [Default user interface]({{ site.ui }}default_ui.html#capture-viewer)
 - [Default viewer configuration]({{ site.viewer }}viewerconfig.html#capture-viewer)
@@ -30,7 +30,7 @@ const captureViewer = new Dynamsoft.DDV.CaptureViewer({
 
 ### Select camera
 
-DDV's built-in Camera Viewer will select the best camera device in the camera list as the default camera. The method [`selectCamera()`]({{ site.api }}class/captureviewer.html#selectcamera) can help to select the camera you would like to use.
+DDV's built-in Capture Viewer will select the best camera device in the camera list as the default camera. The method [`selectCamera()`]({{ site.api }}class/captureviewer.html#selectcamera) can help to select the camera you would like to use.
 
 - Select the first camera in the camera list
     ```typescript
@@ -80,7 +80,7 @@ await captureViewer.play({
 
 ### Turn on flashlight
 
-After playing the video stream, the flashlight can be opened by using [`turnOnTorch()`]({{ site.api }}class/captureviewer.html#turnontorch).
+After playing the video stream, the flashlight can be turned on by using [`turnOnTorch()`]({{ site.api }}class/captureviewer.html#turnontorch).
 
 ```typescript
 // Turn on flashlight
@@ -106,7 +106,7 @@ captureViewer.enableAutoDetect = true;
 
 ### Auto capture
 
-When [`enableAutoCapture`]({{ site.api }}class/captureviewer.html#enableautocapture) is set to `true`, the capture viewer will capture frame automatically.
+When [`enableAutoCapture`]({{ site.api }}class/captureviewer.html#enableautocapture) is set to `true`, the capture viewer will capture frames automatically.
 
 ```typescript
 captureViewer.enableAutoCapture = true;

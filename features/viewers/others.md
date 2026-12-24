@@ -14,7 +14,7 @@ permalink: /features/viewers/others.html
 
 ## Browse Viewer
 
-Browse Viewer is used to display pages in multiple-mode, pages can be multiple selected in this viewer. 
+Browse Viewer is used to display multiple pages at once. Multiple pages can be selected in this viewer. 
 
 - [Default user interface]({{ site.ui }}default_ui.html#browse-viewer)
 - [Default viewer configuration]({{ site.viewer }}viewerconfig.html#browse-viewer)
@@ -41,9 +41,9 @@ browseViewer.openDocument("docUid"); // Open a document which has pages
     browseViewer.selectAllPages();
     ```
 
-### Multiple select via UI
+### Multiple selection via UI
 
-To enable multiple select mode, you need to set [`multiselectMode`]({{ site.api }}class/browseviewer.html#multiselectmode) to `true`. 
+To enable multiple selection mode, you need to set [`multiselectMode`]({{ site.api }}class/browseviewer.html#multiselectmode) to `true`. 
 
 In this case, you can select multiple pages by clicking on them in the viewer without the need to additionally press the Ctrl key.
 

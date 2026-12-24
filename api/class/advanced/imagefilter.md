@@ -20,20 +20,20 @@ The APIs for this class include:
 
  API Name            | Description                                             
 ---------------------|-----------------------------------------------------------
- [`constuctor() `](#constuctor)       | Constuctor of `ImageFilter` instance.
+ [`constructor() `](#constructor)       | Constructor of `ImageFilter` instance.
  [`defaultFilterType`](#defaultfiltertype)   | Configure the default image filter type.
  [`querySupported()`](#querysupported)    | Query supported image filter types and their label string, then create the completed Filter Element.
  [`applyFilter()`](#applyfilter)       | Apply the specified image filter type to image(s).
  [`destroy()`](#destroy)           | Destroy the instance.
 
-## constuctor()
+## constructor()
 
-Constuctor of `ImageFilter` instance.
+Constructor of `ImageFilter` instance.
 
 **Syntax**
 
 ```typescript
-constuctor(image?: VImageData);
+constructor(image?: VImageData);
 ```
 
 **Parameters**

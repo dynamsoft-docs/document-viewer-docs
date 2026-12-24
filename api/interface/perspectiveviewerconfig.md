@@ -54,7 +54,7 @@ Default value: `true`
 
 ### enableSlide
 
-Specifies whether or not to allow to slide the pages.
+Specifies whether or not to allow sliding the pages.
 
 ### scrollToLatest
 

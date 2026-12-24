@@ -12,7 +12,7 @@ permalink: /features/viewers/editviewer.html
 
 # Edit Viewer
 
-Edit Viewer is used to edit the pages in document, such as, rotating, cropping, filtering, annotating, filling PDF forms, etc. as well as adjust the layout of the display.
+Edit Viewer is used to edit the pages in a document, such as rotating, cropping, filtering, annotating, filling PDF forms, etc. as well as adjusting the layout of the display.
 
 - [Default user interface]({{ site.ui }}default_ui.html#edit-viewer)
 - [Default viewer configuration]({{ site.viewer }}viewerconfig.html#edit-viewer)
@@ -47,7 +47,7 @@ The method [`rotate()`]({{ site.api }}class/editviewer.html#rotate) is used to r
 
 ### Crop 
 
-The method [`crop()`]({{ site.api }}class/editviewer.html#crop) is used to crop the pages. If the rectangle selection is exceeds the bounds of the page, it won't take effect.
+The method [`crop()`]({{ site.api }}class/editviewer.html#crop) is used to crop the pages. If the rectangle selection exceeds the bounds of the page, it won't take effect.
 
 **Use cases**
 
@@ -63,7 +63,7 @@ The method [`crop()`]({{ site.api }}class/editviewer.html#crop) is used to crop 
     editViewer.crop(rect); 
     ```
 
-- Crop all pages with the specfied rectangle.
+- Crop all pages with the specified rectangle.
 
     ```typescript
     const pageCount = editViewer.getPageCount(); 
@@ -107,7 +107,7 @@ editViewer.zoom = 0.1;
 
 ### Display mode
 
-The pages can be displayed in continous scrolling mode or page by page mode. [`displayMode`]({{ site.api }}class/editviewer.html#displaymode) is used to switch the different display modes.
+The pages can be displayed in continuous scrolling mode or page by page mode. [`displayMode`]({{ site.api }}class/editviewer.html#displaymode) is used to switch the different display modes.
 
 ```typescript
 // Display the pages page by page
@@ -137,7 +137,7 @@ editViewer.fitMode = "actualSize";
 
 ## Built-in thumbnail
 
-Each edit viewer has a built-in thumbnail, as you may know, an [`IBrowseViewer`]({{ site.api }}interface/ibrowseviewer.html) object represents the thumbnail object in edit viewer. When you create an `editViewer` instance, the `editViewer.thumbnail` object will be generated at meanwhile.
+Each edit viewer has a built-in thumbnail, as you may know, an [`IBrowseViewer`]({{ site.api }}interface/ibrowseviewer.html) object represents the thumbnail object in edit viewer. When you create an `editViewer` instance, the `editViewer.thumbnail` object will be generated at the same time.
 
 **Use case**
 
@@ -159,7 +159,7 @@ Please refer to [Annotation Management]({{ site.features }}datamanagement/annotm
 
 ### Create annotation(s) via UI
 
-When [`toolMode`]({{ site.api }}class/editviewer.html#toolmode) is set to `annotation`, you can use the mouse to draw corresponding annotations on the page which is displayed in the Edit Viewer if [`annotationMode`]({{ site.api }}class/editviewer.html#annotationmode) is set to `rectangle `or similar annotation type modes.
+When [`toolMode`]({{ site.api }}class/editviewer.html#toolmode) is set to `annotation`, you can use the mouse to draw corresponding annotations on the page which is displayed in the Edit Viewer if [`annotationMode`]({{ site.api }}class/editviewer.html#annotationmode) is set to `rectangle` or similar annotation type modes.
 
 For example, if you set the code snippet below,
 
@@ -199,7 +199,7 @@ const annotations = editViewer.getSelectedAnnotations();
 
 ## Form filling
 
-Edit Viewer renders the controls of PDF form fields. Use [`FormManager`]({{ site.api }}class/formmanager.html) to query fields and update their values or other properties, and use [`getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) and [`goToField()`]({{ site.api }}class/editviewer.html#gotofield) to locate the rendered controls. The `formWidgetClicked` event notifies clicks on the controls. This feature requires the form [plugin](/features/plugins-and-on-demand-loading.md).
+Edit Viewer renders the controls of PDF form fields. Use [`FormManager`]({{ site.api }}class/formmanager.html) to query fields and update their values or other properties, and use [`getFieldElements()`]({{ site.api }}class/editviewer.html#getfieldelements) and [`goToField()`]({{ site.api }}class/editviewer.html#gotofield) to locate the rendered controls. The `formWidgetClicked` event reports clicks on the controls. This feature requires the form [plugin](/features/plugins-and-on-demand-loading.md).
 
 ```typescript
 const fields = Dynamsoft.DDV.formManager.getFields(editViewer.currentDocument.uid);

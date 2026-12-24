@@ -34,5 +34,5 @@ A human-readable string describing the camera.
 ## Related
 
 - [`getAllCameras()`]({{ site.api }}class/captureviewer.html#getallcameras)
-- [`getCurrentCameras()`]({{ site.api }}class/captureviewer.html#getcurrentcamera)
+- [`getCurrentCamera()`]({{ site.api }}class/captureviewer.html#getcurrentcamera)
 - [`selectCamera()`]({{ site.api }}class/captureviewer.html#selectcamera)

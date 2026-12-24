@@ -18,7 +18,7 @@ The `Dynamsoft.DDV.documentManager` instance will be created automatically as so
 
 ## Create a new document
 
-Use [`createDocument()`]({{ site.api }}class/documentmanager.html#createdocument) method to create a new document in DDV, can also specify the document's name, author and creationDate at the same time.
+Use [`createDocument()`]({{ site.api }}class/documentmanager.html#createdocument) method to create a new document in DDV, and you can also specify the document's name, author and creationDate at the same time.
 
 ```typescript
 const docManager = Dynamsoft.DDV.documentManager;
@@ -34,7 +34,7 @@ const firstDoc = docManager.createDocument({
 const secondDoc = docManager.createDocument();
 ```
 
-`firstDoc` and `secondDoc` above are the document objects, please refer to [Page Management]({{ site.features }}datamanagement/pagemanagement.html) and see how to manage the page data in document.
+`firstDoc` and `secondDoc` above are the document objects, please refer to [Page Management]({{ site.features }}datamanagement/pagemanagement.html) and see how to manage the page data in a document.
 
 ## Merge documents
 
@@ -62,7 +62,7 @@ const mergedDoc = docManager.mergeDocuments([docUid1, docUid2], mergeOptions);
 
 ## Copy or move pages from a specified document to another
 
-Sometimes, may need to copy or move some pages in specified document to another document. DDV has two methods [`copyPagesToDocument()`]({{ site.api }}class/documentmanager.html#copypagestodocument) and [`movePagesToDocument()`]({{ site.api }}class/documentmanager.html#movepagestodocument) which can achieve this scenario.
+Sometimes, you may need to copy or move some pages in a specified document to another document. DDV has two methods [`copyPagesToDocument()`]({{ site.api }}class/documentmanager.html#copypagestodocument) and [`movePagesToDocument()`]({{ site.api }}class/documentmanager.html#movepagestodocument) which can achieve this scenario.
 
 **Use case**
 
@@ -130,5 +130,5 @@ Use [`deleteDocuments()`]({{ site.api }}class/documentmanager.html#deletedocumen
 
 ## References
 
-- [`DocumentManage Class`]({{ site.api }}class/documentmanager.html)
+- [`DocumentManager Class`]({{ site.api }}class/documentmanager.html)
 - [`Interface IDocument`]({{ site.api }}interface/idocument/index.html)

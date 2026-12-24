@@ -60,7 +60,7 @@ The height of page number. Supports unit `px` or `%`, for example, `"10px"` or `
 
 The border style of page number. It contains three parts, borderWidth, borderStyle and borderColor.
 
-Only takes effect when set borderWidth, borderStyle and borderColor at the same time.
+Only takes effect when borderWidth, borderStyle, and borderColor are all set.
 
 borderWidth only supports `px` unit.
 
@@ -111,7 +111,7 @@ Position the page number. Supports unit `px` or `%`, for example, `"10px"` or `"
 
 **Remark**
 
-- To position a page number, one of `left` and `right` and one of `top` and `bottom` must be set, with the remaining positioning attributes should be set to empty strings. For example, 
+- To position a page number, one of `left` and `right` and one of `top` and `bottom` must be set, and the remaining positioning attributes should be set to empty strings. For example, 
     ```typescript
     left: "10%",
     top: "10%",

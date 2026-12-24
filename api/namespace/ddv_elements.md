@@ -95,7 +95,7 @@ static setTooltip(tooltip: Tooltip): boolean;
 
 **Remark**
 
-- Need to be set before creating viewers.
+- Needs to be set before creating viewers.
 
 ### `<static>` getDisplayTextConfig()
 
@@ -152,7 +152,7 @@ static setDisplayTextConfig(displaytextconfig: DisplayTextConfig): boolean;
 
 **Remark**
 
-- Need to be set before creating viewers.
+- Needs to be set before creating viewers.
 
 ## Members
 

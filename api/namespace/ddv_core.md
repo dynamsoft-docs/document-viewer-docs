@@ -20,7 +20,7 @@ permalink: /api/namespace/ddv_core.html
 | -------------------- | ------------------------------------------------------------ |
 | [`versionInfo` ](#versioninfo)           | Get the version info of the SDK.                                  |
 | [`license` ](#license)           | Specify the license string.                                  |
-| [`engineResourcePath`](#engineresourcepath) | Specify the path should lead to a folder containing the distributed WASM files. |
+| [`engineResourcePath`](#engineresourcepath) | Specify the path that leads to a folder containing the distributed WASM files. |
 | [`deviceFriendlyName`](#devicefriendlyname) | Specify a human-readable name for the device which corresponds to its UUID. |
 
 **Methods**
@@ -77,7 +77,7 @@ Dynamsoft.DDV.Core.license = "DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9";
 
 ### engineResourcePath
 
-Specify the path should lead to a folder containing the distributed WASM files.
+Specify the path that leads to a folder containing the distributed WASM files.
 
 **Syntax**
 
@@ -100,7 +100,7 @@ Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-
 
 ### deviceFriendlyName
 
-Specify a human-readable name for the device which corresponds to its UUID. This name will appear in the device details table when you check the statistics of the according license. 
+Specify a human-readable name for the device which corresponds to its UUID. This name will appear in the device details table when you check the statistics of the corresponding license. 
 
 **Syntax**
 
@@ -164,7 +164,7 @@ init():Promise<ConfigResult>;
 
 **Return values**
 
-A Promise [`ConfigResult`]({{ site.api }}interface/configresult.html) object. 
+A Promise object which will be resolved with a [`ConfigResult`]({{ site.api }}interface/configresult.html) object. 
 
 **Code Snippet**
 

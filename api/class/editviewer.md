@@ -12,7 +12,7 @@ permalink: /api/class/editviewer.html
 
 # EditViewer Class
 
-Edit Viewer is used to edit the pages in document, such as, rotating, cropping, filtering, etc. as well as adjust the layout of the display.
+Edit Viewer is used to edit the pages in a document, such as rotating, cropping, filtering, etc. as well as adjusting the layout of the display.
 
 ## API Index
 
@@ -203,7 +203,7 @@ const thumbnailObj = editViewer.thumbnail;
 
 **Remark**
 
-- An `IBrowseViewer` object, `editViewer.thumbnail`, will be created at meanwhile which represents the thumbnail object in edit viewer. Please refer to [`IBrowseViewer`]({{ site.api }}interface/ibrowseviewer.html).
+- An `IBrowseViewer` object, `editViewer.thumbnail`, will be created at the same time, which represents the thumbnail object in edit viewer. Please refer to [`IBrowseViewer`]({{ site.api }}interface/ibrowseviewer.html).
 
 ### destroy()
 
@@ -223,7 +223,7 @@ editViewer.destroy();
 
 **Remark**
 
-- The editing operations (rotating, cropping, filtering) in pages will be saved to document automatically when destroy the viewer instance.
+- The editing operations (rotating, cropping, filtering) in pages will be saved to document automatically when the viewer instance is destroyed.
 
 **See Also**
 
@@ -243,7 +243,7 @@ bindContainer(container: string | HTMLElement): void;
 
 **Parameters**
 
-`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is acceppted.
+`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
 
 **Code Snippet**
 
@@ -310,7 +310,7 @@ type EditViewerStyleName = "canvasStyle" | "pageStyle" | "currentPageStyle" | "q
 
 **Return values**
 
-The style object. Please refer to [Style Interfaces]({{ site.api }}interface/styleinterface/index.html)..
+The style object. Please refer to [Style Interfaces]({{ site.api }}interface/styleinterface/index.html).
 
 **Code Snippet**
 
@@ -539,7 +539,7 @@ Specify or return the tool mode of the viewer.
 toolMode: ToolMode; 
 ```
 
-A `ToolMode` can be one of following types.
+A `ToolMode` can be one of the following types.
 
 ```typescript
 type ToolMode = "pan" | "crop" | "annotation" | "textSelection" | "redaction";
@@ -547,7 +547,7 @@ type ToolMode = "pan" | "crop" | "annotation" | "textSelection" | "redaction";
 
 `pan`: The default tool mode.
 
-`crop`: A mode what allows drawing a rectangle by [`setCropRect()`](#setcroprect).
+`crop`: A mode that allows drawing a rectangle by [`setCropRect()`](#setcroprect).
 
 `annotation`: A mode that allows creating annotations to be manipulated via the UI.
 
@@ -576,7 +576,7 @@ editViewer.toolMode = "crop";
 
 **Remark**
 
-- If `toolMode` is set to `annotation`, can use [`annotationMode`](#annotationmode) to clarify the specific operation.
+- If `toolMode` is set to `annotation`, you can use [`annotationMode`](#annotationmode) to clarify the specific operation.
 
 ### annotationMode
 
@@ -588,7 +588,7 @@ Specify or return the annotation mode of the viewer.
 annotationMode: AnnotationMode;
 ```
 
-An `AnnotationMode` can be one of following types.
+An `AnnotationMode` can be one of the following types.
 
 ```typescript
 type AnnotationMode = "select" | "erase" | "rectangle" | "ellipse" | "line" | "polygon" | "polyline" | "ink" | "textBox" | "textTypewriter" | "stamp" | "highlight" | "strikeout" | "underline";
@@ -617,7 +617,7 @@ editViewer.annotationMode = "select";
 
 **Remark**
 
-- It only take effect when [`toolMode`](#toolmode) is `annotation`.
+- It only takes effect when [`toolMode`](#toolmode) is `annotation`.
 - Default value is `select`.
 - When `enableContinuousDrawing` is false, please note that the `toolMode` will automatically switch to `pan` after completing an annotation drawing interaction, unless the `annotationMode` is set to `select`, `erase`, or `ink` mode.
 
@@ -662,7 +662,7 @@ editViewer.openDocument(firstDoc);
 
 **Remark**
 
-- If another ducument is opened when there is a document already opened, the opened document will be closed automatically.
+- If another document is opened when there is a document already opened, the opened document will be closed automatically.
 
 ### closeDocument()
 
@@ -750,11 +750,11 @@ goToPage(index: number): number;
 
 **Parameters**
 
-`index`: The index of the page which need to navigate to.
+`index`: The index of the page to navigate to.
 
 **Return Value**
 
-The index of the page which navigate to.
+The index of the page navigated to.
 
 **Code Snippet**
 
@@ -1044,9 +1044,9 @@ A `DisplayMode` can be one of two types.
 type DisplayMode = "single" | "continuous";
 ```
 
-`single`: The pages in the viewer is displayed page by page.
+`single`: The pages in the viewer are displayed page by page.
 
-`continuous`: The pages in the viewer is displayed continuously.
+`continuous`: The pages in the viewer are displayed continuously.
 
 **Code Snippet**
 
@@ -1064,7 +1064,7 @@ editViewer.displayMode = "single";
 **Remark**
 
 - Default `displayMode` is `continuous`.
-- When `displayMode` is `continuous`, the default number of pages to scroll in parallel is 1 and which can be configure by [`setParallelScrollCount`](#setparallelscrollcount).
+- When `displayMode` is `continuous`, the default number of pages to scroll in parallel is 1 and which can be configured by [`setParallelScrollCount`](#setparallelscrollcount).
 
 ### setParallelScrollCount()
 
@@ -1145,7 +1145,7 @@ editViewer.fitMode = "width";
 **Remark**
 
 - The default `fitMode` is `window`, which means fit window. 
-- Since the specified `fitMode` is calculated by zoom ratio, if the zoom ratio which set by `zoom` does not match any of `fitMode`, the page will be displayed in specified zoom ratio and `fitMode` will return `none`.
+- Since the specified `fitMode` is calculated by zoom ratio, if the zoom ratio which is set by `zoom` does not match any of `fitMode`, the page will be displayed in specified zoom ratio and `fitMode` will return `none`.
 
 ### zoom
 
@@ -1180,8 +1180,8 @@ editViewer.zoom = 0.1;
 
 **Remark**
 
-- The interval of available values depends on `minZoom` and `maxZoom` which is set in [EditViewerConfig](#editviewerconfig) when create `EditViewer` object.
-- 1 means actual size of the page and equals to `actualSize` in [`fitMode`](#fitmode).
+- The interval of available values depends on `minZoom` and `maxZoom` which is set in [EditViewerConfig](#editviewerconfig) when creating the `EditViewer` object.
+- 1 means actual size of the page and is equal to `actualSize` in [`fitMode`](#fitmode).
 - Return value will be rounded to four decimal places.
 
 ### zoomOrigin
@@ -1316,7 +1316,7 @@ editViewer.crop(rect, [0]); // Crop the first page
 
 **Remark**
 
-If one of the points of the rectangle is out of page range, crop operation does not take effect in this page and report warning.
+If one of the points of the rectangle is out of page range, crop operation does not take effect in this page and a warning is reported.
 
 
 ### cropMode
@@ -1415,8 +1415,8 @@ editViewer.setCropRect(rect);
 
 **Remark**
 
-- In the viewer, only one rectangular selection can exist on the page at a time, which means if there is a rectangular selection existed when a new selection is drawn, the old one will be clear automatically.
-- When [`toolMode`](#toolmode) is set to `pan`, the drawn rectangular selection will be clear.
+- In the viewer, only one rectangular selection can exist on the page at a time, which means if a rectangular selection exists when a new selection is drawn, the old one is cleared automatically.
+- When [`toolMode`](#toolmode) is set to `pan`, the drawn rectangular selection will be cleared.
 
 ### undo()
 
@@ -2067,6 +2067,6 @@ Triggered when right click in the viewer's viewing area. On mobile device, trigg
 
 `canvasX`: The relative x-coordinate of the click pointer on the canvas.
 
-`canvasY`: The relative x-coordinate of the click pointer on the canvas.
+`canvasY`: The relative y-coordinate of the click pointer on the canvas.
 
 `nativeEvent`: [`PointerEvent`](https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent)

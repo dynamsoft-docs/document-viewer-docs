@@ -149,7 +149,7 @@ readonly modificationDate: string;
 
 - The string would be `D:YYYYMMDDHHmmSSOHH'mm'`, like `D:20230101085959-08'00'`.
 - It will return `''`, if the annotation is deleted. 
-- If the annotation is created but not be modified after adding, it equals to [`creationDate`](#creationdate). 
+- If the annotation is created but not modified after being added, it equals to [`creationDate`](#creationdate). 
 
 
 ## getOptions()

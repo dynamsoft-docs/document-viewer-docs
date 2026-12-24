@@ -12,7 +12,7 @@ permalink: /api/interface/idocumentdetect.html
 
 # IDocumentDetect
 
-It is implemented by [`DocuemntDetect`]({{ site.api }}class/advanced/documentdetect.html) Class.
+It is implemented by [`DocumentDetect`]({{ site.api }}class/advanced/documentdetect.html) Class.
 
 ## Members
 
@@ -32,7 +32,7 @@ detect(image: VImageData, config?: DocumentDetectConfig): Promise<DocumentDetect
 
 **Return Value**
 
-A promise resolving to an [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
+A promise resolving to a [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
 
 ### destory()
 

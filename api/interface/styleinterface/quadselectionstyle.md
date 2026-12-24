@@ -36,7 +36,7 @@ The border style of selection.
 
 The border style contains three parts, borderWidth, borderStyle and borderColor.
 
-Only takes effect when set borderWidth, borderStyle and borderColor at the same time.
+Only takes effect when borderWidth, borderStyle, and borderColor are all set.
 
 borderWidth only supports `px` unit.
 
@@ -82,7 +82,7 @@ The height of Control Points. Only supports `px` unit.
 
 ### ctrlBackground
 
-The backgroud style of Control Points.
+The background style of Control Points.
 
 ### invalidCtrlBorderColor
 

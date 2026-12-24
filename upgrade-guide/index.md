@@ -29,7 +29,7 @@ You can try to unify the UI across versions by specifying the [`UIConfig`](/api/
 
 v5.0 adopts a plugin design. You need to load [plugins](/features/plugins-and-on-demand-loading.md) to make related features available.
 
-The following is a list of affected APIs. Methods will throw errors,  and properties and enumerations will be undefined if the required plugin is not installed. 
+The following is a list of affected APIs. Methods will throw errors, and properties and enumerations will be undefined if the required plugin is not installed. 
 
 Camera plugin:
 
@@ -50,7 +50,7 @@ Annotation plugin:
    - Enumeration:
 
       * [`EnumAnnotationRenderMode`](/api/enumeration-type/enumannnotationrendermode.md)'s `loadAnnotations` option (`loadSource()` and `updateSource()` will throw an error if it is enabled but the plugin is not installed).
-      * [`EnumAnnotationRenderMode`](/api/enumeration-type/enumlineending.md)
+      * [`EnumLineEnding`](/api/enumeration-type/enumlineending.md)
       * [`EnumStampIcon`](/api/enumeration-type/enumstampicon.md)
 
    - Other:
@@ -82,6 +82,6 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
 
 #### Getting the Page Data
 
-Before v3.x, [`getPageData()`](/api/interface/idocument/index.md#getpagedata) returns a promise object, which was time consuming as it required getting all the image blobs. In v3.x, it directly returns an [`IPageData`](/api/interface/ipagedata.md) object and you can retrieve image blobs with its functions.
+Before v3.x, [`getPageData()`](/api/interface/idocument/index.md#getpagedata) returns a promise object, which was time-consuming as it required getting all the image blobs. In v3.x, it directly returns an [`IPageData`](/api/interface/ipagedata.md) object and you can retrieve image blobs with its functions.
 
 

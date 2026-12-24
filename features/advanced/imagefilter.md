@@ -31,11 +31,11 @@ Then, `Dynamsoft.DDV.Elements.Filter` will be enabled.
 
 #### Remove some filter items from built-in element
 
-If you want to remove some filter items from the bulid-in Filter element, you can modify the return of [`querySupported()`]({{ site.api }}class/advanced/imagefilter.html#querysupported) accordingly.
+If you want to remove some filter items from the built-in Filter element, you can modify the return of [`querySupported()`]({{ site.api }}class/advanced/imagefilter.html#querysupported) accordingly.
 
 **Use case**
 
-Remove B&W from the bulid-in Filter element.
+Remove B&W from the built-in Filter element.
 
 ```typescript
 class MyImageFilter extends Dynamsoft.DDV.ImageFilter {
@@ -59,7 +59,7 @@ Dynamsoft.DDV.setProcessingHandler("imageFilter", imageFilter);
 
 #### Modify the default filter type
 
-By default, `none` is the default filter type which means original image. You can reset [`defaultFilterType`]({{ site.api }}class/advanced/imagefilter.html#defaultfiltertype) to your expected one. 
+By default, `none` is the default filter type which means the original image. You can reset [`defaultFilterType`]({{ site.api }}class/advanced/imagefilter.html#defaultfiltertype) to your expected one. 
 
 Please note the default filter type will be applied to the image directly.
 
@@ -84,7 +84,7 @@ Label string for each filter type means the string which is displayed in the Fil
 
 **Use case**
 
-Change label strings' language to Deutsch.
+Change label strings' language to German.
 
 ```typescript
 class MyImageFilter extends Dynamsoft.DDV.ImageFilter {
@@ -107,7 +107,7 @@ Dynamsoft.DDV.setProcessingHandler("imageFilter", imageFilter);
 
 ## Configure your own image filter
 
-Besides use the built-in image filter handler, you can also configure your own image filter algorithm.
+Besides using the built-in image filter handler, you can also configure your own image filter algorithm.
 
 **Example**
 

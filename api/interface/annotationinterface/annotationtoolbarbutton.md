@@ -29,7 +29,7 @@ interface AnnotationToolbarButton {
 
 ### id
 
-The id of Dom Element. If it is not specified, a random string will be generated.
+The id of DOM Element. If it is not specified, a random string will be generated.
 
 ### className
 

@@ -12,39 +12,39 @@ permalink: /api/interface/idocument/index.html
 
 # IDocument
 
-This interface that defines a document object.
+This interface defines a document object.
 
 ## Members
 
 | API Name            | Description                                                  |
 | ------------------- | ------------------------------------------------------------ |
-| [`name`](#name)                | Return the name of current document.                         |
-| [`author`](#author)              | Return the author of current document.                       |
-| [`creationDate`](#creationdate)       | Return the creation date of current document.                |
-| [`uid`](#uid)                 | Return the docUid of current document.                       |
-| [`pages`](#pages)               | Return the array of pageUids of current document.                        |
-| [`loadSource()`](#loadsource)        | Load file(s) to current document.                            |
+| [`name`](#name)                | Return the name of the current document.                         |
+| [`author`](#author)              | Return the author of the current document.                       |
+| [`creationDate`](#creationdate)       | Return the creation date of the current document.                |
+| [`uid`](#uid)                 | Return the docUid of the current document.                       |
+| [`pages`](#pages)               | Return the array of pageUids of the current document.                        |
+| [`loadSource()`](#loadsource)        | Load file(s) to the current document.                            |
 | [`getPageData()`](#getpagedata)       | Get the data of specified page.                              |
 | [`updatePage()`](#updatepage)       | Update a page specified by the pageUid with the new data.    |
 | [`setPageCustomData()`](#setpagecustomdata) | Set the custom data to the specified page.                   |
 | [`getPageCustomData()`](#getpagecustomdata) | Get the custom data of the specified page.                   |
-| [`deletePages()`](#deletepages)       | Delete the specified pages from current document.            |
-| [`deleteAllPages()`](#deleteallpages)    | Delete all pages in current document.                        |
-| [`movePages()`](#movepages)         | Move specified page(s) to the target position in current document. |
-| [`switchPage()`](#switchpage)        | Swap the position of two pages in current document.          |
-| [`insertBlankPage()`](#insertblankpage)          | Insert a blank page to current document. |
+| [`deletePages()`](#deletepages)       | Delete the specified pages from the current document.            |
+| [`deleteAllPages()`](#deleteallpages)    | Delete all pages in the current document.                        |
+| [`movePages()`](#movepages)         | Move specified page(s) to the target position in the current document. |
+| [`switchPage()`](#switchpage)        | Swap the position of two pages in the current document.          |
+| [`insertBlankPage()`](#insertblankpage)          | Insert a blank page to the current document. |
 | [`isPageModified()`](#ispagemodified)          | Check if a page is modified. |
-| [`rename()`](#rename)            | Rename current document.                                     |
-| [`saveToPng()`](#savetopng)         | Save specified page or current page in current document to a PNG file. |
-| [`saveToJpeg()`](#savetojpeg)        | Save specified page or current page in current document to a JPEG file. |
-| [`saveToTiff()`](#savetotiff)        | Save specified page(s) or all pages in current document to a TIFF file. |
-| [`saveToPdf()`](#savetopdf)        | Save specified page(s) or all pages in current document to a PDF file. |
+| [`rename()`](#rename)            | Rename the current document.                                     |
+| [`saveToPng()`](#savetopng)         | Save specified page or current page in the current document to a PNG file. |
+| [`saveToJpeg()`](#savetojpeg)        | Save specified page or current page in the current document to a JPEG file. |
+| [`saveToTiff()`](#savetotiff)        | Save specified page(s) or all pages in the current document to a TIFF file. |
+| [`saveToPdf()`](#savetopdf)        | Save specified page(s) or all pages in the current document to a PDF file. |
 | [`print()`](#print)             | Use the browser’s built-in print feature to print the specified image(s). |
 | [`createTextSearcher()`](#createtextsearcher)             | Create a text searcher. |
 
 ### name
 
-Return the name of current document.
+Return the name of the current document.
 
 **Syntax**
 
@@ -58,7 +58,7 @@ readonly name: string;
 
 ### author
 
-Return the author of current document.
+Return the author of the current document.
 
 **Syntax**
 
@@ -72,7 +72,7 @@ readonly author: string;
 
 ### creationDate
 
-Return the creation date of current document.
+Return the creation date of the current document.
 
 **Syntax**
 
@@ -86,7 +86,7 @@ readonly creationDate: string;
 
 ### uid
 
-Return the docUid of current document.
+Return the docUid of the current document.
 
 **Syntax**
 
@@ -96,7 +96,7 @@ readonly uid: string;
 
 ### pages
 
-Return the array of pageUids of current document. 
+Return the array of pageUids of the current document. 
 
 **Syntax**
 
@@ -127,7 +127,7 @@ const docPages = firstDoc.pages;
 
 ### loadSource()
 
-Load file(s) to current document.
+Load file(s) to the current document.
 
 **Syntax**
 
@@ -344,7 +344,7 @@ const customdata = await firstDoc.getPageCutomData(firstDoc.pages[0]);
 
 ### deletePages()
 
-Delete the specified pages from current document.
+Delete the specified pages from the current document.
 
 **Syntax**
 
@@ -378,7 +378,7 @@ firstDoc.deletePages([0,1]);
 
 ### deleteAllPages()
 
-Delete all pages in current document.
+Delete all pages in the current document.
 
 **Syntax**
 
@@ -405,7 +405,7 @@ firstDoc.deleteAllPages();
 
 ### movePages()
 
-Move specified page(s) to the target position in current document.
+Move specified page(s) to the target position in the current document.
 
 **Syntax**
 
@@ -437,7 +437,7 @@ firstDoc.movePages([5,3,1], 0);
 
 ### switchPage()
 
-Swap the position of two pages in current document.
+Swap the position of two pages in the current document.
 
 **Syntax**
 
@@ -474,7 +474,7 @@ firstDoc.switchPage(2, 5);
 
 ### insertBlankPage()
 
-Insert a blank page to current document.
+Insert a blank page to the current document.
 
 **Syntax**
 
@@ -545,7 +545,7 @@ A boolean value which indicates whether the page is modified.
 
 ### rename()
 
-Rename current document.
+Rename the current document.
 
 **Syntax**
 
@@ -555,7 +555,7 @@ rename(name: string): boolean;
 
 **Parameters**
 
-`name`: The new name of current document.
+`name`: The new name of the current document.
 
 **Return Value**
 
@@ -583,7 +583,7 @@ firstDoc.rename("my_doc");
 
 ### saveToPng()
 
-Save specified page or current page in current document to a PNG file.
+Save specified page or current page in the current document to a PNG file.
 
 **Syntax**
 
@@ -623,7 +623,7 @@ const result = await firstDoc.saveToPng(0);
 
 ### saveToJpeg()
 
-Save specified page or current page in current document to a JPEG file.
+Save specified page or current page in the current document to a JPEG file.
 
 **Syntax**
 
@@ -667,7 +667,7 @@ const result = await firstDoc.saveToJpeg(0, settings);
 
 ### saveToTiff()
 
-Save specified page(s) or all pages in current document to a TIFF file. 
+Save specified page(s) or all pages in the current document to a TIFF file. 
 
 **Syntax**
 
@@ -723,7 +723,7 @@ const result2 = await firstDoc.saveToTiff(tiffSettings);
 
 ### saveToPdf()
 
-Save specified page(s) or all pages in current document to a PDF file.
+Save specified page(s) or all pages in the current document to a PDF file.
 
 **Syntax**
 

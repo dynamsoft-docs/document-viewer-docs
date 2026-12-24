@@ -82,7 +82,7 @@ Supported string value of `borderColor` and `background`:
 
 ### background
 
-The backgroud style of annotation.
+The background style of annotation.
 
 Default value: `''`, it means no fill. 
 

@@ -12,7 +12,7 @@ permalink: /api/interface/ibrowseviewer.html
 
 # IBrowseViewer
 
-This interface that defines a thumbnail object and this object will be created automatically as soon as an [`EditViewer`]({{ site.api }}class/editviewer.html#editviewer) instance is created.
+This interface defines a thumbnail object and this object will be created automatically as soon as an [`EditViewer`]({{ site.api }}class/editviewer.html#editviewer) instance is created.
 
 **Code Snippet**
 
@@ -21,7 +21,7 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
     container: document.getElementById("viewer"),
 });
 
-// An IBrowseViewer object will be created at meanwhile which represents the thumbnail object in edit viewer.
+// An IBrowseViewer object will be created at the same time, which represents the thumbnail object in edit viewer.
 const thumbnailObj = editViewer.thumbnail; 
 ```
 
@@ -316,7 +316,7 @@ const selPages = thumbnailObj.getSelectedPageIndices();
 **Remark**
 
 - If no page is selected in the viewer, returns [].
-- The order of the returned array elements is based on the order in which the pages are selected. For example, if select the pages with the index 6, 5, 2 in order, the returned array will be [6,5,2].
+- The order of the returned array elements is based on the order in which the pages are selected. For example, if you select the pages with the index 6, 5, 2 in order, the returned array will be [6,5,2].
 
 ### selectPages()
 

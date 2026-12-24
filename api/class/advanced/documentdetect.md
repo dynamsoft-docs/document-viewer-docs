@@ -14,7 +14,7 @@ permalink: /api/class/advanced/documentdetect.html
 
 `DocumentDetect` implements [`IDocumentDetect`]({{ site.api }}interface/idocumentdetect.html). 
 
-This class is used to configure document boundaries detection feature in capture viewer. Please refer to [How to configure boundaries detection]({{ site.features }}advanced/documentdetect.html).
+This class is used to configure the document boundaries detection feature in capture viewer. Please refer to [How to configure boundaries detection]({{ site.features }}advanced/documentdetect.html).
 
 The APIs for this class include:
 
@@ -44,7 +44,7 @@ detect(image: VImageData, config?: DocumentDetectConfig): Promise<DocumentDetect
 
 **Return Value**
 
-A promise resolving to an [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
+A promise resolving to a [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
 
 **Remark**
 
@@ -66,7 +66,7 @@ processDetectResult(detectResult: DetectResult): DocumentDetectResult;
 
 **Return Value**
 
-A promise resolving to an [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
+A promise resolving to a [`DocumentDetectResult`]({{ site.api }}interface/documentdetectresult.html) object that contains the detected result.
 
 ## getStatusMsg()
 

@@ -45,13 +45,13 @@ Default value: 10
 
 The width of the stamp annotation to draw. The unit is point.
 
-Default value: `undefined`, means the original width of the standard bussiness stamp or the custom image.
+Default value: `undefined`, means the original width of the standard business stamp or the custom image.
 
 ### height
 
 The height of the stamp annotation to draw. The unit is point.
 
-Default value: `undefined`, means the original height of the standard bussiness stamp or the custom image.
+Default value: `undefined`, means the original height of the standard business stamp or the custom image.
 
 ![Stamp Location](/assets/imgs/stamplocation.png)
 

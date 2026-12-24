@@ -63,7 +63,7 @@ Default value: `true`
 
 ### enableSlide
 
-Specify whether allow to slide the pages.
+Specify whether to allow sliding the pages.
 
 Default value: `true`
 
@@ -87,7 +87,7 @@ Default value: `vertical`
 
 ### minZoom
 
-The mininum zoom ratio in the viewer. The value range is [0.01, 64]. 
+The minimum zoom ratio in the viewer. The value range is [0.01, 64]. 
 
 Default value: 0.01
 
@@ -95,7 +95,7 @@ Please notice `minZoom` cannot be larger than `maxZoom`.
 
 ### maxZoom
 
-The maxinum zoom ratio in the viewer. The value range is [0.01, 64]. 
+The maximum zoom ratio in the viewer. The value range is [0.01, 64]. 
 
 Default value: 64
 
