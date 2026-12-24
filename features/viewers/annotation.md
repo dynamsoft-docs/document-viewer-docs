@@ -5,14 +5,14 @@ needGenerateH3Content: true
 noTitleIndex: true
 title: Dynamsoft Document Viewer Features - Annotation
 keywords: Documentation, Dynamsoft Document Viewer, Features, Annotation
-breadcrumbText: Edit Viewer
+breadcrumbText: Annotation
 description: Dynamsoft Document Viewer Documentation Features, Annotation
 permalink: /features/viewers/annotation.html
 ---
 
 # Annotation
 
-Starting from DDV 2.0, Annotation functionality is supported. This guide introduces some of the key Annotation features. The following functionalities can all be achieved through bulit-in Elements which are related to annotation functionality, this guide only focuses on programming methods.
+Starting from DDV 2.0, Annotation functionality is supported. This guide introduces some of the key Annotation features. The following functionalities can all be achieved through built-in Elements which are related to annotation functionality, this guide only focuses on programming methods.
 
 It is important to note that annotations on the page can be displayed in the UI of either the EditViewer or the BrowseViewer, but they can only be processed through the UI in the EditViewer. Additionally, [built-in Elements related to annotation functionality]({{ site.ui }}default_elements.html#edit-viewer) can only be configured within the UiConfig of the EditViewer.
 
@@ -29,6 +29,10 @@ Up to now, the annotation types supported by DDV are as follows:
 - [TextBox]({{ site.api }}class/annotation/textbox.html)
 - [TextTypewriter]({{ site.api }}class/annotation/texttypewriter.html)
 - [Stamp]({{ site.api }}class/annotation/stamp.html)
+- [Highlight]({{ site.api }}class/annotation/highlight.html)
+- [Underline]({{ site.api }}class/annotation/underline.html)
+- [Strikeout]({{ site.api }}class/annotation/strikeout.html)
+- [Redaction](/api/class/annotation/redaction.md)
 
 ## Create a specified type annotation instance
 
@@ -50,15 +54,13 @@ The following properties of the annotation can be accessed from the created inst
     const annotUid = rect.uid;
     ```
 
-    if the annotation is deleted, the `uid` will return `''`.
-
 - Page uid where the annotation is located
 
     ```typescript
     const annotPageUid = rect.pageUid;
     ```
 
-    if the annotation is deleted, the `pageUid` will return `''`.
+    If the annotation is deleted, the `pageUid` will return `''`.
 {% comment %}
 
 - Axis-aligned bounding box (AABB)
@@ -75,9 +77,9 @@ The following properties of the annotation can be accessed from the created inst
     const modificationDate = rect.modificationDate; //D:YYYYMMDDHHmmSSOHH'mm'
     ```
 
-    if the annotation is deleted, the `creationDate` will return `''`.
+    If the annotation is deleted, the `modificationDate` will return `''`.
 
-    If the annotation is not be modified after creating, `modificationDate` equals to `creationDate`.
+    If the annotation is not modified after it is created, `modificationDate` is equal to `creationDate`.
 
 ## Modify the annotation options while creating
 
@@ -148,21 +150,21 @@ The supported types of standard business stamps are as follows:
 
 | EnumStampIcon | Corresponding stamp |
 | ------------- | ------------------- |
-| REJECTED      |                     |
-| ACCEPTED      |                     |
-| INITIAL_HERE  |                     |
-| SIGN_HERE     |                     |
-| WITNESS       |                     |
-| APPROVED      |                     |
-| NOT_APPROVED  |                     |
-| DRAFT         |                     |
-| FINAL         |                     |
-| COMPLETED     |                     |
-| CONFIDENTIAL  |                     |
-| VOID          |                     |
+| REJECTED      | ![Stamp Rejected](/assets/imgs/stampRejected.png)                    |
+| ACCEPTED      | ![Stamp Accepted](/assets/imgs/stampAccepted.png)                    |
+| INITIAL_HERE   | ![Stamp InitalHere](/assets/imgs/stampInitalHere.png)                    |
+| SIGN_HERE     | ![Stamp SignHere](/assets/imgs/stampSignHere.png)                    |
+| WITNESS       | ![Stamp Witness](/assets/imgs/stampWitness.png)                    |
+| APPROVED      | ![Stamp Approved](/assets/imgs/stampApproved.png)                    |
+| NOT_APPROVED  | ![Stamp NotApproved](/assets/imgs/stampNotApproved.png)                    |
+| DRAFT         | ![Stamp Draft](/assets/imgs/stampDraft.png)                    |
+| FINAL         | ![Stamp Final](/assets/imgs/stampFinal.png)                    |
+| COMPLETED     | ![Stamp Completed](/assets/imgs/stampCompleted.png)                    |
+| CONFIDENTIAL  | ![Stamp Confidential](/assets/imgs/stampConfidential.png)                    |
+| VOID          | ![Stamp Void](/assets/imgs/stampVoid.png)                    |
 
 
-### Configure the styling for the part content of text within TextBox annotation or TextTypewriter annotation
+### Configure the styling for part of the text within TextBox annotation or TextTypewriter annotation
 
 The `textContents` attribute in the [`TextBoxAnnotationOptions`]({{ site.api }}interface/annotationinterface/textboxannotationoptions.html) and [`TextTypewriterAnnotationOptions`]({{ site.api }}interface/annotationinterface/texttypewriterannotationoptions.html) accepts an array of [`TextContent`]({{ site.api }}interface/annotationinterface/textcontent.html), which means that even within the same text annotation, you can configure specified text content with different styles.
 
@@ -193,4 +195,4 @@ const textBox = Dynamsoft.DDV.annotationManager.createAnnotation(pageUid, "textB
 
 ## Add the created annotation to the specified page
 
-Please refer to [Annoatation management]({{ site.features }}datamanagement/annotmanagement.html).
+Please refer to [Annotation management]({{ site.features }}datamanagement/annotmanagement.html).

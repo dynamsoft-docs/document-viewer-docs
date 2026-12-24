@@ -566,7 +566,7 @@ const defaultTextContent = {
         borderRadius: "0px",
         bottom: "",
         checkMarkColor: "#FE8E14",
-        checkMarkLineWidth: 2,
+        checkMarkLineWidth: "2px",
         height: "16px",
         left: "2px",
         opacity: 1,

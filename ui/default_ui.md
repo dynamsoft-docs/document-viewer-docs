@@ -48,17 +48,7 @@ Default UiConfig:
                 Dynamsoft.DDV.Elements.TextSearchPanelSwitch
             ]
         },
-        {
-        type: Dynamsoft.DDV.Elements.Layout,
-        flexDirection:"column",
-        children:[
-            Dynamsoft.DDV.Elements.MainView,
-            {
-                type: Dynamsoft.DDV.Elements.TextSearchPanel,
-                className: "ddv-edit-viewer-search-mobile"
-            }
-        ]
-        },
+        Dynamsoft.DDV.Elements.MainView,
         {
             type: Dynamsoft.DDV.Elements.Layout,
             className: "ddv-edit-viewer-footer-mobile",
@@ -70,6 +60,10 @@ Default UiConfig:
                 Dynamsoft.DDV.Elements.Delete,
                 Dynamsoft.DDV.Elements.Load
             ]
+        },
+        {
+            type: Dynamsoft.DDV.Elements.TextSearchPanel,
+            className: "ddv-edit-viewer-search-mobile"
         }
     ]
 }
@@ -314,7 +308,7 @@ Default UiConfig:
 {
     type: Dynamsoft.DDV.Elements.Layout,
     children: [
-        Dynamsoft.Dynamsoft.DDV.Elements.MainView,
+        Dynamsoft.DDV.Elements.MainView,
     ],
 };
 ```

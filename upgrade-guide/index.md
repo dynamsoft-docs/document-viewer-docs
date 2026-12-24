@@ -13,14 +13,14 @@ description: Upgrade guide for Dynamsoft Document Viewer
 
 Upgrading Dynamsoft Document Viewer from an old version to the latest version is straightforward. You need to pay attention to the following changes:
 
-* Changes to Default [`UIConfig`](/api/interface/uiconfig.md)
+* Changes to Default [`UiConfig`](/api/interface/uiconfig.md)
 * Changes to APIs
 
-## Changes to Default UIConfig
+## Changes to Default UiConfig
 
 The default UI elements may be different across different versions. Check out [this post](/ui/default_ui.md) to learn about the default configs.
 
-You can try to unify the UI across versions by specifying the [`UIConfig`](/api/interface/uiconfig.md). But pay attention to supported [elements](/ui/default_elements.md) of different versions.
+You can try to unify the UI across versions by specifying the [`UiConfig`](/api/interface/uiconfig.md). But pay attention to supported [elements](/ui/default_elements.md) of different versions.
 
 
 ## Changes to APIs
@@ -41,7 +41,7 @@ Annotation plugin:
    - EditViewer:
 
       * [`annotationMode`](/api/class/editviewer.md#annotationmode)
-      * [`toolmode`](/api/class/editviewer.md#toolmode)
+      * [`toolMode`](/api/class/editviewer.md#toolmode)
       * [`getAnnotationDrawingStyle()`](/api/class/editviewer.md#getannotationdrawingstyle)
       * [`setAnnotationDrawingStyle()`](/api/class/editviewer.md#setannotationdrawingstyle)
       * [`getSelectedAnnotations()`](/api/class/editviewer.md#getselectedannotations)
@@ -49,7 +49,7 @@ Annotation plugin:
 
    - Enumeration:
 
-      * [`EnumAnnotationRenderMode`](/api/enumeration-type/enumannnotationrendermode.md)'s `loadAnnotations` option (`loadSource()` and `updateSource()` will throw an error if it is enabled but the plugin is not installed).
+      * [`EnumAnnotationRenderMode`](/api/enumeration-type/enumannnotationrendermode.md)'s `loadAnnotations` option (`loadSource()` and `updatePage()` will throw an error if it is enabled but the plugin is not installed).
       * [`EnumLineEnding`](/api/enumeration-type/enumlineending.md)
       * [`EnumStampIcon`](/api/enumeration-type/enumstampicon.md)
 

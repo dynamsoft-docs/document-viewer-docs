@@ -37,16 +37,16 @@ The following are lists of built-in elements as well as their default icons that
 | Dynamsoft.DDV.Elements.Delete                | ddv-delete-current                                          | Composite element contains DeleteCurrent and DeleteAll.
 | Dynamsoft.DDV.Elements.DeleteCurrent         | ddv-delete-current                                          |
 | Dynamsoft.DDV.Elements.DeleteAll             | ddv-delete-all                                              |
-| Dynamsoft.DDV.Elements.Zoom                  | N/A                                                         | Composite element contains ZoomIn and ZoomOut.
+| Dynamsoft.DDV.Elements.Zoom                  | N/A                                                         | Composite element contains ZoomIn, ZoomByPercentage and ZoomOut.
 | Dynamsoft.DDV.Elements.ZoomIn                | ddv-zoom-in                                                 |
 | Dynamsoft.DDV.Elements.ZoomOut               | ddv-zoom-out                                                |
 | Dynamsoft.DDV.Elements.ZoomByPercentage      | N/A                                                         |
 | Dynamsoft.DDV.Elements.ThumbnailSwitch       | ddv-thumbnail-switch                                        | Control the thumbnail to show or not.
-| Dynamsoft.DDV.Elements.FitMode               | N/A                                                         | Composite element contains FitWindow, FitHeight, FitWindow and ActualSize. 
+| Dynamsoft.DDV.Elements.FitMode               | N/A                                                         | Composite element contains FitWidth, FitHeight, FitWindow and ActualSize. 
 | Dynamsoft.DDV.Elements.DisplayMode           | N/A                                                         | Composite element contains SinglePage and ContinuousPage. 
 | Dynamsoft.DDV.Elements.Crop                  | N/A                                                         | 
 | Dynamsoft.DDV.Elements.Filter                | ddv-filter                                                  | 
-| Dynamsoft.DDV.Elements.Load                  | ddv-load-image                                              | Load file from local. If there is no document is opend when you click Load button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
+| Dynamsoft.DDV.Elements.Load                  | ddv-load-image                                              | Load file from local. If no document is open when you click Load button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
 | Dynamsoft.DDV.Elements.Undo                  | ddv-undo-page                                               |
 | Dynamsoft.DDV.Elements.Redo                  | ddv-redo-page                                               |
 | Dynamsoft.DDV.Elements.Pan                   | ddv-pan-mode                                                | 
@@ -83,8 +83,8 @@ The following are lists of built-in elements as well as their default icons that
 | Dynamsoft.DDV.Elements.EraseAnnotation          | ddv-annot-eraser              | Set the annotation mode to erase                   |
 | Dynamsoft.DDV.Elements.BringForward             | ddv-bring-forward             | Bring the selected annotations forward by one level                   |
 | Dynamsoft.DDV.Elements.BringToFront             | ddv-bring-to-front            | Bring the selected annotations to the front                    |
-| Dynamsoft.DDV.Elements.SendBackward             | ddv-send-backward             | Bring the selected annotations backward by one level                   |
-| Dynamsoft.DDV.Elements.SendToBack               | ddv-send-to-back              | Bring the selected annotations to the back                   |
+| Dynamsoft.DDV.Elements.SendBackward             | ddv-send-backward             | Send the selected annotations backward by one level                   |
+| Dynamsoft.DDV.Elements.SendToBack               | ddv-send-to-back              | Send the selected annotations to the back                     |
 | Dynamsoft.DDV.Elements.RedactionSet               | ddv-redaction-set-box              | Bring up the redaction pulldown                  |
 | Dynamsoft.DDV.Elements.RedactionMode               | ddv-redaction-mode              | Set the tool mode to redaction       |
 | Dynamsoft.DDV.Elements.RedactPages               | ddv-redact-pages              |  Invoke a dialog to mark pages for redaction                  |
@@ -96,7 +96,7 @@ The following are lists of built-in elements as well as their default icons that
 
 | Supported Elements                       | className of default icon | More descriptions
 |--------------------------------|---------------------------|--------------------
-| Dynamsoft.DDV.Elements.Capture           | ddv-capture-image         | If there is no document opened when you click Capture button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
+| Dynamsoft.DDV.Elements.Capture           | ddv-capture-image         | If no document is open when you click Capture button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
 | Dynamsoft.DDV.Elements.Flashlight        | ddv-camera-flashlight     |
 | Dynamsoft.DDV.Elements.CameraConvert     | ddv-camera-convert        |
 | Dynamsoft.DDV.Elements.CameraResolution  | ddv-resolution            |
@@ -116,9 +116,9 @@ The following are lists of built-in elements as well as their default icons that
 | Dynamsoft.DDV.Elements.Delete               | N/A                                                         | Composite element contains DeleteCurrent and DeleteAll.
 | Dynamsoft.DDV.Elements.DeleteCurrent        | ddv-delete-current                                          |
 | Dynamsoft.DDV.Elements.DeleteAll            | ddv-delete-all                                              |
-| Dynamsoft.DDV.Elements.PerspectiveAll          | ddv-perspective-all                                             |
+| Dynamsoft.DDV.Elements.PerspectiveAll          | ddv-perspective                                                 |
 | Dynamsoft.DDV.Elements.FullQuad            | ddv-full-quad                                              |
-| Dynamsoft.DDV.Elements.Load                 | ddv-load-image                                              | Load file from local. If there is no document is opend when you click Load button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
+| Dynamsoft.DDV.Elements.Load                 | ddv-load-image                                              | Load file from local. If no document is open when you click Load button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
 | Dynamsoft.DDV.Elements.Download             | ddv-button-download                                         | Download pages in pdf format to local.
 | Dynamsoft.DDV.Elements.Print                | ddv-print-page                                              |
 
@@ -135,7 +135,7 @@ The following are lists of built-in elements as well as their default icons that
 | Dynamsoft.DDV.Elements.DeleteCurrent         | ddv-delete-current                                          |
 | Dynamsoft.DDV.Elements.DeleteAll             | ddv-delete-all                                              |
 | Dynamsoft.DDV.Elements.Print                 | ddv-print-page                                              |
-| Dynamsoft.DDV.Elements.Load                  | ddv-load-image                                              | Load file from local. If there is no document is opend when you click Load button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
+| Dynamsoft.DDV.Elements.Load                  | ddv-load-image                                              | Load file from local. If no document is open when you click Load button, a new document (default name: doc-*timestamp*) will be created and opened automatically.
 | Dynamsoft.DDV.Elements.Download              | ddv-button-download                                         | Download pages in pdf format to local.
 
 <div class="multi-panel-end"></div>
