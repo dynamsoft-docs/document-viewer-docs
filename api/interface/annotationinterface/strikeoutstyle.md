@@ -24,7 +24,7 @@ interface StrikeoutStyle {
 
 ### borderColor
 
-The borderColor style of annotation.
+The border color of annotation.
 
 Default value: `#F01314`.
 

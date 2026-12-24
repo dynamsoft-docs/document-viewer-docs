@@ -63,7 +63,7 @@ Supported string value of `color`:
 
 ### underline
 
-A line will be displayed under the text
+A line will be displayed under the text.
 
 Default value: `false`
 

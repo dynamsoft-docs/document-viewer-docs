@@ -25,7 +25,7 @@ interface TransferOptions {
 
 ### sourceIndices
 
-The array of pages indices to be moved or copied. If it is not specified, all pages will be moved or copied.
+The array of page indices to be moved or copied. If it is not specified, all pages will be moved or copied.
 
 ### insertBeforeIndex
 

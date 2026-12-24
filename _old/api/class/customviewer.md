@@ -107,7 +107,7 @@ bindContainer(container: string | HTMLElement): void;
 
 **Parameters**
 
-`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is acceppted.
+`container`: The container which is used to show the viewer. Its `id` or `HTMLElement` is accepted.
 
 **Code Snippet**
 

@@ -47,7 +47,7 @@ If the type is `rectangle`, the annotation can be adjusted as a rectangle.
 
 ![Rectangle-type redaction](/assets/imgs/rectangle-type-redaction.jpg)
 
-If the type is not specified when creation, it will be inferred based on the size of `rects`. If the size is 1, the type is `rectangle`. Otherwise, the type is `text`.
+If the type is not specified at creation, it will be inferred based on the size of `rects`. If the size is 1, the type is `rectangle`. Otherwise, the type is `text`.
 
 ### rects
 
@@ -87,7 +87,7 @@ Default value: `rgb(0,0,0)`
 
 ### overlayText
 
-The text to display after being applied. It is an object for configuration. The following is the default options.
+The text to display after being applied. It is an object for configuration. The following are the default options.
 
 ```ts
 {

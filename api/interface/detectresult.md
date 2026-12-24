@@ -28,7 +28,7 @@ interface DetectResult {
 
 ### location
 
-The result of boundaries quadrangle. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
+The quadrangle of the detected boundaries. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
 
 ### width
 
@@ -40,7 +40,7 @@ The height of image.
 
 ### config
 
-The configuration of document detect. Please refer to [`DocumentDetectConfig`]({{ site.api }}interface/documentdetectconfig.html).
+The configuration of document detection. Please refer to [`DocumentDetectConfig`]({{ site.api }}interface/documentdetectconfig.html).
 
 ### confidence
 

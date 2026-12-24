@@ -38,7 +38,7 @@ enum EnumStampIcon {
 | ------------- | ------------------- |
 | REJECTED      | ![Stamp Rejected](/assets/imgs/stampRejected.png)                    |
 | ACCEPTED      | ![Stamp Accepted](/assets/imgs/stampAccepted.png)                    |
-| INITIAL_HERE   | ![Stamp InitalHere](/assets/imgs/stampInitalHere.png)                    |
+| INITIAL_HERE   | ![Stamp InitialHere](/assets/imgs/stampInitalHere.png)                    |
 | SIGN_HERE     | ![Stamp SignHere](/assets/imgs/stampSignHere.png)                    |
 | WITNESS       | ![Stamp Witness](/assets/imgs/stampWitness.png)                    |
 | APPROVED      | ![Stamp Approved](/assets/imgs/stampApproved.png)                    |

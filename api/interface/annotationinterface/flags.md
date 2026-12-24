@@ -49,7 +49,7 @@ For the following annotations, it is not effective and the default value is `tru
 
 ### noView
 
-Not to display the annotation or allow a user to interact with the annotation.
+Do not display the annotation or allow a user to interact with it.
 
 Default value: `false`
 
@@ -61,7 +61,7 @@ Default value: `false`.
 
 Note: 
 
-For [`TextTypeWriter`](/api/class/annotation/texttypewriter.md), it is not effective and the default value is `true`.
+For [`TextTypewriter`](/api/class/annotation/texttypewriter.md), it is not effective and the default value is `true`.
 
 ### noRotate
 
@@ -73,7 +73,7 @@ Note:
 
 For the following annotations, it is not effective and the default value is `true`.
 
-* [`TextTypeWriter`](/api/class/annotation/texttypewriter.md)
+* [`TextTypewriter`](/api/class/annotation/texttypewriter.md)
 * [`Polyline`](/api/class/annotation/polyline.md)
 * [`Polygon`](/api/class/annotation/polygon.md)
 * [`Line`](/api/class/annotation/line.md)
@@ -85,7 +85,7 @@ For the following annotations, it is not effective and the default value is `tru
 
 ### readOnly
 
-Not to allow a user to interact with the annotation, default value: `false`.
+Do not allow a user to interact with the annotation. Default value: `false`.
 
 ## Related
 

@@ -55,7 +55,7 @@ Which data will be synchronized in detail?
     const docUid = firstDoc.uid;
     editViewer.openDocument(docUid);
 
-    perpectiveViewer.currentDocument; // Returns firDoc
+    perspectiveViewer.currentDocument; // Returns firstDoc
     ```
 
 - Current page: When the current page of a viewer changes, the current page of other viewers in the same group will also change synchronously.
@@ -74,7 +74,7 @@ Which data will be synchronized in detail?
     const docUid = firstDoc.uid;
     editViewer.openDocument(docUid);
 
-    perpectiveViewer.currentDocument; // Returns firDoc
+    perspectiveViewer.currentDocument; // Returns firstDoc
 
     perspectiveViewer.goToPage(3);
 

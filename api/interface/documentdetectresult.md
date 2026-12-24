@@ -28,7 +28,7 @@ interface DocumentDetectResult {
 
 ### success
 
-Whether to detect the quadrangle successfully.
+Whether the quadrangle is detected successfully.
 
 `true`: Successful.
 
@@ -36,7 +36,7 @@ Whether to detect the quadrangle successfully.
 
 ### location
 
-The result of boundaries quadrangle. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
+The quadrangle of the detected boundaries. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
 
 ### confidence
 

@@ -25,11 +25,11 @@ interface Point {
 
 ### x
 
-The x-coordinates of the point.
+The x-coordinate of the point.
 
 ### y
 
-The y-coordinates of the point.
+The y-coordinate of the point.
 
 ## Related
 

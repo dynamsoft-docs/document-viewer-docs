@@ -47,7 +47,7 @@ The filter type of the specified page.
 
 ### perspectiveQuad
 
-The quadangle for perspective transformation in specified page. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
+The quadrangle for perspective transformation in specified page. Please refer to [`Quad`]({{ site.api }}enumeration-type/quad.html).
 
 ## Related
 

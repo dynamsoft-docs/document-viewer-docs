@@ -3,7 +3,7 @@ layout: default-layout
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
 noTitleIndex: true
-title: Dynamsoft Document Viewer API Reference - Interface InfoOjbect
+title: Dynamsoft Document Viewer API Reference - Interface InfoObject
 keywords: Documentation, Dynamsoft Document Viewer, API Reference, Interface InfoObject
 breadcrumbText: Interface InfoObject
 description: Dynamsoft Document Viewer Documentation API Reference Interface InfoObject Page

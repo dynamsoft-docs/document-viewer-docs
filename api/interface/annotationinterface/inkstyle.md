@@ -39,7 +39,7 @@ Default value: `rgb(0,0,0)`
 
 **Remark**
 
-Supported string value of `borderColor` and `background`: 
+Supported string value of `borderColor`: 
 - Named color, for example, `red`, `green`, etc.
 - HEX(`#RRGGBB`), for example, `#ff0000`, `#008000`, etc.
 - RGB(`rgb(red, green, blue)`), for example, `rgb(255, 0, 0)`, `rgb(0, 128, 0)`, etc.

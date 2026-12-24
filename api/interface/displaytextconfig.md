@@ -119,7 +119,7 @@ interface DisplayTextConfig {
 
 ## Remark
 
-- Some of built-in elements have default display texts.
+- Some of the built-in elements have default display texts.
 
     Elements                    | Default Text         
     ----------------------------|----------------------

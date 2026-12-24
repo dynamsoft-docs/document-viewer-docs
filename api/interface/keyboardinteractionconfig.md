@@ -30,7 +30,7 @@ interface KeyBoardInteractionConfig {
 Aside from the shortcuts controlled by `KeyboardInteractionConfig`, the uncontrolled shortcuts are always available for use.
 - Esc: Deselects annotations or exits annotation editing mode.
 - Delete/Backspace: Deletes text content in text-based annotations while in editing mode.
-- Arrow keys: Moves the cursor within text-based annotations while in editing mode.
+- Arrow keys: Move the cursor within text-based annotations while in editing mode.
 - Ctrl+A: Selects all text in text-based annotations while in editing mode, or selects all pages in the document in browsing and editing modes.
 - Ctrl+C/X/V: Copies, cuts, or pastes text in text-based annotations while in editing mode.
 

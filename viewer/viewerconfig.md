@@ -171,7 +171,7 @@ DDV will provide the default viewerConfig for each viewer.
     enableDragPage: true,
 
     scrollDirection: "vertical",
-    visibilty: "hidden",
+    visibility: "hidden",
     size: "100%",
     position: "left",
 };
@@ -247,7 +247,7 @@ DDV will provide the default viewerConfig for each viewer.
     scrollToLatest: false,
     enableDragPage: true,
     scrollDirection: "vertical",
-    visibilty: "hidden",
+    visibility: "hidden",
     size: "180px",
     position: "left",
 };
@@ -334,7 +334,7 @@ DDV will provide the default viewerConfig for each viewer.
 
 const baseStyle = {
     borderWidth: 3,  //The unit is point.
-    borderColor: rgb(0,0,0),
+    borderColor: "rgb(0,0,0)",
     opacity: 1,
 };
 
@@ -346,7 +346,7 @@ const defaultShapeStyle = {
 
 const defaultTextContent = {
     content: "",
-    color: rgb(0,0,0),
+    color: "rgb(0,0,0)",
     underline: false,
     lineThrough: false,
     fontFamily: "Helvetica",
@@ -431,7 +431,7 @@ const defaultTextContent = {
 
 const baseStyle = {
     borderWidth: 1,  //The unit is point.
-    borderColor: rgb(0,0,0),
+    borderColor: "rgb(0,0,0)",
     opacity: 1,
 };
 
@@ -443,7 +443,7 @@ const defaultShapeStyle = {
 
 const defaultTextContent = {
     content: "",
-    color: rgb(0,0,0),
+    color: "rgb(0,0,0)",
     underline: false,
     lineThrough: false,
     fontFamily: "Helvetica",
@@ -589,7 +589,7 @@ const defaultTextContent = {
 
 <div class="multi-panel-switching-end"></div>
 
-Developers can customize it to achieve their own requirement. Please refer to [How to customize viewer]({{ site.viewer }}customize.html).
+Developers can customize it to achieve their own requirements. Please refer to [How to customize viewer]({{ site.viewer }}customize.html).
 
 {% comment %} <div class="multi-panel-switching-prefix"></div>
 

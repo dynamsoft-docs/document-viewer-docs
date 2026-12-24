@@ -5,7 +5,7 @@ needGenerateH3Content: true
 noTitleIndex: true
 title: Dynamsoft Document Viewer API Reference - Class
 keywords: Documentation, Dynamsoft Document Viewer, API Reference, Class
-breadcrumbText: EditViewer Class
+breadcrumbText: Class
 description: Dynamsoft Document Viewer Documentation API Reference Class Index Page
 ---
 

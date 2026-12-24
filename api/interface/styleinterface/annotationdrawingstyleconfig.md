@@ -10,7 +10,7 @@ description: Dynamsoft Document Viewer Documentation API Reference Interface Ann
 permalink: /api/interface/styleinterface/annotationdrawingstyleconfig.html
 ---
 
-# Interface
+# AnnotationDrawingStyleConfig
 
 ```typescript
 interface AnnotationDrawingStyleConfig {

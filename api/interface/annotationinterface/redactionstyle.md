@@ -64,7 +64,7 @@ Default value: `rgb(0,0,0)`
 
 ### overlayText
 
-The text to display after being applied. It is an object for configuration. The following is the default options.
+The text to display after being applied. It is an object for configuration. The following are the default options.
 
 ```ts
 {

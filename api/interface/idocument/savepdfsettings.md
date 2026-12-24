@@ -42,13 +42,13 @@ Specify the author.
 
 ### compression
 
-Specify the pdf compression type. Please refer to [`EnumPdfCompressionType`]({{ site.api }}enumeration-type/enumpdfcompressiontype.html).
+Specify the pdf compression type. Please refer to [`EnumPDFCompressionType`]({{ site.api }}enumeration-type/enumpdfcompressiontype.html).
 
 Default value: `PDF_AUTO`
 
 ### pageType
 
-Specify the pdf page type. Please refer to [`EnumPdfPageType`]({{ site.api }}enumeration-type/enumpdfpagetype.html).
+Specify the pdf page type. Please refer to [`EnumPDFPageType`]({{ site.api }}enumeration-type/enumpdfpagetype.html).
 
 Default value: `PAGE_DEFAULT`
 
@@ -88,9 +88,9 @@ Specify the title.
 
 Specify the PDF version. For example, 1.5. The allowed values are 1.1 ~ 1.7.
 
-If the [`compression`] is set to `PDF_JBig2`, the lowest version is 1.4.
+If the [`compression`](#compression) is set to `PDF_JBig2`, the lowest version is 1.4.
 
-If the [`compression`] is set to `PDF_JP2000`, the lowest version is 1.5
+If the [`compression`](#compression) is set to `PDF_JP2000`, the lowest version is 1.5.
 
 ### quality
 

@@ -24,7 +24,7 @@ interface UnderlineStyle {
 
 ### borderColor
 
-The borderColor style of annotation.
+The border color of annotation.
 
 Default value: `#0E68F5`.
 

@@ -15,7 +15,7 @@ permalink: /api/interface/videoconfig.html
 ## Syntax
 
 ```typescript
-interface videoConfig {
+interface VideoConfig {
     resolution?: [number, number];
     fill?: boolean; 
 }
