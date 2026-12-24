@@ -368,11 +368,11 @@ Supported Annotation Types:
   - Adjust annotation hierarchy
   - Handle events triggered by annotation operations
 
-- Added the property [annotationConfig]({{ site.api }}interface/editviewerconstructoroptions.html#annotationConfig) to EditViewerConstructorOptions for configuring the annotations in the viewer, including the toolbar, palette, and default annotation style:
+- Added the property [annotationConfig]({{ site.api }}interface/editviewerconstructoroptions.html#annotationconfig) to EditViewerConstructorOptions for configuring the annotations in the viewer, including the toolbar, palette, and default annotation style:
 
-  - [annotationSelectionStyle]({{ site.api }}interface/annotationconfig.html#annotationSelectionStyle): Defines the style of annotation selection.
-  - [inkCreateDelay]({{ site.api }}interface/annotationconfig.html#inkCreateDelay): Specifies the delay for ink creation to support annotations created in multiple strokes.
-  - [showOnTopWhenSelected]({{ site.api }}interface/annotationconfig.html#showOnTopWhenSelected): Determines whether the selected annotation should be displayed on the top layer.
+  - [annotationSelectionStyle]({{ site.api }}interface/annotationconfig.html#annotationselectionstyle): Defines the style of annotation selection.
+  - [inkCreateDelay]({{ site.api }}interface/annotationconfig.html#inkcreatedelay): Specifies the delay for ink creation to support annotations created in multiple strokes.
+  - [showOnTopWhenSelected]({{ site.api }}interface/annotationconfig.html#showontopwhenselected): Determines whether the selected annotation should be displayed on the top layer.
 
 - Added the method [`<static> addFonts()`]({{ site.api }}namespace/ddv.html#static-addfonts) to add fonts to the library.
 
@@ -380,40 +380,40 @@ Supported Annotation Types:
 
 - Added the method [`getSelectedAnnotations()`]({{ site.api }}class/editviewer.html#getselectedannotations) to retrieve selected annotation(s).
 
-- Add properties [`mediaBox`]({{ site.api }}interface/idocument/pagedata.html#mediaBox) and [`cropBox`]({{ site.api }}interface/idocument/pagedata.html#cropBox) to [`PageData`]({{ site.api }}interface/idocument/pagedata.html) for accurate annotation position calculation.
+- Add properties [`mediaBox`]({{ site.api }}interface/ipagedata.html#mediabox) and [`cropBox`]({{ site.api }}interface/ipagedata.html#cropbox) to [`PageData`]({{ site.api }}interface/ipagedata.html) for accurate annotation position calculation.
 
 - Added the property [`annotationMode`]({{ site.api }}class/editviewer.html#annotationmode) to specify or return the annotation mode of the viewer.
 
-- Add the property `saveAnnotation` to the interfaces [`SavePngSettings`]({{ site.api }}interface/idocument/savepngsettings.html), [`SaveJpegSettings`]({{ site.api }}interface/idocument/savejpegsettings.html), or [`SaveTiffSettings`]({{ site.api }}interface/idocument/savetiffsettings.html) to determine whether annotations are saved as part of the image when calling [`document.saveToPng()`]({{ site.api }}interface/idocument/index.html#saveToPng), [`document.saveToJpeg()`]({{ site.api }}interface/idocument/index.html#saveToJpeg), or [`document.saveToTiff()`]({{ site.api }}interface/idocument/index.html#saveToTiff).
+- Add the property `saveAnnotation` to the interfaces [`SavePngSettings`]({{ site.api }}interface/idocument/savepngsettings.html), [`SaveJpegSettings`]({{ site.api }}interface/idocument/savejpegsettings.html), or [`SaveTiffSettings`]({{ site.api }}interface/idocument/savetiffsettings.html) to determine whether annotations are saved as part of the image when calling [`document.saveToPng()`]({{ site.api }}interface/idocument/index.html#savetopng), [`document.saveToJpeg()`]({{ site.api }}interface/idocument/index.html#savetojpeg), or [`document.saveToTiff()`]({{ site.api }}interface/idocument/index.html#savetotiff).
 
-- Added the property [`saveAnnotation`]({{ site.api }}interface/idocument/savepdfsettings.html#saveAnnotation) to the interface [`SavePdfSettings`]({{ site.api }}interface/idocument/savepdfsettings.html)  to configure whether annotations should be saved  when [`document.saveToPdf()`]({{ site.api }}interface/idocument/index.html#saveToPdf) is called.
+- Added the property [`saveAnnotation`]({{ site.api }}interface/idocument/savepdfsettings.html#saveannotation) to the interface [`SavePdfSettings`]({{ site.api }}interface/idocument/savepdfsettings.html)  to configure whether annotations should be saved  when [`document.saveToPdf()`]({{ site.api }}interface/idocument/index.html#savetopdf) is called.
 
-- Add the parameter [`defaultUiConfigOptions`]({{ site.api }}interface/defaultuiconfigoptions.html) to [`<static> getDefaultUiConfig()`]({{ site.api }}namespace/ddv.html#static-getdefaultuiconfig) to retrieve configurations including annotations.
+- Add the parameter `defaultUiConfigOptions` to [`<static> getDefaultUiConfig()`]({{ site.api }}namespace/ddv.html#static-getdefaultuiconfig) to retrieve configurations including annotations.
 
 - Add the parameter [`printSettings`]({{ site.api }}interface/idocument/printsettings.html) to the [`document.print()`]({{ site.api }}interface/idocument/index.html#print)  to specify whether printable annotations should be included in the print.
 
-- Added the type `annotation` to [`ToolMode`]({{ site.api }}class/editviewer.html#toolMode) to enable a mode that allows annotations to be manipulated via the UI.
+- Added the type `annotation` to [`ToolMode`]({{ site.api }}class/editviewer.html#toolmode) to enable a mode that allows annotations to be manipulated via the UI.
 
-- Added the type `annotationSelectionStyle` to [`EditViewerStyleName`]({{ site.api }}class/editviewer.html#getStyle) for retrieving or updating the annotation selection style.
+- Added the type `annotationSelectionStyle` to [`EditViewerStyleName`]({{ site.api }}class/editviewer.html#getstyle) for retrieving or updating the annotation selection style.
 
 ### Other New APIs
 
 Additionally, we've optimized performance and added several new features to enhance the overall user experience.
 
-- Added the property [`password`]({{ site.api }}interface/idocument/savepdfsettings.html#password)  to the interface [`SavePdfSettings`]({{ site.api }}interface/idocument/savepdfsettings.html) for configuring the password of the PDF file to save when [`document.saveToPdf()`]({{ site.api }}interface/idocument/index.html#saveToPdf) is called.
+- Added the property [`password`]({{ site.api }}interface/idocument/savepdfsettings.html#password)  to the interface [`SavePdfSettings`]({{ site.api }}interface/idocument/savepdfsettings.html) for configuring the password of the PDF file to save when [`document.saveToPdf()`]({{ site.api }}interface/idocument/index.html#savetopdf) is called.
 
-- Added the property [`imageScaleFactor`]({{ site.api }}interface/idocument/savepdfsettings.html#imageScaleFactor)  to the interface [`SavePdfSettings`]({{ site.api }}interface/idocument/savepdfsettings.html) for configuring the image scale factor of the PDF file to be saved when [`document.saveToPdf()`]({{ site.api }}interface/idocument/index.html#saveToPdf) is called.
+- Added the property [`imageScaleFactor`]({{ site.api }}interface/idocument/savepdfsettings.html#imagescalefactor)  to the interface [`SavePdfSettings`]({{ site.api }}interface/idocument/savepdfsettings.html) for configuring the image scale factor of the PDF file to be saved when [`document.saveToPdf()`]({{ site.api }}interface/idocument/index.html#savetopdf) is called.
 
 ### Improved
 
 - Optimize the display effect of images in thumbnails.
 - Optimize the interactive experience of scaling.
-- Modified the type of [`PdfSource.renderOptions.renderAnnotations`]({{ site.api }}interface/idocument/pdfsource.html#renderAnnotations) to support reading annotations.
-- The method `openDocument()` supports the UID or the document object. This affects the `openDocument()` method in the [`EditViewer`]({{ site.api }}class/editviewer.html#openDocument), [`PerspectiveViewer`]({{ site.api }}class/perspectiveviewer.html#openDocument), [`CaptureViewer`]({{ site.api }}class/captureviewer.html#openDocument), and [`BrowseViewer`]({{ site.api }}class/browseviewer.html#openDocument) classes.
+- Modified the type of [`PdfSource.renderOptions.renderAnnotations`]({{ site.api }}interface/idocument/pdfsource.html#renderannotations) to support reading annotations.
+- The method `openDocument()` supports the UID or the document object. This affects the `openDocument()` method in the [`EditViewer`]({{ site.api }}class/editviewer.html#opendocument), [`PerspectiveViewer`]({{ site.api }}class/perspectiveviewer.html#opendocument), [`CaptureViewer`]({{ site.api }}class/captureviewer.html#opendocument), and [`BrowseViewer`]({{ site.api }}class/browseviewer.html#opendocument) classes.
 
 ### Changed
 
-- Change the length unit from pixel to point for functions and events related to cropping, for example, [`crop()`]({{ site.api }}class/editviewer.html#crop), [`getCropRect()`]({{ site.api }}class/editviewer.html#getCropRect), [`setCropRect()`]({{ site.api }}class/editviewer.html#setCropRect), [`cropRectDrawn`]({{ site.api }}class/editviewer.html#cropRectDrawn), [`cropRectDeleted`]({{ site.api }}class/editviewer.html#cropRectDeleted),[`cropRectModified`]({{ site.api }}class/editviewer.html#cropRectModified).
+- Change the length unit from pixel to point for functions and events related to cropping, for example, [`crop()`]({{ site.api }}class/editviewer.html#crop), [`getCropRect()`]({{ site.api }}class/editviewer.html#getcroprect), [`setCropRect()`]({{ site.api }}class/editviewer.html#setcroprect), [`cropRectDrawn`]({{ site.api }}class/editviewer.html#croprectdrawn), [`cropRectDeleted`]({{ site.api }}class/editviewer.html#croprectdeleted),[`cropRectModified`]({{ site.api }}class/editviewer.html#croprectmodified).
 - Change the units of the parameters pageWidth and pageHeight in the method [`insertBlankPage`]({{ site.api }}interface/idocument/index.html#insertblankpage) from inches to points.
 - The related date string format change shifts from format D:YYYYMMDDHHmmSS to D:YYYYMMDDHHmmSSOHH'mm'.
 
@@ -445,7 +445,7 @@ The following API is removed.
 
 | API Name                  | Notes                                                        |
 | ------------------------- | ------------------------------------------------------------ |
-| `Dynamsoft.DDV.setConfig()` | Use [`Dynamsoft.DDV.Core.license`]({{ site.api }}namespace/ddv_core.html#license),  [`Dynamsoft.DDV.Core.engineResource`]({{ site.api }}namespace/ddv_core.html#engineresourcepath), [`Dynamsoft.DDV.Core.deviceFriendlyName`]({{ site.api }}namespace/ddv_core.html#devicefriendlyname), [`Dynamsoft.DDV.Core.init()`]({{ site.api }}namespace/ddv_core.html#init) instead. |
+| `Dynamsoft.DDV.setConfig()` | Use [`Dynamsoft.DDV.Core.license`]({{ site.api }}namespace/ddv_core.html#license),  [`Dynamsoft.DDV.Core.engineResourcePath`]({{ site.api }}namespace/ddv_core.html#engineresourcepath), [`Dynamsoft.DDV.Core.deviceFriendlyName`]({{ site.api }}namespace/ddv_core.html#devicefriendlyname), [`Dynamsoft.DDV.Core.init()`]({{ site.api }}namespace/ddv_core.html#init) instead. |
 
 ## 1.0.0 (12/26/2023)
 
