@@ -62,7 +62,7 @@ The simplest way to include the SDK is to use either the [jsDelivr](https://jsde
     <script src="https://unpkg.com/dynamsoft-capture-vision-router@2.0.30/dist/cvr.js"></script>
     ```
 
-You can also download the SDK and host its files on your own website/server before including it in your application. Please refer to [Host the SDK yourself](https://www.dynamsoft.com/document-normalizer/docs/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself).
+You can also download the SDK and host its files on your own website/server before including it in your application. Please refer to [Host the SDK yourself](https://www.dynamsoft.com/document-normalizer/docs-archive/web/programming/javascript/user-guide/index.html#host-the-sdk-yourself).
 
 ### Initialize DDN
 
