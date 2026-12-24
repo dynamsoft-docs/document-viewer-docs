@@ -16,6 +16,20 @@ DDV provides PDF form field management and form-filling functionality through th
 
 The form functionality is provided by the standalone form [plugin](/features/plugins-and-on-demand-loading.md), which must be installed after the annotation plugin.
 
+## Load a PDF file with its form fields
+
+DDV reads the form fields only when it loads the annotations of the PDF file. Set `renderAnnotations` to `LOAD_ANNOTATIONS` in the [`PdfSource`]({{ site.api }}interface/idocument/pdfsource.html). If you pass a plain `Blob` to `loadSource()`, `getFields()` returns an empty array.
+
+```typescript
+await editViewer.currentDocument.loadSource({
+  fileData: pdfBlob, // the Blob of your PDF file
+  convertMode: Dynamsoft.DDV.EnumConvertMode.CM_AUTO,
+  renderOptions: {
+    renderAnnotations: Dynamsoft.DDV.EnumAnnotationRenderMode.LOAD_ANNOTATIONS,
+  },
+});
+```
+
 ## Get the data of form fields
 
 ### Get all the fields in a document
