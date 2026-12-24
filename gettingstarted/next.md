@@ -23,10 +23,10 @@ Make sure you have node installed.
 
 ## New Project
 
-Create a new Next.js project. Select the default options (including App Router, TypeScript and the `src/` directory).
+Create a new Next.js project with TypeScript, App Router and the `src/` directory. The `--src-dir` option enables the `src/` directory, which is off by default.
 
 ```bash
-npx create-next-app@latest ddv-next
+npx create-next-app@latest ddv-next --src-dir
 ```
 
 ## Add Dependencies
@@ -40,7 +40,7 @@ npm install dynamsoft-document-viewer
 > [!NOTE]
 > The JavaScript and CSS files of the SDK are bundled by Next.js through the `import` statements below. The WASM engine resources are loaded from the jsDelivr CDN by default. If you want to serve the resources from your own server, please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html).
 
-Update `next.config.js`:
+Replace `next.config.ts` with the following `next.config.js`:
 
 ```js
 /** @type {import('next').NextConfig} */

@@ -59,13 +59,13 @@ ng new ddv-angular
    ng generate component components/viewer
    ```
 
-2. Add the following HTML code to `src/app/components/viewer/viewer.component.html`.
+2. Add the following HTML code to `src/app/components/viewer/viewer.html`.
 
    ```html
    <div id="container"></div>
    ```
 
-3. Add the following CSS code to `src/app/components/viewer/viewer.component.css`.
+3. Add the following CSS code to `src/app/components/viewer/viewer.css`.
 
    ```css
    :host, #container {
@@ -74,7 +74,7 @@ ng new ddv-angular
    }
    ```
 
-4. Add the following code to `src/app/components/viewer/viewer.component.ts`. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser).
+4. Add the following code to `src/app/components/viewer/viewer.ts`. It will bind Edit Viewer to a container. A license is set here. You can apply for a 30-day trial on [this page](https://www.dynamsoft.com/customer/license/trialLicense?product=ddv&deploymenttype=browser).
 
    ```ts
    import { Component, OnDestroy, OnInit } from '@angular/core';
@@ -89,10 +89,10 @@ ng new ddv-angular
      selector: 'app-viewer',
      standalone: true,
      imports: [],
-     templateUrl: './viewer.component.html',
-     styleUrl: './viewer.component.css'
+     templateUrl: './viewer.html',
+     styleUrl: './viewer.css'
    })
-   export class ViewerComponent implements OnInit, OnDestroy {
+   export class Viewer implements OnInit, OnDestroy {
      async ngOnInit() {
        DDV.on('error', (e) => {
          alert(e.message)
@@ -125,7 +125,7 @@ ng new ddv-angular
 
 ## Use the Document Viewer Component
 
-1. Open `src/app/app.component.html` and add the viewer component.
+1. Replace the content of `src/app/app.html` with the following code to add the viewer component.
 
    ```html
    <h1>Hello World for Angular</h1>
@@ -133,30 +133,30 @@ ng new ddv-angular
    <router-outlet></router-outlet>
    ```
 
-2. Import the viewer component in `src/app/app.component.ts`.
+2. Import the viewer component in `src/app/app.ts`.
 
    ```ts
    import { Component } from '@angular/core';
    import { CommonModule } from '@angular/common';
    import { RouterOutlet } from '@angular/router';
-   import { ViewerComponent } from './components/viewer/viewer.component';
+   import { Viewer } from './components/viewer/viewer';
 
    @Component({
      selector: 'app-root',
      standalone: true,
-     templateUrl: './app.component.html',
-     styleUrl: './app.component.css',
+     templateUrl: './app.html',
+     styleUrl: './app.css',
      imports: [
        CommonModule,
        RouterOutlet,
-       ViewerComponent,
+       Viewer,
      ],
    })
-   export class AppComponent {
+   export class App {
    }
    ```
 
-3. Add CSS in `src/app/app.component.css`.
+3. Add CSS in `src/app/app.css`.
 
    ```css
    :host {

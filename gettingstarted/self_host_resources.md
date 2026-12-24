@@ -111,6 +111,8 @@ When importing the SDK from the npm package, the JavaScript and CSS are bundled 
 
 2. Add the copy plugin in `vite.config.js` (or `vite.config.ts`):
 
+   The example is for React. For Vue, use `vue()` from `@vitejs/plugin-vue` instead of `react()`.
+
    ```js
    import { defineConfig } from 'vite'
    import react from '@vitejs/plugin-react'
@@ -145,8 +147,7 @@ Add the resources to the `assets` of `angular.json`:
 ```json
 {
   "assets": [
-    "src/favicon.ico",
-    "src/assets",
+    { "glob": "**/*", "input": "public" },
     {
       "glob": "**/*",
       "input": "node_modules/dynamsoft-document-viewer/dist",
@@ -167,7 +168,8 @@ DDV.Core.engineResourcePath = '/dynamsoft-document-viewer/dist/engine';
 Copy `node_modules/dynamsoft-document-viewer/dist` into the `public` folder of your project, for example:
 
 ```bash
-cp -r node_modules/dynamsoft-document-viewer/dist public/dynamsoft-document-viewer/dist
+mkdir -p public/dynamsoft-document-viewer
+cp -r node_modules/dynamsoft-document-viewer/dist public/dynamsoft-document-viewer/
 ```
 
 The files under `public` are served from the root path. Then set `engineResourcePath`:
