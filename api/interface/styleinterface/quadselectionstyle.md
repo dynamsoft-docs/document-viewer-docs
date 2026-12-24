@@ -18,6 +18,7 @@ permalink: /api/interface/styleinterface/quadselectionstyle.html
 interface QuadSelectionStyle {
     border?: string; 
     background?: string; 
+    maskColor?: string; 
     ctrlBorderRadius?: string; 
     ctrlBorder?: string; 
     ctrlWidth?: string; 
@@ -59,6 +60,16 @@ background: "rgba(220, 220, 220,0.5)",
 ```
 
 > ***The following attributes do not apply to `CaptureViewer` so far.***
+
+### maskColor
+
+The color of the mask outside the selection.
+
+**Example**
+
+```typescript
+maskColor: "rgba(128,128,128,0.6)", 
+```
 
 ### ctrlBorderRadius
 

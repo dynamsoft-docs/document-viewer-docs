@@ -21,5 +21,7 @@ enum EnumImageFilterType {
     GRAY = "gray",
     REMOVE_SHADOW = "removeShadow",
     SAVE_INK = "saveInk",
+    ENHANCE = "enhance",
+    INVERT = "invert",
 }
 ```

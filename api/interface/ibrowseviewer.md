@@ -36,6 +36,7 @@ const thumbnailObj = editViewer.thumbnail;
 | [`updateUiConfig()`](#updateuiconfig)     | Update `UiConfig` object.                                    |
 | [`show()`](#show)                | Show the viewer.                                             |
 | [`hide()`](#hide)                | Hide the viewer.                                             |
+| [`isBoundContainer`](#isboundcontainer) | Return whether the viewer is bound to a container. |
 | [`isVisible`](#isvisible)        | Return whether the viewer is shown or hidden.      |
 | [`multiselectMode`](#multiselectmode) | Specify or return whether to allow multiple pages to be selected at once. |
 | [`getSelectedPageIndices()`](#getselectedpageindices) | Get indices of selected pages.                               |
@@ -45,7 +46,7 @@ const thumbnailObj = editViewer.thumbnail;
 
 ## Events
 
-Please refer to [`BrowseViewer`-`Events`]({{ site.api }}class/browseviewer.html#events).
+The methods `on()` and `off()` bind and unbind event listeners. Please refer to [`BrowseViewer`-`Events`]({{ site.api }}class/browseviewer.html#events).
 
 ### getStyle()
 
@@ -245,6 +246,16 @@ hide(): void;
 
 ```typescript
 thumbnailObj.hide();
+```
+
+### isBoundContainer
+
+Return whether the viewer is bound to a container.
+
+**Syntax**
+
+```typescript
+readonly isBoundContainer: boolean;
 ```
 
 ### isVisible

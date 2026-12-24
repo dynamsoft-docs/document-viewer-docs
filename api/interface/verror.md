@@ -19,6 +19,7 @@ interface VError {
     code: number;
     message: string;
     details?: string[];
+    name?: string;
 }
 ```
 
@@ -35,6 +36,10 @@ The error message.
 ### details
 
 The detailed error info.
+
+### name
+
+The name of the error.
 
 ## Related
 

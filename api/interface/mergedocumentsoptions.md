@@ -20,6 +20,7 @@ interface MergeDocumentsOptions {
     author?: string; 
     creationDate?: string; 
     deleteOriginal?: boolean; 
+    includeAnnotations?: boolean; 
 }
 ```
 
@@ -42,6 +43,12 @@ Specify the creation date of the new merged document. Please note that the argum
 Specify whether to delete the original documents. 
 
 Default value: `false`
+
+### includeAnnotations
+
+Specify whether the merged document keeps the annotations of the original pages.
+
+Default value: `true`
 
 ## Related
 

@@ -20,6 +20,7 @@ enum EnumDocumentDetectionStatus {
     GOOD = "Good",
     SMALL_SIZE = "SmallSize",
     OFF_CENTER = "OffCenter",
+    SKEW = "Skew",
     NOTHING_DETECTED = "NothingDetected"
 }
 ```

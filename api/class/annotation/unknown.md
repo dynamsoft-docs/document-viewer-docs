@@ -23,6 +23,7 @@ This type of annotation may not be readable by Dynamsoft Document Viewer so far.
 | [`source`](#source)                   | Return the source of the annotation.                               |
 | [`type`](#type)                   | Return the type of the annotation                               |
 | [`creationDate`](#creationdate)         | Return the creation date of the annotation.                 |
+| [`flattened`](#flattened)       | Flattens the annotation onto the image layer, or inspect if the annotation is flattened. |
 | [`modificationDate`](#modificationdate) | Return the modification date of the annotation.             |
 
 ## uid
@@ -90,6 +91,16 @@ readonly creationDate: string;
 **Remark**
 
 - The string would be `D:YYYYMMDDHHmmSSOHH'mm'`, like `D:20230101085959-08'00'`.
+
+## flattened
+
+Flattens the annotation onto the image layer, or inspect if the annotation is flattened.
+
+**Syntax**
+
+```typescript
+flattened: boolean;  //Default value is `false`.
+```
 
 ## modificationDate
 

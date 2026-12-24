@@ -94,6 +94,7 @@ Edit Viewer is used to edit the pages in a document, such as rotating, cropping,
 | API Name        | Description                                        |
 | --------------- | -------------------------------------------------- |
 | [`getTextSelection()`](#gettextselection) | Get selected text's detailed info. |
+| [`copySelectedTexts()`](#copyselectedtexts) | Copy the selected text to the clipboard. |
 
 **Search**
 
@@ -1527,6 +1528,20 @@ getTextSelection(): ITextSelectedInfo[];
 
 Array of the `ITextSelectedInfo` object. Please refer to [`ITextSelectedInfo`](/api/interface/itextselectedinfo.md).
 
+### copySelectedTexts()
+
+Copy the selected text to the clipboard.
+
+**Syntax**
+
+```typescript
+copySelectedTexts(): Promise<void>;
+```
+
+**Return values**
+
+A Promise object which is resolved when the text is copied. It is rejected if the viewer has no page to copy from, or if the browser cannot write to the clipboard.
+
 ## Search
 
 ### searchNextText()
@@ -1878,7 +1893,7 @@ Triggered when the fit mode has changed.
 
 `oldFitMode`: The old fit mode.
 
-`newFitmode`: The new fit mode.
+`newFitMode`: The new fit mode.
 
 #### zoomChanged
 

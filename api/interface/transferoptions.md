@@ -18,6 +18,7 @@ permalink: /api/interface/transferoptions.html
 interface TransferOptions {
     sourceIndices? : number[];
     insertBeforeIndex? : number;
+    includeAnnotations? : boolean;
 }
 ```
 
@@ -30,6 +31,12 @@ The array of page indices to be moved or copied. If it is not specified, all pag
 ### insertBeforeIndex
 
 The moved or copied pages will be placed before this index. If it is not specified or out of the maximum range, the specified page(s) will be moved or copied after the last page.
+
+### includeAnnotations
+
+Specify whether the annotations move or copy with the pages.
+
+Default value: `true`
 
 
 ## Related

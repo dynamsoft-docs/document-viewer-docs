@@ -58,6 +58,7 @@ permalink: /api/errorlist.html
  -80204     | PDFs containing XFA (XML Forms Architecture) forms are not supported.
  -80205     | The pageData has been destroyed.
  -80206     | The DocTextSearcher has been destroyed.
+ -80207     | Form fields in the document are ignored because annotation loading is turned off.
 
 ## Viewer Related Errors
 
@@ -65,6 +66,7 @@ permalink: /api/errorlist.html
  ---------- | ------------------------------------------------------------ 
  -80301     | The specified container does not exist.                      
  -80302     | minZoom value cannot be larger than maxZoom value.           
+ -80303     | maxZoom value cannot be smaller than minZoom value.          
  -80304     | No document opened.                                          
  -80305     | There is no image in the current document.                   
  -80306     | The value for zoom is larger than maxZoom value.             

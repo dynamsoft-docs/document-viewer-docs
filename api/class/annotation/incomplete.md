@@ -23,6 +23,7 @@ This type of annotation may not be supported by Dynamsoft Document Viewer so far
 | [`source`](#source)                   | Return the source of the annotation.                               |
 | [`type`](#type)                   | Return the type of the annotation                               |
 | [`creationDate`](#creationdate) | Return the creation date of the annotation.                 |
+| [`flattened`](#flattened)       | Flattens the annotation onto the image layer, or inspect if the annotation is flattened. |
 | [`raw`](#raw)                   | Return the raw data of the annotation.                      |
 
 
@@ -95,6 +96,16 @@ readonly creationDate: string;
 {% comment %}
 - It will return `''`, if the annotation is deleted. 
 {% endcomment %}
+
+## flattened
+
+Flattens the annotation onto the image layer, or inspect if the annotation is flattened.
+
+**Syntax**
+
+```typescript
+flattened: boolean;  //Default value is `false`.
+```
 
 ## modificationDate
 

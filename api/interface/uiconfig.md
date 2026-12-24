@@ -17,12 +17,14 @@ permalink: /api/interface/uiconfig.html
 ```typescript
 interface UiConfig {
     type: string; 
-    flexDirection?: string; 
+    flexDirection?: "row" | "column"; 
     id?: string; 
     className?: string; 
-    style?: CSSStyleDeclaration;  
+    style?: Partial<CSSStyleDeclaration>;  
     tooltip?: string; 
-    events?: Record<string, string>;
+    events?: Partial<Record<keyof GlobalEventHandlersEventMap, any>>;
+    label?: string;
+    dataId?: string;
     children?: (UiConfig | string)[]; 
 }
 ```
@@ -62,6 +64,14 @@ The tooltip of the element. Only takes effect when [`type`](#type) is `Dynamsoft
 ### events
 
 The event of the element. Only takes effect when [`type`](#type) is `Dynamsoft.DDV.Elements.Button` and [built-in elements]({{ site.ui }}default_elements.html).
+
+### label
+
+The text shown on the element. It has no effect when [`type`](#type) is `Dynamsoft.DDV.Elements.Layout`.
+
+### dataId
+
+The value of the `data-id` attribute of the DOM element.
 
 ### children
 

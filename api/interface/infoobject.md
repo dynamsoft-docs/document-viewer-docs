@@ -26,7 +26,7 @@ interface LoadSourceInfo {
 
 interface SaveSourceInfo {
     docUid: string;
-    pageUids: [];
+    pageUids: string[];
     /** Number of pages processed so far */
     processed: number;
     /** Total number of pages to process */
@@ -66,6 +66,7 @@ type InfoStatus =
     | "InProgress"
     | "Completed"
     | "Failed"
+    | "Canceled"
 
 interface InfoObject<K extends keyof InfoDetailsMap> {
     id: number;
@@ -86,15 +87,15 @@ Numeric event identifier.
 
 Indicates the task type of the event. Must be one of the following events, in one of its possible statuses:
 
-| Event \ Status | `Pending` | `InProgress` | `Completed` | `Failed` |
-| -------------- | --------- | ------------ | ----------- | -------- |
-| `init`         | ✓         |              | ✓           | ✓        |
-| `loadSource`   | ✓         | ✓            | ✓           | ✓        |
-| `save`         | ✓         | ✓            | ✓           | ✓        |
-| `filter`       | ✓         |              | ✓           | ✓        |
-| `perspective`  | ✓         |              | ✓           | ✓        |
-| `loadWasm`     | ✓         |              | ✓           | ✓        |
-| `printPreparation`     | ✓         |✓            | ✓           | ✓        |
+| Event \ Status | `Pending` | `InProgress` | `Completed` | `Failed` | `Canceled` |
+| -------------- | --------- | ------------ | ----------- | -------- | ---------- |
+| `init`         | ✓         |              | ✓           | ✓        |            |
+| `loadSource`   | ✓         | ✓            | ✓           | ✓        | ✓          |
+| `save`         | ✓         | ✓            | ✓           | ✓        |            |
+| `filter`       | ✓         |              | ✓           | ✓        |            |
+| `perspective`  | ✓         |              | ✓           | ✓        |            |
+| `loadWasm`     | ✓         |              | ✓           | ✓        |            |
+| `printPreparation`     | ✓         |✓            | ✓           | ✓        |            |
 
 ### status
 
@@ -104,6 +105,7 @@ Indicates the status of the task. Can only be one of the following:
 - `InProgress`
 - `Completed`
 - `Failed`
+- `Canceled`
 
 ### details
 

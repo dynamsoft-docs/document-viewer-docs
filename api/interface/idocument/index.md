@@ -134,6 +134,7 @@ Load file(s) to the current document.
 ```typescript
 loadSource(fileData: Blob | Blob[], index?: number): Promise<string[]>;
 loadSource(sources: Source | PdfSource | (Source | PdfSource)[], index?: number): Promise<string[]>;
+loadSource(sources: any, loadSourceOptions?: LoadSourceOptions | number): Promise<string[]>;
 ```
 
 **Parameters**
@@ -143,6 +144,17 @@ loadSource(sources: Source | PdfSource | (Source | PdfSource)[], index?: number)
 `sources`: The target files, it could be a file or a file array. Please refer to [`Source`](/api/interface/idocument/source.md). `Source` can be extended to [`PdfSource`](/api/interface/idocument/pdfsource.md).
 
 `index`: The position in the document where the file(s) will be loaded to. If not set or out of the maximum range, the loaded file(s) will be added from the end of the document.
+
+`loadSourceOptions`: The options for loading. A number has the same meaning as `index`.
+
+```typescript
+interface LoadSourceOptions {
+    insertBeforeIndex?: number;
+    exception?: "fail" | "ignore";
+}
+```
+
+`insertBeforeIndex` has the same meaning as `index`. `exception` specifies what happens when a source fails to load. With `"fail"`, the promise is rejected. With `"ignore"`, the SDK reports a warning and continues with the next source. The default is `"fail"`.
 
 **Return Value**
 
