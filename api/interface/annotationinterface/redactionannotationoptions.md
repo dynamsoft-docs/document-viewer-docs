@@ -21,7 +21,7 @@ interface RedactionAnnotationOptions {
     borderColor?: string;
     overlayBackground?: string;
     overlayText?: {
-        text: string; 
+        text?: string; 
         color?: string;
         textAlign?: "left" | "center" | "right";
         fontSize?: number;

@@ -16,7 +16,7 @@ permalink: /api/interface/styleinterface/pagenumberstyle.html
 
 ```typescript
 interface PageNumberStyle {
-    visibility?: string; 
+    visibility?: "hidden" | "visible"; 
     onPage?: boolean;
     width?: string; 
     height?: string;

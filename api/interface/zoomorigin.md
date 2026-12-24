@@ -16,8 +16,8 @@ permalink: /api/interface/zoomorigin.html
 
 ```typescript
 interface ZoomOrigin {
-    x: string; 
-    y: string; 
+    x: "start" | "center" | "end"; 
+    y: "start" | "center" | "end"; 
 }
 ```
 

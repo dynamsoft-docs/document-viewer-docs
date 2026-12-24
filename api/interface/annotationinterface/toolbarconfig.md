@@ -19,7 +19,7 @@ interface ToolbarConfig {
     enabled?: boolean;
     id?: string; 
     className?: string; // the className of CSS
-    style?: CssStyleDeclaration; // the style of the toolbar
+    style?: Partial<CSSStyleDeclaration>; // the style of the toolbar
     paletteButton?: AnnotationToolbarButton;
     deleteButton?: AnnotationToolbarButton;
     copyButton?: AnnotationToolbarButton;

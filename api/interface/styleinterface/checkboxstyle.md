@@ -16,7 +16,7 @@ permalink: /api/interface/styleinterface/checkboxstyle.html
 
 ```typescript
 interface CheckboxStyle {
-    visibility?: string; 
+    visibility?: "hidden" | "visible"; 
     width?: string; 
     height?: string; 
     border?: string; 

@@ -20,7 +20,7 @@ interface TextBoxAnnotationOptions {
     y?: number;
     width?: number;
     height?: number; 
-    textAlign?: string; 
+    textAlign?: "left" | "right" | "center" | "justify"; 
     textContents?: TextContent[];
     borderWidth?: number;
     borderColor?: string;

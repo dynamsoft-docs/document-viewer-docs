@@ -16,7 +16,7 @@ permalink: /api/interface/configresult.html
 
 ```typescript
 interface ConfigResult {
-    licenseInfo: any;
+    licenseInfo: LicenseInfo;
     deviceUuid?: string;
 }
 ```
@@ -26,6 +26,18 @@ interface ConfigResult {
 ### licenseInfo
 
 The license info of the configured license string.
+
+```typescript
+interface LicenseInfo {
+    modules: {
+        code: number;
+        message: string;
+        module: number;
+    }[];
+    msg: string;
+    trial: number;
+}
+```
 
 ### deviceUuid
 

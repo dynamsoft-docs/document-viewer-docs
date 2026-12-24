@@ -31,7 +31,7 @@ interface BrowseViewerConfig {
     enableDragPage?: boolean;
     enableLoadSourceByDrag?: boolean;
     enableAutoScrollForDragPages?: boolean;
-    scrollDirection?: string;
+    scrollDirection?: "horizontal" | "vertical";
 }
 ```
 

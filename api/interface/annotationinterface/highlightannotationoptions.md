@@ -16,7 +16,7 @@ description: Dynamsoft Document Viewer Documentation API Reference Interface Hig
 ```typescript
 interface HighlightAnnotationOptions {
     background?: string;
-    rects: RectXY[];
+    rects?: RectXY[];
     opacity?: number;
     flags?: Flags;
 }

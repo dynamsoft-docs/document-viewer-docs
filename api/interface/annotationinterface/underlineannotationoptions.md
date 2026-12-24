@@ -16,7 +16,7 @@ description: Dynamsoft Document Viewer Documentation API Reference Interface Und
 ```typescript
 interface UnderlineAnnotationOptions {
     borderColor?: string;
-    rects: RectXY[];
+    rects?: RectXY[];
     opacity?: number;
     flags?: Flags;
 }

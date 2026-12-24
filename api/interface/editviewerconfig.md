@@ -25,7 +25,7 @@ interface EditViewerConfig {
     enableSlide?: boolean;
     enableAutoScrollForTextSelection?: boolean;
     scrollToLatest?: boolean; 
-    scrollDirection?: string; 
+    scrollDirection?: "horizontal" | "vertical"; 
     minZoom?: number; 
     maxZoom?: number;
 }

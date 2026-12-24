@@ -16,9 +16,9 @@ permalink: /api/interface/thumbnailconfig.html
 
 ```typescript
 interface ThumbnailConfig extends BrowseViewerConfig {
-    position?: string; 
+    position?: "left" | "right" | "top" | "bottom"; 
     size?: string; 
-    visibility?: string; 
+    visibility?: "visible" | "hidden"; 
 }
 ```
 

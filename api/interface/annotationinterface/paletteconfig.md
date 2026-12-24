@@ -19,7 +19,7 @@ interface PaletteConfig {
     enabled?: boolean;
     id?: string;
     className?: string;
-    style?: cssstyleDeclaration;
+    style?: Partial<CSSStyleDeclaration>;
     colorList?: string[];
     labels?: {
         text? : string;

@@ -22,8 +22,8 @@ interface PolylineStyle {
     opacity?: number;
     lineDash?: number[];
     lineEnding?: {
-        start?: EnumLineEnding;
-        end?: EnumLineEnding;
+        start: EnumLineEnding;
+        end: EnumLineEnding;
     };
 }
 ```

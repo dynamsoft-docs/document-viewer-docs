@@ -17,7 +17,7 @@ permalink: /api/interface/annotationinterface/stampstyle.html
 ```typescript
 interface StampStyle {
     opacity?: number;
-    stamp?: EnumStampIcon | Blob;
+    stamp?: EnumStampIcon | string | Blob;
 }
 ```
 

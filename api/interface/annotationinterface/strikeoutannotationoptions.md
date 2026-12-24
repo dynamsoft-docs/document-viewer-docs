@@ -16,7 +16,7 @@ description: Dynamsoft Document Viewer Documentation API Reference Interface Str
 ```typescript
 interface StrikeoutAnnotationOptions {
     borderColor?: string;
-    rects: RectXY[];
+    rects?: RectXY[];
     opacity?: number;
     flags?: Flags;
 }

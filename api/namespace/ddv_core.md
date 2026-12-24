@@ -39,7 +39,7 @@ Get the version info of the SDK.
 **Syntax**
 
 ```typescript
-versionInfo: DDVVersionInfo;
+readonly versionInfo: DDVVersionInfo;
 ```
 
 It will return an object like the following example:
