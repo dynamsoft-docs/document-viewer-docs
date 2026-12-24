@@ -223,7 +223,7 @@ const firstDoc = Dynamsoft.DDV.documentManager.createDocument({
     });
 
 const source1 = {
-    fileData: /*sampleBlob1*/;
+    fileData: /*sampleBlob1*/
 };
 await firstDoc.loadSource([source1]);
 
@@ -232,7 +232,7 @@ const secondDoc = Dynamsoft.DDV.documentManager.createDocument({
     });
 
 const source2 = {
-    fileData: /*sampleBlob2*/;
+    fileData: /*sampleBlob2*/
 };
 await secondDoc.loadSource([source2]);
 

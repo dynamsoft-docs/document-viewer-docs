@@ -434,7 +434,8 @@ Open the specified document.
 **Syntax**
 
 ```typescript
-openDocument(docUid: string | doc: IDocument): void;
+openDocument(docUid: string): void;
+openDocument(doc: IDocument): void;
 ```
 
 **Parameters**
@@ -702,7 +703,7 @@ A [`VideoDeviceInfo`]({{ site.api }}interface/videodeviceinfo.html) object with 
 
 ```typescript
 const currentCamera = captureViewer.getCurrentCamera();
-console.log("Current camera is "currentCamera.label);
+console.log("Current camera is " + currentCamera.label);
 ```
 
 ### getCurrentResolution()

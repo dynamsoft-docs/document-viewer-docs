@@ -157,7 +157,7 @@ const firstDoc = Dynamsoft.DDV.documentManager.createDocument({
     creationDate: "D:20230101085959-08'00'",
     });
 const source = {
-    fileData: /*sampleBlob*/;
+    fileData: /*sampleBlob*/
 };
 await firstDoc.loadSource([source]);
 ```
@@ -297,7 +297,7 @@ A Promise object which will be resolved with a boolean value.
 
 ```typescript
 const customData ={
-    hasBarcode: true; // sample custom data
+    hasBarcode: true, // sample custom data
 };
 await firstDoc.setPageCustomData(firstDoc.pages[0], customData);
 ```
@@ -331,7 +331,7 @@ A Promise object which will be resolved with the custom data.
 **Code Snippet**
 
 ```typescript
-const customdata = await firstDoc.getPageCutomData(firstDoc.pages[0]);
+const customdata = await firstDoc.getPageCustomData(firstDoc.pages[0]);
 ```
 
 **Promise Exception**
@@ -480,9 +480,9 @@ Insert a blank page to the current document.
 
 ```typescript
 insertBlankPage(
-  pageWidth: number;
-  pageHeight: number;
-  insertBeforeIndex?: number;
+  pageWidth: number,
+  pageHeight: number,
+  insertBeforeIndex?: number
 ):string;
 ```
 

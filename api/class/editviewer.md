@@ -630,7 +630,8 @@ Open the specified document.
 **Syntax**
 
 ```typescript
-openDocument(docUid: string | doc: IDocument): void;
+openDocument(docUid: string): void;
+openDocument(doc: IDocument): void;
 ```
 
 **Parameters**
@@ -990,7 +991,7 @@ An array of selected `Annotation` object.
 **Code Snippet**
 
 ```typescript
-const selectAnnots = editViewer.getSelectAnnotations();
+const selectAnnots = editViewer.getSelectedAnnotations();
 ```
 
 **Warning**

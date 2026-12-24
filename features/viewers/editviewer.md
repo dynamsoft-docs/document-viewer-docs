@@ -180,7 +180,7 @@ Annotations drawn through the UI come with predefined default styles. If you int
 - Select all annotations on the current page using [`getAnnotationsByPage()`]({{ site.api }}class/annotationmanager.html#getannotationsbypage) and [`selectAnnotations()`]({{ site.api }}class/editviewer.html#selectannotations).
 
     ```typescript
-    const curPageUid = editViewer.getCurrentPageUid();; // Get the page uid of current page in the edit viewer
+    const curPageUid = editViewer.getCurrentPageUid(); // Get the page uid of current page in the edit viewer
 
     const annotations = Dynamsoft.DDV.annotationManager.getAnnotationsByPage(curPageUid);
 

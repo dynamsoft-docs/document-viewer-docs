@@ -523,7 +523,8 @@ Open the specified document.
 **Syntax**
 
 ```typescript
-openDocument(docUid: string | doc: IDocument): void;
+openDocument(docUid: string): void;
+openDocument(doc: IDocument): void;
 ```
 
 **Parameters**

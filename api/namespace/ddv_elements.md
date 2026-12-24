@@ -80,7 +80,7 @@ static setTooltip(tooltip: Tooltip): boolean;
     ```typescript
     const mytooltips = Dynamsoft.DDV.Elements.getTooltip();
     mytooltips.Capture = "Capture";
-    mytooltips.Flashlight = "Flashlight"；
+    mytooltips.Flashlight = "Flashlight";
 
     Dynamsoft.DDV.Elements.setTooltip(mytooltips);
     ```

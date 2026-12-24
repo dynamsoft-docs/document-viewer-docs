@@ -142,7 +142,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
     const result2 = await firstDoc.saveToTiff(tiffSettings);
 
     // Save the whole document to a multi-page TIFF file without any tiff settings.
-    const result2 = await firstDoc.saveToTiff();
+    const result3 = await firstDoc.saveToTiff();
     ```
 
 - Save page(s) as a PDF file using [`saveToPdf()`]({{ site.api }}interface/idocument/index.html#savetopdf)
@@ -242,7 +242,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
         fileIndex: 0, // using the first page of new file.
     };
 
-    const fileData = /*Sample file blob*/,
+    const fileData = /*Sample file blob*/;
 
     await firstDoc.updatePage(firstDoc.pages[0], fileData, updateFirstPage);
     ```
@@ -256,7 +256,7 @@ Sometimes, some custom data needs to be set with the specified page, [`setPageCu
 
     ```typescript
     const customData ={
-        hasBarcode: true; // sample custom data
+        hasBarcode: true, // sample custom data
     };
     await firstDoc.setPageCustomData(firstDoc.pages[0], customData);
     ```

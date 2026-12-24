@@ -56,7 +56,7 @@ Add an event to `Dynamsoft.DDV.Elements.Capture`.
 {
     type: Dynamsoft.DDV.Elements.Capture,
     events: {
-        click: "myClick";
+        click: "myClick",
     },
 };
 

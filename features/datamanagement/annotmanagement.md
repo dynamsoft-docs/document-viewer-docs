@@ -215,7 +215,7 @@ const textBox = Dynamsoft.DDV.annotationManager.createAnnotation(pageUid, "textB
 
 ```typescript
 // Given that editViewer is an existing instance of EditViewer and a document is currently open.
-const curPageUid = editViewer.getCurrentPageUid();; // Get the page uid of current page in the edit viewer
+const curPageUid = editViewer.getCurrentPageUid(); // Get the page uid of current page in the edit viewer
 
 const annotations = Dynamsoft.DDV.annotationManager.getAnnotationsByPage(curPageUid);
 
