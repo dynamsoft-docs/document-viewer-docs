@@ -111,7 +111,7 @@ When importing the SDK from the npm package, the JavaScript and CSS are bundled 
 
 2. Add the copy plugin in `vite.config.js` (or `vite.config.ts`):
 
-   The example is for React. For Vue, use `vue()` from `@vitejs/plugin-vue` instead of `react()`.
+   The example is for React. For Vue, use `vue()` from `@vitejs/plugin-vue` instead of `react()`. In a TypeScript `vite.config.ts`, the types of `rollup-plugin-copy` can report `This expression is not callable`. In that case, add `// @ts-ignore` on the line above `copy({`.
 
    ```js
    import { defineConfig } from 'vite'
