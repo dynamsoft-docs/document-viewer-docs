@@ -161,7 +161,7 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
 - Move pages to the specified order, [`movePages()`]({{ site.api }}interface/idocument/index.html#movepages)
 
     ```typescript
-    // Move the second, fourth, sixth pages to the begining of the doc. 
+    // Move the second, fourth, sixth pages to the beginning of the doc. 
     // The moved pages are in (original sixth, fourth, second) order.
     firstDoc.movePages([5,3,1], 0);
     ```

@@ -150,7 +150,7 @@ The supported types of standard business stamps are as follows:
 | ------------- | ------------------- |
 | REJECTED      | ![Stamp Rejected](/assets/imgs/stampRejected.png)                    |
 | ACCEPTED      | ![Stamp Accepted](/assets/imgs/stampAccepted.png)                    |
-| INITAL_HERE   | ![Stamp InitialHere](/assets/imgs/stampInitalHere.png)                    |
+| INITIAL_HERE  | ![Stamp InitialHere](/assets/imgs/stampInitalHere.png)                    |
 | SIGN_HERE     | ![Stamp SignHere](/assets/imgs/stampSignHere.png)                    |
 | WITNESS       | ![Stamp Witness](/assets/imgs/stampWitness.png)                    |
 | APPROVED      | ![Stamp Approved](/assets/imgs/stampApproved.png)                    |

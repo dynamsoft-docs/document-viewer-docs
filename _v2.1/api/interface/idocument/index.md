@@ -412,7 +412,7 @@ movePages(indices: number[], insertBeforeIndex?: number): void;
 **Code Snippet**
 
 ```typescript
-// Move the second, fourth, sixth pages to the begining of the doc
+// Move the second, fourth, sixth pages to the beginning of the doc
 // The moved pages are in (original sixth, fourth, second) order.
 firstDoc.movePages([5,3,1], 0);
 ```
@@ -612,7 +612,7 @@ A Promise object which will be resolved with `Blob` of the saved image.
 // Save the first page as a JPEG file with a JPEG compression quality of 100, and the annotations are saved as part of the JPEG.
 const settings = {
     quality: 100,
-    saveAnnotation: false,
+    saveAnnotation: true,
 };
 const result = await firstDoc.saveToJpeg(0, settings);
 ```
