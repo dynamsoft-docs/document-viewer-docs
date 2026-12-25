@@ -262,7 +262,7 @@ Dynamsoft.DDV.documentManager.mergeDocuments(["lnn0ll9o124", "lnn0iai110t"], mer
  -80100 | *XXX(API)*: *XXX(ParameterName)* is invalid.   
  -80102 | *XXX(API)*: *XXX(ParameterName)* is missing.   
  -80104 | *XXX(API)*: The specified document(s) do not exist.  
- -80201 | docUid does not allow duplicates.     
+ -80201 | docUid does not allow duplicate.     
 
 ### copyPagesToDocument()
 
