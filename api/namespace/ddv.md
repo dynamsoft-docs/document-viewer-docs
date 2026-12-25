@@ -152,6 +152,8 @@ Dynamsoft.DDV.Core.license = "Your-License-String";
 Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine"; // lead to a folder containing the distributed WASM files
 await Dynamsoft.DDV.Core.init(); 
 
+Dynamsoft.DDV.use(Dynamsoft.DDV.AnnotationPlugin);
+
 const annotManager = Dynamsoft.DDV.annotationManager;
 ```
 
