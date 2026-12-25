@@ -49,6 +49,20 @@ cd ddv-angular
    }
    ```
 
+3. Modify `angular.json` to raise the size limit of the initial bundle. With the SDK, the bundle is larger than the default limit of 1 MB, and `npm run build` fails.
+
+   ```json
+   {
+     "budgets": [
+       {
+         "type": "initial",
+         "maximumWarning": "5mb",
+         "maximumError": "5mb"
+       }
+     ]
+   }
+   ```
+
 > [!NOTE]
 > The JavaScript of the SDK is bundled by Angular through the `import` statements below. The WASM engine resources are loaded from the jsDelivr CDN by default. If you want to serve the resources from your own server, please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html).
 >
