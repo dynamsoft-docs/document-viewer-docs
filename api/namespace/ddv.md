@@ -480,7 +480,7 @@ See [`InfoObject`]({{ site.api }}interface/infoobject.html) for details.
 **Example**
 
 ```js
-DDV.on("info", (event) => {
+Dynamsoft.DDV.on("info", (event) => {
     if(event.type === "loadSource" && event.status === "Pending"){
         console.log("Begin loading file")
     }
