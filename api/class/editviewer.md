@@ -176,7 +176,7 @@ const editViewer = new Dynamsoft.DDV.EditViewer({
     container: document.getElementById("viewer"),
 });
 
-// An IBrowseViewer object will be created at meanwhile. Please refer to Remark part.
+// An IBrowseViewer object will be created at the same time. Please refer to Remark part.
 const thumbnailObj = editViewer.thumbnail; 
 ```
 
