@@ -107,7 +107,7 @@ DDV will provide the default viewerConfig for each viewer.
         border: "4px solid #fe8e14",
     },
     pageStyle: {
-        border: "8px solid rgba(0,0,0,0)",
+        border: "6px solid rgba(0,0,0,0)",
         background: "rgba(255,255,255,0)",
     },
     selectedPageStyle: {
@@ -184,7 +184,7 @@ DDV will provide the default viewerConfig for each viewer.
         border: "4px solid #fe8e14",
     },
     pageStyle: {
-        border: "8px solid rgba(0,0,0,0)",
+        border: "6px solid rgba(0,0,0,0)",
         background: "rgba(255,255,255,0)",
     },
     selectedPageStyle: {
@@ -321,7 +321,7 @@ DDV will provide the default viewerConfig for each viewer.
         border: "4px solid #fe8e14",
     },
     pageStyle: {
-        border: "8px solid rgba(0,0,0,0)",
+        border: "6px solid rgba(0,0,0,0)",
         background: "rgba(255,255,255,0)",
     },
     selectedPageStyle: {
