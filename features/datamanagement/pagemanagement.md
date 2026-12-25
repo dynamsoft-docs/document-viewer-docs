@@ -173,12 +173,10 @@ DDV is using [`Interface IDocument`]({{ site.api }}interface/idocument/index.htm
 - Save page(s) with annotations as a PDF file using [`saveToPdf()`]({{ site.api }}interface/idocument/index.html#savetopdf)
 
     ```typescript  
-    const pdfSettings = {
-        saveAnnotation: "annotation" as const,
-    };
-
     // Save the whole document to a multi-page PDF file.
-    const result = await firstDoc.saveToPdf(pdfSettings);
+    const result = await firstDoc.saveToPdf({
+        saveAnnotation: "annotation",
+    });
     ```
 
 ## Move or switch pages
