@@ -134,9 +134,7 @@ class MyImageFilter extends Dynamsoft.DDV.ImageFilter {
         }
         else { 
             // return original image
-            return new Promise((r, j) => {
-                r(image.data)
-            });
+            return image.data;
         }
     };
     get defaultFilterType() {
