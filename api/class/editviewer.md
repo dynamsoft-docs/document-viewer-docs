@@ -1200,12 +1200,10 @@ zoomOrigin: ZoomOrigin;
 
 ```typescript
 // Set the zoom origin to upper left
-const newZoomOrigin = {
+editViewer.zoomOrigin = {
     x: "start",
     y: "start",
 };
-
-editViewer.zoomOrigin = newZoomOrigin;
 ```
 
 **Warning**

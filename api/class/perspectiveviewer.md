@@ -742,14 +742,12 @@ setQuadSelection(quad: Quad): boolean;
 **Example**
 
 ```typescript
-const quad = [
+perspectiveViewer.setQuadSelection([
     [80,200],
     [180,120],
     [115,340],
     [70,330]
-];
-
-perspectiveViewer.setQuadSelection(quad);
+]);
 ```
 
 **Warning**

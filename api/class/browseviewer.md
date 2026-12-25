@@ -382,7 +382,9 @@ updateUiConfig(uiConfig: UiConfig): boolean;
 **Code Snippet**
 
 ```typescript
-const sidebar = {
+const viewerUi = browseViewer.getUiConfig();
+
+viewerUi.children.splice(0,0,{
     type: Dynamsoft.DDV.Elements.Layout,
     flexDirection: "column",
     style: {
@@ -392,11 +394,7 @@ const sidebar = {
         Dynamsoft.DDV.Elements.Load,
         Dynamsoft.DDV.Elements.DeleteAll,
     ],
-};
-
-const viewerUi = browseViewer.getUiConfig();
-
-viewerUi.children.splice(0,0,sidebar);
+});
 
 browseViewer.updateUiConfig(viewerUi); // Configure a sidebar which includes "Load" and "DeleteAll" elements.
 ```
@@ -414,16 +412,14 @@ const header = {
     ],
 };
 
-const viewerUi =  {
+browseViewer.updateUiConfig({
     type: Dynamsoft.DDV.Elements.Layout,
     flexDirection: "column",
     children: [
         header,
         Dynamsoft.DDV.Elements.MainView,
     ],
-}
-
-browseViewer.updateUiConfig(viewerUi); // Configure a header which includes "Pagination" and "DeleteAll" elements.
+}); // Configure a header which includes "Pagination" and "DeleteAll" elements.
 ```
 
 **Warning**
