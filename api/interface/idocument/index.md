@@ -659,7 +659,7 @@ A Promise object which will be resolved with `Blob` of the saved image.
 // Save the first page as a JPEG file with a JPEG compression quality of 100, and the annotations are saved as part of the JPEG.
 const settings = {
     quality: 100,
-    saveAnnotation: false,
+    saveAnnotation: true,
 };
 const result = await firstDoc.saveToJpeg(0, settings);
 ```
