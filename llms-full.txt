@@ -2,7 +2,7 @@
 layout: null
 sitemap: false
 ---
-{% for article in site.pages %}{% if article.title %}<page>
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}<page>
 ---
 title: {{article.title}}
 description: {{article.description}}
