@@ -711,7 +711,7 @@ const customTag1 = {
 // Set SaveTiffSettings
 const tiffSettings = {
     customTag: [customTag1],
-    compression: "tiff/auto",
+    compression: Dynamsoft.DDV.EnumTIFFCompressionType.TIFF_AUTO,
 }
 
 // Save the fifth, sixth, seventh pages to a multi-page TIFF file with the specified tiff settings.
@@ -759,8 +759,8 @@ A Promise object which will be resolved with `Blob` of the saved PDF file.
 ```typescript
 const pdfSettings = {
     author: "Dynamsoft",
-    compression: "pdf/jpeg",
-    pageType: "page/a4",
+    compression: Dynamsoft.DDV.EnumPDFCompressionType.PDF_JPEG,
+    pageType: Dynamsoft.DDV.EnumPDFPageType.PAGE_A4,
     creator: "DDV",
     creationDate: "D:20230101085959-08'00'",
     keyWords: "samplepdf",
