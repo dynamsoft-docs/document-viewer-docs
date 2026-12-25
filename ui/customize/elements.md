@@ -49,7 +49,7 @@ Most of the default elements have their own events, you may need to add new even
 
 **Use case**
 
-Add an event to `Dynamsoft.DDV.Elements.Capture`.
+Add an event to `Dynamsoft.DDV.Elements.Capture`. The Capture Viewer requires the camera [plugin](/features/plugins-and-on-demand-loading.md).
 
 ```typescript
 //Replace the original capture element in UiConfig with the object below.

@@ -16,6 +16,8 @@ permalink: /features/viewers/captureviewer.html
 
 Capture Viewer is used to control the camera, play the video stream, and capture images from the camera.
 
+This viewer requires the camera [plugin](/features/plugins-and-on-demand-loading.md). Before you create any viewer or document, [install the plugin]({{ site.gettingstarted }}add_dependency.html#use-plugins). Without it, `new Dynamsoft.DDV.CaptureViewer()` throws an error.
+
 - [Default user interface]({{ site.ui }}default_ui.html#capture-viewer)
 - [Default viewer configuration]({{ site.viewer }}viewerconfig.html#capture-viewer)
 
