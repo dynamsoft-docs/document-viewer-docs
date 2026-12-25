@@ -122,7 +122,7 @@ type HandlerType = "documentBoundariesDetect"|"imageFilter";
 
 ```typescript
 Dynamsoft.DDV.Core.license = "Your-License-String";
-Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine"; // lead to a folder containing the distributed WASM files
+Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@3.2.1/dist/engine"; // lead to a folder containing the distributed WASM files
 await Dynamsoft.DDV.Core.init(); 
 
 const docManager = Dynamsoft.DDV.documentManager;
@@ -136,7 +136,7 @@ const docManager = Dynamsoft.DDV.documentManager;
 
 ```typescript
 Dynamsoft.DDV.Core.license = "Your-License-String";
-Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@latest/dist/engine"; // lead to a folder containing the distributed WASM files
+Dynamsoft.DDV.Core.engineResourcePath = "https://cdn.jsdelivr.net/npm/dynamsoft-document-viewer@3.2.1/dist/engine"; // lead to a folder containing the distributed WASM files
 await Dynamsoft.DDV.Core.init(); 
 
 const annotManager = Dynamsoft.DDV.annotationManager;
@@ -400,7 +400,7 @@ See [`InfoObject`]({{ site.api }}interface/infoobject.html) for details.
 **Example**
 
 ```js
-DDV.on("info", (event) => {
+Dynamsoft.DDV.on("info", (event) => {
     if(event.type === "loadSource" && event.status === "Pending"){
         console.log("Begin loading file")
     }
