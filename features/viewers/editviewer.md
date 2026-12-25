@@ -153,6 +153,8 @@ editViewer.thumbnail.hide();
 
 ## Annotation feature
 
+This feature requires the annotation [plugin](/features/plugins-and-on-demand-loading.md).
+
 ### Create and edit annotation(s) via programming
 
 Please refer to [Annotation Management]({{ site.features }}datamanagement/annotmanagement.html).

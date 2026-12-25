@@ -15,6 +15,8 @@ Starting from DDV 2.0, annotation is supported.
 
 Annotations can be created using the built-in UI of Edit Viewer as well as code. This guide will focus on using the code.
 
+The annotation functionality is provided by the standalone annotation [plugin](/features/plugins-and-on-demand-loading.md). Before you create any viewer or document, [install the plugin]({{ site.gettingstarted }}add_dependency.html#use-plugins). Without it, `Dynamsoft.DDV.annotationManager` is `undefined`.
+
 ## Annotation creation
 
 ### Supported annotation types

@@ -96,7 +96,7 @@ Please notice that only the customized properties will be modified, and the rema
 
 ## Annotation related properties (Edit Viewer-specific)
 
-The related properties of the drawn annotations are determined by the attributes [`annotationConfig`]({{ site.api }}interface/editviewerconstructoroptions.html#annotationconfig) provided when creating the Edit Viewer.
+The related properties of the drawn annotations are determined by the attributes [`annotationConfig`]({{ site.api }}interface/editviewerconstructoroptions.html#annotationconfig) provided when creating the Edit Viewer. They take effect only if the annotation [plugin](/features/plugins-and-on-demand-loading.md) is installed.
 
 ### Default annotation style 
 

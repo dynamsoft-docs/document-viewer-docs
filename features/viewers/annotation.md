@@ -16,6 +16,8 @@ Starting from DDV 2.0, Annotation functionality is supported. This guide introdu
 
 It is important to note that annotations on the page can be displayed in the UI of either the EditViewer or the BrowseViewer, but they can only be processed through the UI in the EditViewer. Additionally, [built-in Elements related to annotation functionality]({{ site.ui }}default_elements.html#edit-viewer) can only be configured within the UiConfig of the EditViewer.
 
+The annotation functionality is provided by the standalone annotation [plugin](/features/plugins-and-on-demand-loading.md). Before you create any viewer or document, [install the plugin]({{ site.gettingstarted }}add_dependency.html#use-plugins). Without it, `Dynamsoft.DDV.annotationManager` is `undefined`.
+
 ## Supported annotation types
 
 Up to now, the annotation types supported by DDV are as follows:
