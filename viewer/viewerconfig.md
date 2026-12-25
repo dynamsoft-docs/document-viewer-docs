@@ -91,6 +91,9 @@ DDV will provide the default viewerConfig for each viewer.
     scrollDirection: "vertical",
     enableSlide: true,
     scrollToLatest: false,
+    enableLoadSourceByDrag: true,
+    enableMagnifier: true,
+    enableAutoScrollForTextSelection: true,
 };
 ```
 
@@ -507,6 +510,8 @@ const defaultTextContent = {
         invalidBorderColor: "red",
     },
     enableSlide: true,
+    enableLoadSourceByDrag: true,
+    enableMagnifier: true,
 };
 ```
 
@@ -583,6 +588,8 @@ const defaultTextContent = {
     scrollToLatest: false,
     enableDragPage: true,
     scrollDirection: "vertical",
+    enableLoadSourceByDrag: true,
+    enableAutoScrollForDragPages: true,
 };
 ```
 <div class="multi-panel-end"></div>
