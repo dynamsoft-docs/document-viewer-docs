@@ -27,6 +27,7 @@ Create a new Vue project.
 
 ```bash
 npm create vite@latest ddv-vue -- --template vue-ts
+cd ddv-vue
 ```
 
 ## Add Dependencies

@@ -27,6 +27,7 @@ Create a new Next.js project with TypeScript, App Router and the `src/` director
 
 ```bash
 npx create-next-app@latest ddv-next --src-dir
+cd ddv-next
 ```
 
 ## Add Dependencies

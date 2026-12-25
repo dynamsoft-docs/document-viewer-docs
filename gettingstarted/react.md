@@ -27,6 +27,7 @@ Create a new React project.
 
 ```bash
 npm create vite@latest ddv-react -- --template react
+cd ddv-react
 ```
 
 ## Add Dependencies

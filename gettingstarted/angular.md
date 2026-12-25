@@ -27,6 +27,7 @@ Create a new Angular project.
 
 ```bash
 ng new ddv-angular
+cd ddv-angular
 ```
 
 ## Add Dependencies
