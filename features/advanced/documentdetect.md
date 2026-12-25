@@ -67,7 +67,7 @@ You can also download the SDK and host its files on your own website/server befo
 ### Initialize DDN
 
 ```typescript
-// Initializes the DDN license using a license key string.
+// Initializes the DDN license using a license key string. Replace the asterisks with your Dynamsoft Document Normalizer license key.
 Dynamsoft.License.LicenseManager.initLicense("**********"); 
 // Preloads the DocumentNormalizer module, saving time in preparing for document border detection.
 Dynamsoft.Core.CoreModule.loadWasm(["DDN"]); 
@@ -179,7 +179,7 @@ Dynamsoft.DDV.setProcessingHandler("documentBoundariesDetect", detectHandler);
         Dynamsoft.DDV.use(Dynamsoft.DDV.CameraPlugin);
         Dynamsoft.DDV.use(Dynamsoft.DDV.ImagePdfParserPlugin);
 
-        // Initializes the DDN license using a license key string.
+        // Initializes the DDN license using a license key string. Replace the asterisks with your Dynamsoft Document Normalizer license key.
         Dynamsoft.License.LicenseManager.initLicense("**********"); 
 
         Dynamsoft.Core.CoreModule.loadWasm(["DDN"]); 
