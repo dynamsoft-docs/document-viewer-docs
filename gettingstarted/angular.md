@@ -51,6 +51,8 @@ cd ddv-angular
 
 > [!NOTE]
 > The JavaScript of the SDK is bundled by Angular through the `import` statements below. The WASM engine resources are loaded from the jsDelivr CDN by default. If you want to serve the resources from your own server, please refer to [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html).
+>
+> The engine files must match the version of the installed package. Otherwise, the SDK reports error `-80053`. Before you deploy your app, replace `@latest` in `engineResourcePath` with the installed version, for example `@5.1.0`. When you upgrade the package, change this version too.
 
 ## Create a Document Viewer Component
 

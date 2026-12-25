@@ -64,6 +64,8 @@ await Dynamsoft.DDV.Core.init();
 
 > [!NOTE]
 > The "Host the SDK yourself" examples assume the SDK resources are hosted at `/dynamsoft-document-viewer/dist/`. See [Hosting SDK Resources Yourself]({{ site.gettingstarted }}self_host_resources.html) to learn how to download, host and configure the resources.
+>
+> The engine files must match the version of the JavaScript SDK. Otherwise, the SDK reports error `-80053`. If you load the SDK from npm, replace `@latest` in `engineResourcePath` with the installed version, for example `@5.1.0`.
 
 ### deviceFriendlyName
 
